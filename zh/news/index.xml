@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>动态 | 康博特 CAUMERT</title>
+    <link>https://caumert.com/zh/news/</link>
+      <atom:link href="https://caumert.com/zh/news/index.xml" rel="self" type="application/rss+xml" />
+    <description>动态</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-CN</language><lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://caumert.com/media/sharing.jpg</url>
+      <title>动态</title>
+      <link>https://caumert.com/zh/news/</link>
+    </image>
+    
+    <item>
+      <title>2026 版目录发布：截面、公差与包装，一份文件</title>
+      <link>https://caumert.com/zh/news/catalogue-2026/</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://caumert.com/zh/news/catalogue-2026/</guid>
+      <description>&lt;p&gt;2026 版目录已开放直接下载，不用填表，也不留邮箱。&lt;/p&gt;
+&lt;p&gt;每个系列占一个跨页：截面索引、常用型号、可选胶料与包装规格并列。按这份目录出的报价单，和我们实际发货对照的图纸编号一致。&lt;/p&gt;
+&lt;p&gt;目录里没有的型号，把 OE 号或旧带照片发过来即可确认截面与长度，不靠猜。&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>SPB 2360 与 8V 2390 转为常备库存</title>
+      <link>https://caumert.com/zh/news/spb-8v-stock/</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://caumert.com/zh/news/spb-8v-stock/</guid>
+      <description>&lt;p&gt;SPB 2360 与 8V 2390 已从按单生产转为常备库存。&lt;/p&gt;
+&lt;p&gt;两者均为包布结构、CR 胶料、按 ISO 长度公差出厂，按市场可选单条套袋或 20 条装箱；与 A/B/C 经典截面混装整柜同样可行。&lt;/p&gt;
+&lt;p&gt;这两个型号做重复订单的经销商，可按季度计划锁定预留量。&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>海湾、西非与中亚三条通道开放经销条件</title>
+      <link>https://caumert.com/zh/news/distributor-terms/</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://caumert.com/zh/news/distributor-terms/</guid>
+      <description>&lt;p&gt;面向海湾、西非与中亚的经销条件已开放。&lt;/p&gt;
+&lt;p&gt;方案包含自有标识、按工况约定的胶料配方，以及在郑州装柜前就贴好经销商标签的托盘包装。报价按 DPU / DAP 出，PI、装箱单与唛头在订舱前准备好。&lt;/p&gt;
+&lt;p&gt;询价发 
+，通常一个工作日内回复。&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
