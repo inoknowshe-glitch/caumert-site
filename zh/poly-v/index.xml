@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>多楔带规格库 — PH / PJ / PK / PL / PM | 康博特 CAUMERT</title>
+    <link>https://caumert.com/zh/poly-v/</link>
+      <atom:link href="https://caumert.com/zh/poly-v/index.xml" rel="self" type="application/rss+xml" />
+    <description>多楔带规格库 — PH / PJ / PK / PL / PM</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-CN</language>
+    <image>
+      <url>https://caumert.com/media/sharing.jpg</url>
+      <title>多楔带规格库 — PH / PJ / PK / PL / PM</title>
+      <link>https://caumert.com/zh/poly-v/</link>
+    </image>
+    
+    <item>
+      <title>PH 多楔带 — 1.6 mm 节距</title>
+      <link>https://caumert.com/zh/poly-v/ph/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://caumert.com/zh/poly-v/ph/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>PJ 多楔带 — 2.34 mm 节距</title>
+      <link>https://caumert.com/zh/poly-v/pj/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://caumert.com/zh/poly-v/pj/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>PK 多楔带 — 3.56 mm 节距</title>
+      <link>https://caumert.com/zh/poly-v/pk/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://caumert.com/zh/poly-v/pk/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>PL 多楔带 — 4.7 mm 节距</title>
+      <link>https://caumert.com/zh/poly-v/pl/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://caumert.com/zh/poly-v/pl/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>PM 多楔带 — 9.4 mm 节距</title>
+      <link>https://caumert.com/zh/poly-v/pm/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://caumert.com/zh/poly-v/pm/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
