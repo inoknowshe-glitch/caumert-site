@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>CAUMERT 康博特 | CAUMERT — 三角带与同步带</title>
+    <title>康博特 CAUMERT</title>
     <link>https://caumert.com/zh/</link>
       <atom:link href="https://caumert.com/zh/index.xml" rel="self" type="application/rss+xml" />
-    <description>CAUMERT 康博特</description>
+    <description>康博特 CAUMERT</description>
     <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-CN</language><lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://caumert.com/media/logo_hu_606ad5e8f76f9a79.png</url>
-      <title>CAUMERT 康博特</title>
+      <url>https://caumert.com/media/sharing.jpg</url>
+      <title>康博特 CAUMERT</title>
       <link>https://caumert.com/zh/</link>
     </image>
     
