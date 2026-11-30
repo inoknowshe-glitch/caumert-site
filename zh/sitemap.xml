@@ -124,6 +124,16 @@
       href="https://caumert.com/zh/tags/"
     /></url>
   <url>
+    <loc>https://caumert.com/zh/packaging/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/packaging/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/packaging/"
+    /></url>
+  <url>
     <loc>https://caumert.com/zh/about/</loc><changefreq>weekly</changefreq><xhtml:link
       rel="alternate"
       hreflang="en"
