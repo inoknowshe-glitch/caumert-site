@@ -1,16 +1,1 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Tags | CAUMERT — V-Belts &amp; Synchronous Belts</title>
-    <link>https://caumert.com/tags/</link>
-      <atom:link href="https://caumert.com/tags/index.xml" rel="self" type="application/rss+xml" />
-    <description>Tags</description>
-    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language>
-    <image>
-      <url>https://caumert.com/media/sharing.jpg</url>
-      <title>Tags</title>
-      <link>https://caumert.com/tags/</link>
-    </image>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tags | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/tags/</link><atom:link href="https://caumert.com/tags/index.xml" rel="self" type="application/rss+xml"/><description>Tags</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><image><url>https://caumert.com/media/sharing.jpg</url><title>Tags</title><link>https://caumert.com/tags/</link></image></channel></rss>

@@ -1,542 +1,55 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>康博特 CAUMERT</title>
-    <link>https://caumert.com/zh/</link>
-      <atom:link href="https://caumert.com/zh/index.xml" rel="self" type="application/rss+xml" />
-    <description>康博特 CAUMERT</description>
-    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-CN</language><lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>https://caumert.com/media/sharing.jpg</url>
-      <title>康博特 CAUMERT</title>
-      <link>https://caumert.com/zh/</link>
-    </image>
-    
-    <item>
-      <title>2026 版目录发布：截面、公差与包装，一份文件</title>
-      <link>https://caumert.com/zh/news/catalogue-2026/</link>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/news/catalogue-2026/</guid>
-      <description>&lt;p&gt;2026 版目录已开放直接下载，不用填表，也不留邮箱。&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>康博特 CAUMERT</title><link>https://caumert.com/zh/</link><atom:link href="https://caumert.com/zh/index.xml" rel="self" type="application/rss+xml"/><description>康博特 CAUMERT</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>zh-CN</language><lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>康博特 CAUMERT</title><link>https://caumert.com/zh/</link></image><item><title>2026 版目录发布：截面、公差与包装，一份文件</title><link>https://caumert.com/zh/news/catalogue-2026/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/news/catalogue-2026/</guid><description>&lt;p&gt;2026 版目录已开放直接下载，不用填表，也不留邮箱。&lt;/p&gt;
 &lt;p&gt;每个系列占一个跨页：截面索引、常用型号、可选胶料与包装规格并列。按这份目录出的报价单，和我们实际发货对照的图纸编号一致。&lt;/p&gt;
-&lt;p&gt;目录里没有的型号，把 OE 号或旧带照片发过来即可确认截面与长度，不靠猜。&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>SPB 2360 与 8V 2390 转为常备库存</title>
-      <link>https://caumert.com/zh/news/spb-8v-stock/</link>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/news/spb-8v-stock/</guid>
-      <description>&lt;p&gt;SPB 2360 与 8V 2390 已从按单生产转为常备库存。&lt;/p&gt;
+&lt;p&gt;目录里没有的型号，把 OE 号或旧带照片发过来即可确认截面与长度，不靠猜。&lt;/p&gt;</description></item><item><title>SPB 2360 与 8V 2390 转为常备库存</title><link>https://caumert.com/zh/news/spb-8v-stock/</link><pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/news/spb-8v-stock/</guid><description>&lt;p&gt;SPB 2360 与 8V 2390 已从按单生产转为常备库存。&lt;/p&gt;
 &lt;p&gt;两者均为包布结构、CR 胶料、按 ISO 长度公差出厂，按市场可选单条套袋或 20 条装箱；与 A/B/C 经典截面混装整柜同样可行。&lt;/p&gt;
-&lt;p&gt;这两个型号做重复订单的经销商，可按季度计划锁定预留量。&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>海湾、西非与中亚三条通道开放经销条件</title>
-      <link>https://caumert.com/zh/news/distributor-terms/</link>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/news/distributor-terms/</guid>
-      <description>&lt;p&gt;面向海湾、西非与中亚的经销条件已开放。&lt;/p&gt;
+&lt;p&gt;这两个型号做重复订单的经销商，可按季度计划锁定预留量。&lt;/p&gt;</description></item><item><title>海湾、西非与中亚三条通道开放经销条件</title><link>https://caumert.com/zh/news/distributor-terms/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/news/distributor-terms/</guid><description>&lt;p&gt;面向海湾、西非与中亚的经销条件已开放。&lt;/p&gt;
 &lt;p&gt;方案包含自有标识、按工况约定的胶料配方，以及在郑州装柜前就贴好经销商标签的托盘包装。报价按 DPU / DAP 出，PI、装箱单与唛头在订舱前准备好。&lt;/p&gt;
-&lt;p&gt;询价发 
-，通常一个工作日内回复。&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>173YU25.4 无级变速带</title>
-      <link>https://caumert.com/zh/products/173yu254/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/products/173yu254/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;齿型：&lt;/strong&gt; YU 无级变速
+&lt;p&gt;询价发
+，通常一个工作日内回复。&lt;/p&gt;</description></item><item><title>173YU25.4 无级变速带</title><link>https://caumert.com/zh/products/173yu254/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/products/173yu254/</guid><description>&lt;p&gt;&lt;strong&gt;齿型：&lt;/strong&gt; YU 无级变速
 &lt;strong&gt;顶宽：&lt;/strong&gt; 25.4 mm
 &lt;strong&gt;胶料：&lt;/strong&gt; CR&lt;/p&gt;
-&lt;h2 id=&#34;用于机床与农机无级变速传动原厂件号对照可按需提供&#34;&gt;用于机床与农机无级变速传动。原厂件号对照可按需提供。&lt;/h2&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>8VX2390 窄V带</title>
-      <link>https://caumert.com/zh/products/8vx2390/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/products/8vx2390/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;截面：&lt;/strong&gt; 8VX 窄 V
+&lt;h2 id="用于机床与农机无级变速传动原厂件号对照可按需提供"&gt;用于机床与农机无级变速传动。原厂件号对照可按需提供。&lt;/h2&gt;</description></item><item><title>8VX2390 窄V带</title><link>https://caumert.com/zh/products/8vx2390/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/products/8vx2390/</guid><description>&lt;p&gt;&lt;strong&gt;截面：&lt;/strong&gt; 8VX 窄 V
 &lt;strong&gt;长度：&lt;/strong&gt; 2390 mm
 &lt;strong&gt;胶料：&lt;/strong&gt; HNBR，−40 °C 至 +120 °C&lt;/p&gt;
-&lt;h2 id=&#34;适用于日产-np300-与丰田海狮的附件传动随货提供批次检测报告件号对照可按需提供&#34;&gt;适用于日产 NP300 与丰田海狮的附件传动。随货提供批次检测报告，件号对照可按需提供。&lt;/h2&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>HTD 8M 同步带</title>
-      <link>https://caumert.com/zh/products/htd8m/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/products/htd8m/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;齿距：&lt;/strong&gt; 8 mm（HTD）
+&lt;h2 id="适用于日产-np300-与丰田海狮的附件传动随货提供批次检测报告件号对照可按需提供"&gt;适用于日产 NP300 与丰田海狮的附件传动。随货提供批次检测报告，件号对照可按需提供。&lt;/h2&gt;</description></item><item><title>HTD 8M 同步带</title><link>https://caumert.com/zh/products/htd8m/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/products/htd8m/</guid><description>&lt;p&gt;&lt;strong&gt;齿距：&lt;/strong&gt; 8 mm（HTD）
 &lt;strong&gt;带宽：&lt;/strong&gt; 30 mm 至 85 mm
 &lt;strong&gt;线绳：&lt;/strong&gt; 玻璃纤维&lt;/p&gt;
-&lt;h2 id=&#34;常备长度现货开口带与定制宽度可按需供货&#34;&gt;常备长度现货，开口带与定制宽度可按需供货。&lt;/h2&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>SPB 2360 窄V带</title>
-      <link>https://caumert.com/zh/products/spb2360/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/products/spb2360/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;截面：&lt;/strong&gt; SPB 窄 V
+&lt;h2 id="常备长度现货开口带与定制宽度可按需供货"&gt;常备长度现货，开口带与定制宽度可按需供货。&lt;/h2&gt;</description></item><item><title>SPB 2360 窄V带</title><link>https://caumert.com/zh/products/spb2360/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/products/spb2360/</guid><description>&lt;p&gt;&lt;strong&gt;截面：&lt;/strong&gt; SPB 窄 V
 &lt;strong&gt;长度：&lt;/strong&gt; 2360 mm
 &lt;strong&gt;胶料：&lt;/strong&gt; CR，−35 °C 至 +100 °C&lt;/p&gt;
-&lt;h2 id=&#34;用于工业风机水泵与压缩机传动耐候型多带传动可配套供货&#34;&gt;用于工业风机、水泵与压缩机传动。耐候型，多带传动可配套供货。&lt;/h2&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>T5 同步带 — 25 mm</title>
-      <link>https://caumert.com/zh/products/t5-25/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/products/t5-25/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;齿距：&lt;/strong&gt; 5 mm（T5）
+&lt;h2 id="用于工业风机水泵与压缩机传动耐候型多带传动可配套供货"&gt;用于工业风机、水泵与压缩机传动。耐候型，多带传动可配套供货。&lt;/h2&gt;</description></item><item><title>T5 同步带 — 25 mm</title><link>https://caumert.com/zh/products/t5-25/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/products/t5-25/</guid><description>&lt;p&gt;&lt;strong&gt;齿距：&lt;/strong&gt; 5 mm（T5）
 &lt;strong&gt;带宽：&lt;/strong&gt; 25 mm
 &lt;strong&gt;线绳：&lt;/strong&gt; 碳纤维&lt;/p&gt;
-&lt;h2 id=&#34;低伸长结构适合定位与同步传动长度-300-mm-至-2000-mm-可定制&#34;&gt;低伸长结构，适合定位与同步传动。长度 300 mm 至 2000 mm 可定制。&lt;/h2&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>多楔带套装 — 丰田海拉克斯 2.7</title>
-      <link>https://caumert.com/zh/products/hilux-kit/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/products/hilux-kit/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;套装内容：&lt;/strong&gt; 皮带、涨紧轮、惰轮
+&lt;h2 id="低伸长结构适合定位与同步传动长度-300-mm-至-2000-mm-可定制"&gt;低伸长结构，适合定位与同步传动。长度 300 mm 至 2000 mm 可定制。&lt;/h2&gt;</description></item><item><title>多楔带套装 — 丰田海拉克斯 2.7</title><link>https://caumert.com/zh/products/hilux-kit/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/products/hilux-kit/</guid><description>&lt;p&gt;&lt;strong&gt;套装内容：&lt;/strong&gt; 皮带、涨紧轮、惰轮
 &lt;strong&gt;包装：&lt;/strong&gt; 货架式，带条码
 &lt;strong&gt;适配：&lt;/strong&gt; 丰田海拉克斯 TGN 系列&lt;/p&gt;
-&lt;h2 id=&#34;套装按海拉克斯-27-原厂件号匹配下单选型时索取对照表即可&#34;&gt;套装按海拉克斯 2.7 原厂件号匹配。下单选型时索取对照表即可。&lt;/h2&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>正时套装 — 日产 NP300</title>
-      <link>https://caumert.com/zh/products/np300-kit/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/products/np300-kit/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;套装内容：&lt;/strong&gt; 正时带、涨紧轮、可选水泵
+&lt;h2 id="套装按海拉克斯-27-原厂件号匹配下单选型时索取对照表即可"&gt;套装按海拉克斯 2.7 原厂件号匹配。下单选型时索取对照表即可。&lt;/h2&gt;</description></item><item><title>正时套装 — 日产 NP300</title><link>https://caumert.com/zh/products/np300-kit/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/products/np300-kit/</guid><description>&lt;p&gt;&lt;strong&gt;套装内容：&lt;/strong&gt; 正时带、涨紧轮、可选水泵
 &lt;strong&gt;适配：&lt;/strong&gt; 日产 NP300 YD25&lt;/p&gt;
-&lt;h2 id=&#34;按维修厂转售方式包装附英文俄文与西班牙文安装说明&#34;&gt;按维修厂转售方式包装，附英文、俄文与西班牙文安装说明。&lt;/h2&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>14M 同步带 — 14 mm 节距</title>
-      <link>https://caumert.com/zh/timing/14m/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/14m/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>14MGT 同步带 — 14 mm 节距</title>
-      <link>https://caumert.com/zh/timing/14mgt/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/14mgt/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>20M 同步带 — 20 mm 节距</title>
-      <link>https://caumert.com/zh/timing/20m/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/20m/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>2M 同步带 — 2 mm 节距</title>
-      <link>https://caumert.com/zh/timing/2m/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/2m/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>3L 分数马力带</title>
-      <link>https://caumert.com/zh/sections/3l-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/3l-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>3M 同步带 — 3 mm 节距</title>
-      <link>https://caumert.com/zh/timing/3m/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/3m/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>3V 窄 V 带</title>
-      <link>https://caumert.com/zh/sections/3v-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/3v-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>3VX / 5VX / 8VX 齿形窄 V 带</title>
-      <link>https://caumert.com/zh/sections/3vx-5vx-8vx/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/3vx-5vx-8vx/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>4L 分数马力带</title>
-      <link>https://caumert.com/zh/sections/4l-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/4l-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>5L 分数马力带</title>
-      <link>https://caumert.com/zh/sections/5l-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/5l-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>5M 同步带 — 5 mm 节距</title>
-      <link>https://caumert.com/zh/timing/5m/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/5m/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>5MGT-8MGT 同步带 — 5 / 8 mm 节距</title>
-      <link>https://caumert.com/zh/timing/5mgt-8mgt/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/5mgt-8mgt/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>5V 窄 V 带</title>
-      <link>https://caumert.com/zh/sections/5v-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/5v-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>8M 同步带 — 8 mm 节距</title>
-      <link>https://caumert.com/zh/timing/8m/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/8m/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>8V 窄 V 带</title>
-      <link>https://caumert.com/zh/sections/8v-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/8v-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>A 型三角带</title>
-      <link>https://caumert.com/zh/sections/a-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/a-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>AT10-AT20 同步带 — 10 / 20 mm 节距</title>
-      <link>https://caumert.com/zh/timing/at10-at20/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/at10-at20/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>AT3-AT5 同步带 — 3 / 5 mm 节距</title>
-      <link>https://caumert.com/zh/timing/at3-at5/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/at3-at5/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>AX / BX / CX 齿形三角带</title>
-      <link>https://caumert.com/zh/sections/ax-bx-cx/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/ax-bx-cx/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>B 型三角带</title>
-      <link>https://caumert.com/zh/sections/b-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/b-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>C 型三角带</title>
-      <link>https://caumert.com/zh/sections/c-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/c-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>D 型三角带</title>
-      <link>https://caumert.com/zh/sections/d-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/d-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>E 型三角带</title>
-      <link>https://caumert.com/zh/sections/e-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/e-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>GT2-GT3 同步带 — 2 / 3 mm 节距</title>
-      <link>https://caumert.com/zh/timing/gt2-gt3/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/gt2-gt3/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>H 同步带 — 12.7 mm 节距</title>
-      <link>https://caumert.com/zh/timing/h/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/h/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>L 同步带 — 9.525 mm 节距</title>
-      <link>https://caumert.com/zh/timing/l/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/l/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>MXL 同步带 — 2.032 mm 节距</title>
-      <link>https://caumert.com/zh/timing/mxl/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/mxl/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>PH 多楔带 — 1.6 mm 节距</title>
-      <link>https://caumert.com/zh/poly-v/ph/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/poly-v/ph/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>PJ 多楔带 — 2.34 mm 节距</title>
-      <link>https://caumert.com/zh/poly-v/pj/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/poly-v/pj/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>PK 多楔带 — 3.56 mm 节距</title>
-      <link>https://caumert.com/zh/poly-v/pk/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/poly-v/pk/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>PL 多楔带 — 4.7 mm 节距</title>
-      <link>https://caumert.com/zh/poly-v/pl/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/poly-v/pl/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>PM 多楔带 — 9.4 mm 节距</title>
-      <link>https://caumert.com/zh/poly-v/pm/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/poly-v/pm/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>S3M-S5M 同步带 — 3 / 5 mm 节距</title>
-      <link>https://caumert.com/zh/timing/s3m-s5m/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/s3m-s5m/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>S8M-S14M 同步带 — 8 / 14 mm 节距</title>
-      <link>https://caumert.com/zh/timing/s8m-s14m/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/s8m-s14m/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>SPA 窄型三角带</title>
-      <link>https://caumert.com/zh/sections/spa-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/spa-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>SPB 窄型三角带</title>
-      <link>https://caumert.com/zh/sections/spb-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/spb-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>SPC 窄型三角带</title>
-      <link>https://caumert.com/zh/sections/spc-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/spc-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>SPZ 窄型三角带</title>
-      <link>https://caumert.com/zh/sections/spz-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/spz-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>T10-T20 同步带 — 10 / 20 mm 节距</title>
-      <link>https://caumert.com/zh/timing/t10-t20/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/t10-t20/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>T2_5-T5 同步带 — 2.5 / 5 mm 节距</title>
-      <link>https://caumert.com/zh/timing/t2-5-t5/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/t2-5-t5/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>XH 同步带 — 22.225 mm 节距</title>
-      <link>https://caumert.com/zh/timing/xh/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/xh/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>XL 同步带 — 5.08 mm 节距</title>
-      <link>https://caumert.com/zh/timing/xl/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/xl/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>XPZ–XPC 齿形窄 V 带</title>
-      <link>https://caumert.com/zh/sections/xpz-xpc/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/xpz-xpc/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>XXH 同步带 — 31.75 mm 节距</title>
-      <link>https://caumert.com/zh/timing/xxh/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/timing/xxh/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Z / O 型三角带</title>
-      <link>https://caumert.com/zh/sections/z-section/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/sections/z-section/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>包装方案</title>
-      <link>https://caumert.com/zh/packaging/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/packaging/</guid>
-      <description>&lt;p&gt;只有能直接上架的货，才算交付完成。包装在接单时就和经销商一起定下来，而不是最后随手套一层袋子。&lt;/p&gt;
-&lt;h2 id=&#34;四种形态一套标准&#34;&gt;四种形态，一套标准&lt;/h2&gt;
+&lt;h2 id="按维修厂转售方式包装附英文俄文与西班牙文安装说明"&gt;按维修厂转售方式包装，附英文、俄文与西班牙文安装说明。&lt;/h2&gt;</description></item><item><title>14M 同步带 — 14 mm 节距</title><link>https://caumert.com/zh/timing/14m/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/14m/</guid><description/></item><item><title>14MGT 同步带 — 14 mm 节距</title><link>https://caumert.com/zh/timing/14mgt/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/14mgt/</guid><description/></item><item><title>20M 同步带 — 20 mm 节距</title><link>https://caumert.com/zh/timing/20m/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/20m/</guid><description/></item><item><title>2M 同步带 — 2 mm 节距</title><link>https://caumert.com/zh/timing/2m/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/2m/</guid><description/></item><item><title>3L 分数马力带</title><link>https://caumert.com/zh/sections/3l-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/3l-section/</guid><description/></item><item><title>3M 同步带 — 3 mm 节距</title><link>https://caumert.com/zh/timing/3m/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/3m/</guid><description/></item><item><title>3V 窄 V 带</title><link>https://caumert.com/zh/sections/3v-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/3v-section/</guid><description/></item><item><title>3VX / 5VX / 8VX 齿形窄 V 带</title><link>https://caumert.com/zh/sections/3vx-5vx-8vx/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/3vx-5vx-8vx/</guid><description/></item><item><title>4L 分数马力带</title><link>https://caumert.com/zh/sections/4l-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/4l-section/</guid><description/></item><item><title>5L 分数马力带</title><link>https://caumert.com/zh/sections/5l-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/5l-section/</guid><description/></item><item><title>5M 同步带 — 5 mm 节距</title><link>https://caumert.com/zh/timing/5m/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/5m/</guid><description/></item><item><title>5MGT-8MGT 同步带 — 5 / 8 mm 节距</title><link>https://caumert.com/zh/timing/5mgt-8mgt/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/5mgt-8mgt/</guid><description/></item><item><title>5V 窄 V 带</title><link>https://caumert.com/zh/sections/5v-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/5v-section/</guid><description/></item><item><title>8M 同步带 — 8 mm 节距</title><link>https://caumert.com/zh/timing/8m/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/8m/</guid><description/></item><item><title>8V 窄 V 带</title><link>https://caumert.com/zh/sections/8v-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/8v-section/</guid><description/></item><item><title>A 型三角带</title><link>https://caumert.com/zh/sections/a-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/a-section/</guid><description/></item><item><title>AT10-AT20 同步带 — 10 / 20 mm 节距</title><link>https://caumert.com/zh/timing/at10-at20/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/at10-at20/</guid><description/></item><item><title>AT3-AT5 同步带 — 3 / 5 mm 节距</title><link>https://caumert.com/zh/timing/at3-at5/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/at3-at5/</guid><description/></item><item><title>AX / BX / CX 齿形三角带</title><link>https://caumert.com/zh/sections/ax-bx-cx/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/ax-bx-cx/</guid><description/></item><item><title>B 型三角带</title><link>https://caumert.com/zh/sections/b-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/b-section/</guid><description/></item><item><title>C 型三角带</title><link>https://caumert.com/zh/sections/c-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/c-section/</guid><description/></item><item><title>D 型三角带</title><link>https://caumert.com/zh/sections/d-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/d-section/</guid><description/></item><item><title>E 型三角带</title><link>https://caumert.com/zh/sections/e-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/e-section/</guid><description/></item><item><title>GT2-GT3 同步带 — 2 / 3 mm 节距</title><link>https://caumert.com/zh/timing/gt2-gt3/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/gt2-gt3/</guid><description/></item><item><title>H 同步带 — 12.7 mm 节距</title><link>https://caumert.com/zh/timing/h/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/h/</guid><description/></item><item><title>L 同步带 — 9.525 mm 节距</title><link>https://caumert.com/zh/timing/l/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/l/</guid><description/></item><item><title>MXL 同步带 — 2.032 mm 节距</title><link>https://caumert.com/zh/timing/mxl/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/mxl/</guid><description/></item><item><title>PH 多楔带 — 1.6 mm 节距</title><link>https://caumert.com/zh/poly-v/ph/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/poly-v/ph/</guid><description/></item><item><title>PJ 多楔带 — 2.34 mm 节距</title><link>https://caumert.com/zh/poly-v/pj/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/poly-v/pj/</guid><description/></item><item><title>PK 多楔带 — 3.56 mm 节距</title><link>https://caumert.com/zh/poly-v/pk/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/poly-v/pk/</guid><description/></item><item><title>PL 多楔带 — 4.7 mm 节距</title><link>https://caumert.com/zh/poly-v/pl/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/poly-v/pl/</guid><description/></item><item><title>PM 多楔带 — 9.4 mm 节距</title><link>https://caumert.com/zh/poly-v/pm/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/poly-v/pm/</guid><description/></item><item><title>S3M-S5M 同步带 — 3 / 5 mm 节距</title><link>https://caumert.com/zh/timing/s3m-s5m/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/s3m-s5m/</guid><description/></item><item><title>S8M-S14M 同步带 — 8 / 14 mm 节距</title><link>https://caumert.com/zh/timing/s8m-s14m/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/s8m-s14m/</guid><description/></item><item><title>SPA 窄型三角带</title><link>https://caumert.com/zh/sections/spa-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/spa-section/</guid><description/></item><item><title>SPB 窄型三角带</title><link>https://caumert.com/zh/sections/spb-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/spb-section/</guid><description/></item><item><title>SPC 窄型三角带</title><link>https://caumert.com/zh/sections/spc-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/spc-section/</guid><description/></item><item><title>SPZ 窄型三角带</title><link>https://caumert.com/zh/sections/spz-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/spz-section/</guid><description/></item><item><title>T10-T20 同步带 — 10 / 20 mm 节距</title><link>https://caumert.com/zh/timing/t10-t20/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/t10-t20/</guid><description/></item><item><title>T2_5-T5 同步带 — 2.5 / 5 mm 节距</title><link>https://caumert.com/zh/timing/t2-5-t5/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/t2-5-t5/</guid><description/></item><item><title>XH 同步带 — 22.225 mm 节距</title><link>https://caumert.com/zh/timing/xh/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/xh/</guid><description/></item><item><title>XL 同步带 — 5.08 mm 节距</title><link>https://caumert.com/zh/timing/xl/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/xl/</guid><description/></item><item><title>XPZ–XPC 齿形窄 V 带</title><link>https://caumert.com/zh/sections/xpz-xpc/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/xpz-xpc/</guid><description/></item><item><title>XXH 同步带 — 31.75 mm 节距</title><link>https://caumert.com/zh/timing/xxh/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/timing/xxh/</guid><description/></item><item><title>Z / O 型三角带</title><link>https://caumert.com/zh/sections/z-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/sections/z-section/</guid><description/></item><item><title>包装方案</title><link>https://caumert.com/zh/packaging/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/packaging/</guid><description>&lt;p&gt;只有能直接上架的货，才算交付完成。包装在接单时就和经销商一起定下来，而不是最后随手套一层袋子。&lt;/p&gt;
+&lt;h2 id="四种形态一套标准"&gt;四种形态，一套标准&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;彩印套袋。&lt;/strong&gt; 每条带都有条码、截面、长度与型号，套袋版面按你的稿件或我们的标准印制。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;纸箱。&lt;/strong&gt; 单规格或混装，箱规按你仓库和柜内堆码的既有习惯来做。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;托盘与唛头。&lt;/strong&gt; 按海运标准码托、缠膜、贴唛，清关资料不需要第二次追问。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;自有品牌。&lt;/strong&gt; 你的标识、你的套袋、你的纸箱、你的系列名，与 CAUMERT 共用产线与同一套批次报告。&lt;/p&gt;
-&lt;h2 id=&#34;需要你提供的信息&#34;&gt;需要你提供的信息&lt;/h2&gt;
+&lt;h2 id="需要你提供的信息"&gt;需要你提供的信息&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;套袋稿件或参考样袋&lt;/li&gt;
 &lt;li&gt;纸箱尺寸与单箱限重&lt;/li&gt;
 &lt;li&gt;条码标准与标签位置&lt;/li&gt;
 &lt;li&gt;目标市场的特殊标识要求&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;各包装形态的实拍图后续补充。发一个参考件过来，我们在订单确认前先给包装图。&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>关于康博特</title>
-      <link>https://caumert.com/zh/about/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/about/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;联禾（河南）传动有限公司&lt;/strong&gt; 在郑州制造并出口传动带，对外品牌为 &lt;strong&gt;CAUMERT（康博特）&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;各包装形态的实拍图后续补充。发一个参考件过来，我们在订单确认前先给包装图。&lt;/p&gt;</description></item><item><title>关于康博特</title><link>https://caumert.com/zh/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/about/</guid><description>&lt;p&gt;&lt;strong&gt;联禾（河南）传动有限公司&lt;/strong&gt; 在郑州制造并出口传动带，对外品牌为 &lt;strong&gt;CAUMERT（康博特）&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;一切从一句话开始，此后每一次询价，都是在把这句话回答得更快、更准：&lt;em&gt;这条带，应该装在哪台机器上？&lt;/em&gt;&lt;/p&gt;
-&lt;h2 id=&#34;我们的做法&#34;&gt;我们的做法&lt;/h2&gt;
+&lt;h2 id="我们的做法"&gt;我们的做法&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;先给型号，再谈形容词。&lt;/strong&gt; 给一个 OE 号、一张图纸或一条旧带，我们回的是截面、长度、胶料与包装尺寸，而不是一页卖点。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;批次可追溯。&lt;/strong&gt; 每批货都附拉伸、伸长、硬度与尺寸记录。市场问起这条带从哪来，我们有答案。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;单据一次过。&lt;/strong&gt; PI、装箱单、唛头与 DPU / DAP 条款在订舱前就备好，到港不再返工。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id=&#34;系列边界&#34;&gt;系列边界&lt;/h2&gt;
+&lt;h2 id="系列边界"&gt;系列边界&lt;/h2&gt;
 &lt;p&gt;经典、窄型、联组与齿形三角带；HTD、STD、GT 齿形同步带；汽车包布带、多楔带与成套件；农机与变速带；踏板车与全地形车 CVT 带。常规范围外的型号，可开模或对样件确认。&lt;/p&gt;
-&lt;h2 id=&#34;正在做的事&#34;&gt;正在做的事&lt;/h2&gt;
-&lt;p&gt;为希望拥有稳定自有系列的经销商搭建私标方案——同一套胶料纪律、同一条检验线，套袋上是他们自己的标识。&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>联系我们</title>
-      <link>https://caumert.com/zh/contact/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/contact/</guid>
-      <description>&lt;h2 id=&#34;专用邮箱&#34;&gt;专用邮箱&lt;/h2&gt;
+&lt;h2 id="正在做的事"&gt;正在做的事&lt;/h2&gt;
+&lt;p&gt;为希望拥有稳定自有系列的经销商搭建私标方案——同一套胶料纪律、同一条检验线，套袋上是他们自己的标识。&lt;/p&gt;</description></item><item><title>联系我们</title><link>https://caumert.com/zh/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/contact/</guid><description>&lt;h2 id="专用邮箱"&gt;专用邮箱&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;
 &lt;/strong&gt; — 报价与询盘回复&lt;/li&gt;
@@ -548,17 +61,4 @@
 &lt;/strong&gt; — 通用咨询与公司信息&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;WhatsApp&lt;/strong&gt; +86 151 3893 1880 · &lt;strong&gt;
-&lt;/strong&gt;&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>资料下载</title>
-      <link>https://caumert.com/zh/downloads/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://caumert.com/zh/downloads/</guid>
-      <description></description>
-    </item>
-    
-  </channel>
-</rss>
+&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>资料下载</title><link>https://caumert.com/zh/downloads/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/zh/downloads/</guid><description/></item></channel></rss>

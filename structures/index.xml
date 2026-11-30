@@ -1,16 +1,1 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Special Belt Structures — Banded, Double-V, Hexagonal, Variable Speed | CAUMERT — V-Belts &amp; Synchronous Belts</title>
-    <link>https://caumert.com/structures/</link>
-      <atom:link href="https://caumert.com/structures/index.xml" rel="self" type="application/rss+xml" />
-    <description>Special Belt Structures — Banded, Double-V, Hexagonal, Variable Speed</description>
-    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language>
-    <image>
-      <url>https://caumert.com/media/sharing.jpg</url>
-      <title>Special Belt Structures — Banded, Double-V, Hexagonal, Variable Speed</title>
-      <link>https://caumert.com/structures/</link>
-    </image>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Special Belt Structures — Banded, Double-V, Hexagonal, Variable Speed | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/structures/</link><atom:link href="https://caumert.com/structures/index.xml" rel="self" type="application/rss+xml"/><description>Special Belt Structures — Banded, Double-V, Hexagonal, Variable Speed</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><image><url>https://caumert.com/media/sharing.jpg</url><title>Special Belt Structures — Banded, Double-V, Hexagonal, Variable Speed</title><link>https://caumert.com/structures/</link></image></channel></rss>
