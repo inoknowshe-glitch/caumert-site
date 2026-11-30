@@ -134,6 +134,46 @@
       href="https://caumert.com/products/np300-kit/"
     /></url>
   <url>
+    <loc>https://caumert.com/sections/3v-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/3v-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/3v-section/"
+    /></url>
+  <url>
+    <loc>https://caumert.com/sections/5v-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/5v-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/5v-section/"
+    /></url>
+  <url>
+    <loc>https://caumert.com/sections/8v-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/8v-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/8v-section/"
+    /></url>
+  <url>
+    <loc>https://caumert.com/sections/a-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/a-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/a-section/"
+    /></url>
+  <url>
     <loc>https://caumert.com/about/</loc><changefreq>weekly</changefreq><xhtml:link
       rel="alternate"
       hreflang="zh"
@@ -152,6 +192,26 @@
       rel="alternate"
       hreflang="en"
       href="https://caumert.com/authors/"
+    /></url>
+  <url>
+    <loc>https://caumert.com/sections/b-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/b-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/b-section/"
+    /></url>
+  <url>
+    <loc>https://caumert.com/sections/c-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/c-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/c-section/"
     /></url>
   <url>
     <loc>https://caumert.com/categories/</loc><changefreq>weekly</changefreq><xhtml:link
@@ -174,6 +234,16 @@
       href="https://caumert.com/contact/"
     /></url>
   <url>
+    <loc>https://caumert.com/sections/d-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/d-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/d-section/"
+    /></url>
+  <url>
     <loc>https://caumert.com/downloads/</loc><changefreq>weekly</changefreq><xhtml:link
       rel="alternate"
       hreflang="zh"
@@ -182,6 +252,16 @@
       rel="alternate"
       hreflang="en"
       href="https://caumert.com/downloads/"
+    /></url>
+  <url>
+    <loc>https://caumert.com/sections/htd-8m/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/htd-8m/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/htd-8m/"
     /></url>
   <url>
     <loc>https://caumert.com/packaging/</loc><changefreq>weekly</changefreq><xhtml:link
@@ -194,6 +274,46 @@
       href="https://caumert.com/packaging/"
     /></url>
   <url>
+    <loc>https://caumert.com/sections/spa-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/spa-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/spa-section/"
+    /></url>
+  <url>
+    <loc>https://caumert.com/sections/spb-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/spb-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/spb-section/"
+    /></url>
+  <url>
+    <loc>https://caumert.com/sections/spc-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/spc-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/spc-section/"
+    /></url>
+  <url>
+    <loc>https://caumert.com/sections/spz-section/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/spz-section/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/spz-section/"
+    /></url>
+  <url>
     <loc>https://caumert.com/tags/</loc><changefreq>weekly</changefreq><xhtml:link
       rel="alternate"
       hreflang="zh"
@@ -202,4 +322,14 @@
       rel="alternate"
       hreflang="en"
       href="https://caumert.com/tags/"
+    /></url>
+  <url>
+    <loc>https://caumert.com/sections/</loc><changefreq>weekly</changefreq><xhtml:link
+      rel="alternate"
+      hreflang="zh"
+      href="https://caumert.com/zh/sections/"
+    /><xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://caumert.com/sections/"
     /></url></urlset>
