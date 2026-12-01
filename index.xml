@@ -5149,7 +5149,68 @@ and
 &lt;/strong&gt; — general enquiries and company information&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;WhatsApp&lt;/strong&gt; +86 151 3893 1880 · &lt;strong&gt;
-&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>D Section V-Belt</title><link>https://caumert.com/sections/d-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/sections/d-section/</guid><description/></item><item><title>Downloads</title><link>https://caumert.com/downloads/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/downloads/</guid><description/></item><item><title>E Section V-Belt</title><link>https://caumert.com/sections/e-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/sections/e-section/</guid><description/></item><item><title>Excavator &amp; loader belts</title><link>https://caumert.com/machines/excavator-loader/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/machines/excavator-loader/</guid><description/></item><item><title>Farm UTV belts — utility side-by-side drives</title><link>https://caumert.com/catalogue/farm-utv/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/catalogue/farm-utv/</guid><description>&lt;p&gt;A farm UTV spends its life at low speed under load, in dust. The belt sees continuous slipping at take-off and heat that never fully clears — the build uses a wider profile and a compound chosen for heat ageing, not for peak power.&lt;/p&gt;
+&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>D Section V-Belt</title><link>https://caumert.com/sections/d-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/sections/d-section/</guid><description/></item><item><title>Distributor programme</title><link>https://caumert.com/distributor/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/distributor/</guid><description/></item><item><title>Downloads</title><link>https://caumert.com/downloads/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/downloads/</guid><description/></item><item><title>Drive sizing worksheet</title><link>https://caumert.com/sizing/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/sizing/</guid><description>&lt;h2 id="why-there-is-no-kw-per-belt-table-on-this-page"&gt;Why there is no kW-per-belt table on this page&lt;/h2&gt;
+&lt;p&gt;A belt&amp;rsquo;s power capacity is not a property of the belt alone. It is set by the &lt;strong&gt;smallest
+pulley in the drive&lt;/strong&gt;, the &lt;strong&gt;arc of contact&lt;/strong&gt;, the &lt;strong&gt;belt speed&lt;/strong&gt;, the &lt;strong&gt;number of belts&lt;/strong&gt;
+and the &lt;strong&gt;service factor&lt;/strong&gt; of the duty. The same SPB belt carries roughly twice the power
+on a 200 mm pulley at 1450 rpm as it does on a 100 mm pulley — which is why a single
+printed table is right for one drive and wrong for the next one.&lt;/p&gt;
+&lt;p&gt;What we publish instead is the geometry and the offsets (stable, checkable facts) plus a
+calculation against your actual drive. The reply states the section, the belt count, the
+datum length and the expected service interval — the four numbers a quotation actually
+needs.&lt;/p&gt;
+&lt;h2 id="service-factors-as-ranges"&gt;Service factors, as ranges&lt;/h2&gt;
+&lt;p&gt;These are the ranges we start from, not a substitute for the drive datasheet:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Duty class&lt;/th&gt;
+&lt;th&gt;Typical machines&lt;/th&gt;
+&lt;th&gt;Factor range&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Light, uniform load&lt;/td&gt;
+&lt;td&gt;fans, blowers, uniform conveyors, small machine tools&lt;/td&gt;
+&lt;td&gt;1.1 – 1.3&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Normal&lt;/td&gt;
+&lt;td&gt;centrifugal pumps, compressors, mixers, larger machine tools&lt;/td&gt;
+&lt;td&gt;1.3 – 1.5&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Heavy&lt;/td&gt;
+&lt;td&gt;crushers, hammer mills, bucket elevators, reciprocating pumps&lt;/td&gt;
+&lt;td&gt;1.5 – 1.8&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Very heavy, shock&lt;/td&gt;
+&lt;td&gt;shredders, saw frames, frequent starts and reversals&lt;/td&gt;
+&lt;td&gt;1.8 – 2.0&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Frequent starts, high ambient temperature, dust and oil each push the factor up within
+the range. Tell us which of those apply and the factor is fixed on the quotation rather
+than left to a table.&lt;/p&gt;
+&lt;h2 id="what-comes-back"&gt;What comes back&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Section&lt;/strong&gt; — and, where two sections are close, the trade-off in pulley size versus belt count.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Belt count&lt;/strong&gt; — based on the small pulley diameter and the arc of contact, not on a catalogue average.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Datum length Ld&lt;/strong&gt; — with the Li and La equivalents already converted for your measuring method.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Expected service interval&lt;/strong&gt; — stated as a range, with the assumptions written next to it.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="if-you-already-have-the-drive"&gt;If you already have the drive&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Measure the old belt and convert:
+.&lt;/li&gt;
+&lt;li&gt;Look the number up first:
+.&lt;/li&gt;
+&lt;li&gt;Check what we hold per section:
+.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>E Section V-Belt</title><link>https://caumert.com/sections/e-section/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/sections/e-section/</guid><description/></item><item><title>Excavator &amp; loader belts</title><link>https://caumert.com/machines/excavator-loader/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/machines/excavator-loader/</guid><description/></item><item><title>Farm UTV belts — utility side-by-side drives</title><link>https://caumert.com/catalogue/farm-utv/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/catalogue/farm-utv/</guid><description>&lt;p&gt;A farm UTV spends its life at low speed under load, in dust. The belt sees continuous slipping at take-off and heat that never fully clears — the build uses a wider profile and a compound chosen for heat ageing, not for peak power.&lt;/p&gt;
 &lt;h2 id="model-and-oem-reference"&gt;Model and OEM reference&lt;/h2&gt;
 &lt;table&gt;
 &lt;thead&gt;

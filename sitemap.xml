@@ -32,6 +32,7 @@
   <url><loc>https://caumert.com/catalogue/snowmobile/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/contact/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/cross-reference/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/distributor/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/downloads/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/length-converter/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/machines/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -85,6 +86,7 @@
   <url><loc>https://caumert.com/sections/spz-section/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sections/xpz-xpc/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sections/z-section/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizing/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/structures/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/timing/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/timing/14m/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -130,6 +132,7 @@
   <url><loc>https://caumert.com/zh/categories/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/contact/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/cross-reference/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/distributor/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/downloads/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/length-converter/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/machines/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -183,6 +186,7 @@
   <url><loc>https://caumert.com/zh/sections/spz-section/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/sections/xpz-xpc/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/sections/z-section/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/sizing/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/structures/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/tags/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/timing/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
