@@ -99,4 +99,32 @@
 &lt;h2 id="specification"&gt;Specification&lt;/h2&gt;
 &lt;p&gt;B or SPB for most farm pumps; A for small units. Service factor 1.3–1.5 depending on start torque. CR or EPDM where the enclosure is hot.&lt;/p&gt;
 &lt;h2 id="the-neglected-maintenance"&gt;The neglected maintenance&lt;/h2&gt;
-&lt;p&gt;Stationary drives get no attention until they fail. Two habits fix most of that: a tension check at the start of each season, and a replacement interval based on hours rather than on noise.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Stationary drives get no attention until they fail. Two habits fix most of that: a tension check at the start of each season, and a replacement interval based on hours rather than on noise.&lt;/p&gt;</description></item><item><title>Forklift and warehouse drives: short belts in tight spaces</title><link>https://caumert.com/knowledge/machines/forklift-and-warehouse-drives/</link><pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/machines/forklift-and-warehouse-drives/</guid><description>&lt;p&gt;A forklift works in a warehouse, which means dust, heat, stop-start duty and almost no room to work.&lt;/p&gt;
+&lt;h2 id="the-drives-that-matter"&gt;The drives that matter&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Engine accessory drive&lt;/strong&gt; — alternator and fan, short centre distance, high ambient temperature around the engine.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Transmission pump drive&lt;/strong&gt; — often a narrow belt, high load, low speed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LP gas trucks&lt;/strong&gt; — higher engine bay temperature than diesel, which pushes compound choice.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="failure-and-access"&gt;Failure and access&lt;/h2&gt;
+&lt;p&gt;The belt is usually the cheapest part of the repair; the labour is the cost. A drive buried behind a counterweight means the machine is down for a shift, so the belt should be chosen to last the service interval, not to be the cheapest available.&lt;/p&gt;
+&lt;h2 id="specification"&gt;Specification&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;OE section and length; a longer belt changes the wrap and slips.&lt;/li&gt;
+&lt;li&gt;Heat-resistant compound for LPG and for trucks in hot climates.&lt;/li&gt;
+&lt;li&gt;A matched set where two belts drive one shaft.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="spares-strategy-for-a-fleet"&gt;Spares strategy for a fleet&lt;/h2&gt;
+&lt;p&gt;For a fleet of ten or more trucks, keep the two or three common accessory belts on the shelf. The saving is not the belt price, it is the hour of a technician and the lost warehouse hour.&lt;/p&gt;</description></item><item><title>Chinese heavy trucks: the belt drives behind the common engines</title><link>https://caumert.com/knowledge/machines/chinese-heavy-truck-engines/</link><pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/machines/chinese-heavy-truck-engines/</guid><description>&lt;p&gt;A parts counter sees many badges and few engines. For belts, the engine family is what matters.&lt;/p&gt;
+&lt;h2 id="why-the-family-matters"&gt;Why the family matters&lt;/h2&gt;
+&lt;p&gt;Chinese heavy truck makers assemble vehicles around a limited set of diesel families. The same accessory drive layout — alternator, fan, air compressor, sometimes a steering pump — appears across several brands. Once the family is known, the belt list collapses to a handful of lines.&lt;/p&gt;
+&lt;h2 id="what-to-identify"&gt;What to identify&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Engine family and displacement.&lt;/li&gt;
+&lt;li&gt;Whether the drive is a single poly-V, a pair of V-belts, or a mixed drive with a separate compressor belt.&lt;/li&gt;
+&lt;li&gt;The OE number on the old belt, and the engine number.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="common-failure-pattern"&gt;Common failure pattern&lt;/h2&gt;
+&lt;p&gt;Heavy truck accessory drives run high hours in dust. The most common failures are glazing from a tired tensioner and edge wear from a worn pulley, not cord failure.&lt;/p&gt;
+&lt;h2 id="practical-advice-for-a-distributor"&gt;Practical advice for a distributor&lt;/h2&gt;
+&lt;p&gt;Build the cross-reference by engine family, not by truck brand. Ask the customer for a photo of the engine plate, and keep a note of which family each belt fits. That single habit removes most wrong-part returns.&lt;/p&gt;</description></item></channel></rss>
