@@ -8429,6 +8429,47 @@ disputed.&lt;/li&gt;
 &lt;p&gt;The sheet is issued per batch. For a size you have not ordered yet, send the section and
 length and we return the sheet for the most recent run as a PDF — that is what the
 sample above is a template of.&lt;/p&gt;
+&lt;h2 id="standards-we-build-to"&gt;Standards we build to&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Standard&lt;/th&gt;
+&lt;th&gt;Covers&lt;/th&gt;
+&lt;th&gt;Applies to&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;ISO 4184:2025&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;narrow V-belt lengths, tolerances and set matching&lt;/td&gt;
+&lt;td&gt;SPZ–SPC, XPZ–XPC&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;DIN 7753&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;narrow V-belt dimensions&lt;/td&gt;
+&lt;td&gt;SPZ, SPA, SPB, SPC&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;ISO 4183 / DIN 2215&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;classical V-belt dimensions&lt;/td&gt;
+&lt;td&gt;Z/O, A, B, C, D, E&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;RMA IP-23 / IP-26&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;wedge and classical, inch basis&lt;/td&gt;
+&lt;td&gt;3V–8V, 3L–5L, A–E (inch)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;ISO 1813&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;antistatic / electrical conductivity&lt;/td&gt;
+&lt;td&gt;wrapped and raw-edge ranges&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Documents issued with a quotation or on request: REACH / SVHC statement, material
+declaration (compound, cord, fibre), MSDS, dimensional inspection report, and the batch
+record described above. Third-party certificates, where held, are sent as a PDF with
+scope and validity dates — ask before writing one into a tender document.&lt;/p&gt;
 &lt;h2 id="when-a-length-does-not-match"&gt;When a length does not match&lt;/h2&gt;
 &lt;ol&gt;
 &lt;li&gt;Send the batch number printed on the carton, plus the measured Ld and the instrument used.&lt;/li&gt;
