@@ -30,6 +30,7 @@
   <url><loc>https://caumert.com/catalogue/industrial/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/catalogue/motorcycle-oe/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/catalogue/snowmobile/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/compliance/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/contact/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/cross-reference/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/distributor/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -1042,6 +1043,7 @@
   <url><loc>https://caumert.com/timing/xl/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/timing/xxh/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/tolerances/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/warranty/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/about/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/applications/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -1061,6 +1063,7 @@
   <url><loc>https://caumert.com/zh/catalogue/motorcycle-oe/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/catalogue/snowmobile/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/categories/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/compliance/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/contact/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/cross-reference/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/distributor/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -1146,4 +1149,5 @@
   <url><loc>https://caumert.com/zh/timing/xl/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/timing/xxh/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/tolerances/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/warranty/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
