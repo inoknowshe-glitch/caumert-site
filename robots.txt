@@ -1,3 +1,21 @@
 User-agent: *
+Allow: /
+
+# Low-value duplicate listings
+Disallow: /page/
+Disallow: /zh/page/
+Disallow: /tags/
+Disallow: /zh/tags/
+Disallow: /categories/
+Disallow: /zh/categories/
+Disallow: /authors/
+Disallow: /zh/authors/
+Disallow: /en/
+
+# Assets (crawlable, but keep them out of the text index)
+Allow: /media/
+Allow: /css/
+Allow: /js/
+Allow: /downloads/
 
 Sitemap: https://caumert.com/sitemap.xml

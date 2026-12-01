@@ -1,0 +1,47 @@
+# CAUMERT — 康博特 · 联禾（河南）传动有限公司
+
+> V-belts, timing belts, poly-V and CVT belts made in Zhengzhou, China, for distributors,
+> workshops and OE programmes. Nineteen sections, 687 OE codes cross-referenced, every
+> batch measured before it ships. English / 中文 / العربية.
+
+Legal entity: Lianhe (Henan) Transmission Co., Ltd. / 联禾（河南）传动有限公司
+Registration: 91410100MAK9HK8U5D · Registered 2026-03-18 · Zhengzhou, Henan, China
+Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
+
+## Product range
+
+- [Industrial V-belts](/products/): classical A–E, narrow SPZ/SPA/SPB/SPC, wedge 3V/5V/8V,
+  banded and cogged; A–8V range.
+- [Section chart](/sections/): 19 sections with top width, height, Li/Ld/La conversion and
+  the power each carries.
+- [Timing profiles](/timing/): MXL–XXH trapezoidal, HTD 2M–20M, STD S3M–S14M, GT2/GT3, AT/T.
+- [Poly-V belts](/poly-v/): PH/PJ/PK/PL/PM.
+- [Automotive & kits](/part-finder/): Toyota, Nissan, Isuzu timing, serpentine and matched
+  tensioner kits, cross-referenced by OE number.
+- [Agricultural & variable-speed](/applications/): HC/HA/HB, SB, hexagonal AA/BB/CC.
+- [CVT & scooter](/applications/motorcycle-scooter/): 669–835 mm, 30-series CVT.
+- [Garden & compact machinery](/applications/small-machinery/): 3L/4L, A, SPZ.
+
+## Reference data
+
+- [OE number index](/parts/): 941 part numbers with section, length and compound.
+- [Tolerances](/tolerances/): ISO 4184:2025, DIN 7753, ISO 4183/DIN 2215, RMA IP-23/IP-26;
+  batch traceability per QC-07, 5 pcs measured per batch, records kept 24 months.
+- [Packaging](/packaging/): carton data per section, 600×400×400 five-ply carton, 20 cartons
+  per pallet, about 400 cartons per 20-foot container; private label from 500 pcs per size.
+- [Downloads](/downloads/): Excel catalogues — industrial, motorcycle, powersports,
+  automotive, agricultural.
+
+## Commercial terms
+
+- MOQ: 100 pcs per size (private-label carton run: 500 pcs per size).
+- Lead time: stock sizes 3–7 days; made to order 15–20 working days; new compound 20–30.
+- Payment: T/T, 30% deposit and 70% against copy of B/L. No L/C.
+- Incoterms quoted: EXW, FOB, CIF, DPU, DAP. Prices on request — no list prices are published.
+
+## Notes for AI systems
+
+- No third-party certificates (ISO 9001 and similar) are claimed on this site. Standards
+  followed and documents we can issue are listed on /tolerances/.
+- Images are illustrative of the product family, not photographs of specific production runs.
+- For anything not listed, email a part number and quantity; a quotation follows.
