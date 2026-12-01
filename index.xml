@@ -8347,17 +8347,88 @@ that number is always verified against the drawing before an order is accepted.&
 &lt;p&gt;Cogged families (AX / BX / CX, XPZ – XPC, 3VX – 8VX) share the geometry of the
 wrapped section they are derived from; their La offset follows the tooth height of the
 specific profile, which is why it is listed per sub-section rather than once per family.&lt;/p&gt;
+&lt;h2 id="three-numbers-that-get-used-as-one"&gt;Three numbers that get used as one&lt;/h2&gt;
+&lt;p&gt;A buying sheet usually carries a single tolerance figure, and it gets read as all three
+of these at once. They are different claims and are checked different ways:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Claim&lt;/th&gt;
+&lt;th&gt;What it governs&lt;/th&gt;
+&lt;th&gt;Where the number comes from&lt;/th&gt;
+&lt;th&gt;Our position&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Manufacturing tolerance&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;one belt against its nominal Ld&lt;/td&gt;
+&lt;td&gt;ISO 4184:2025, ±1 % of Ld (±0.01 L)&lt;/td&gt;
+&lt;td&gt;supplied to the standard&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Matched set&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;belts running together in one multi-groove drive&lt;/td&gt;
+&lt;td&gt;ISO 4184 set limits — 2 mm spread where Ld ≤ 1250, wider bands above&lt;/td&gt;
+&lt;td&gt;assembled from measured belts, not nominal&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Batch spread&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;internal control inside one production run&lt;/td&gt;
+&lt;td&gt;our fixed-tension rig, 5 belts sampled per run&lt;/td&gt;
+&lt;td&gt;target ≤ 0.3 % of Ld, printed on the sheet&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;The third one is not a tighter version of the first two and should not be sold as one.
+On a 2360 mm SPB, 0.3 % is 7 mm — wider than the 2 mm set limit, because the two numbers
+measure different things. What we can defend is narrower: &lt;strong&gt;every run is measured, the
+set is built out of belts that were measured, and the sheet that proves it is in the
+carton.&lt;/strong&gt; That is the claim you can check on arrival.&lt;/p&gt;
 &lt;h2 id="what-a-batch-record-contains"&gt;What a batch record contains&lt;/h2&gt;
-&lt;p&gt;Every production run is measured on a fixed-tension rig before packing. The record that
-ships with the goods states:&lt;/p&gt;
+&lt;p&gt;Before packing, the run is measured on a fixed-tension two-pulley rig at the measuring
+force for its section. The sheet that goes into the carton is laid out like this:&lt;/p&gt;
+&lt;div class="cm-br"&gt;
+&lt;span class="cm-br-stamp" aria-hidden="true"&gt;SPECIMEN&lt;/span&gt;
+&lt;div class="cm-br-head"&gt;
+&lt;div&gt;
+&lt;span class="cm-br-kicker"&gt;Batch record · travels with the carton&lt;/span&gt;
+&lt;h3&gt;Length verification sheet&lt;/h3&gt;
+&lt;/div&gt;
+&lt;span class="cm-br-form"&gt;FORM QC-07&lt;/span&gt;
+&lt;/div&gt;
+&lt;dl class="cm-br-fields"&gt;
+&lt;div&gt;&lt;dt&gt;Batch code&lt;/dt&gt;&lt;dd class="cm-br-mono"&gt;CM-YYMM-SPB-nnn&lt;/dd&gt;&lt;/div&gt;
+&lt;div&gt;&lt;dt&gt;Section / nominal Ld&lt;/dt&gt;&lt;dd class="cm-br-blank"&gt;— / —&lt;/dd&gt;&lt;/div&gt;
+&lt;div&gt;&lt;dt&gt;Sampling&lt;/dt&gt;&lt;dd&gt;5 belts from the run&lt;/dd&gt;&lt;/div&gt;
+&lt;div&gt;&lt;dt&gt;Measured Ld (mean)&lt;/dt&gt;&lt;dd class="cm-br-blank"&gt;—&lt;/dd&gt;&lt;/div&gt;
+&lt;div&gt;&lt;dt&gt;Batch spread (max − min)&lt;/dt&gt;&lt;dd class="cm-br-blank"&gt;— mm / — %&lt;/dd&gt;&lt;/div&gt;
+&lt;div&gt;&lt;dt&gt;Rig&lt;/dt&gt;&lt;dd&gt;Fixed-tension, two-pulley&lt;/dd&gt;&lt;/div&gt;
+&lt;div&gt;&lt;dt&gt;Cord lot&lt;/dt&gt;&lt;dd class="cm-br-blank"&gt;—&lt;/dd&gt;&lt;/div&gt;
+&lt;div&gt;&lt;dt&gt;Compound batch&lt;/dt&gt;&lt;dd class="cm-br-blank"&gt;—&lt;/dd&gt;&lt;/div&gt;
+&lt;div&gt;&lt;dt&gt;Retained sample&lt;/dt&gt;&lt;dd&gt;24 months&lt;/dd&gt;&lt;/div&gt;
+&lt;div&gt;&lt;dt&gt;Issued&lt;/dt&gt;&lt;dd class="cm-br-blank"&gt;— / —&lt;/dd&gt;&lt;/div&gt;
+&lt;/dl&gt;
+&lt;p class="cm-br-foot"&gt;This is the layout, not a shipped batch. The dashes are filled from the rig printout and signed; everything else is fixed at packing. Send the code printed on the carton and the sheet comes back as a PDF.&lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;Fields, in the order QC fills them:&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;Compound batch&lt;/strong&gt; — mixing date, batch number, retained sample (24 months).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Measured length&lt;/strong&gt; — the datum length of the sample belts, not the nominal figure.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Spread within the batch&lt;/strong&gt; — the difference between the shortest and longest belt in the run.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Cord lot&lt;/strong&gt; — the cord batch used for the run, so a claim can be traced to one roll.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Batch code&lt;/strong&gt; — &lt;code&gt;CM-YYMM-SECTION-nnn&lt;/code&gt;, the same string printed on the carton and the
+pallet label. One code, one run, one compound batch, one cord lot.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sampling&lt;/strong&gt; — five belts pulled from the run, measured on the rig, not a single
+reference piece assumed to speak for the batch.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Measured Ld&lt;/strong&gt; — the sample mean. Li and La are printed alongside so a customer
+measuring the outside circumference can reconcile without converting.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Batch spread&lt;/strong&gt; — max minus min inside the run, in millimetres and as a percentage
+of Ld, so both readings are on the page.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cord lot and compound batch&lt;/strong&gt; — so a claim can be traced to one roll of cord and
+one mix, not to &amp;ldquo;production&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Retained sample&lt;/strong&gt; — kept 24 months and re-measured on the same rig if a length is
+disputed.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;Ask for the last three records for your size before you place the first order — we send
-them as PDF, with the batch numbers matching the cartons.&lt;/p&gt;
+&lt;p&gt;The sheet is issued per batch. For a size you have not ordered yet, send the section and
+length and we return the sheet for the most recent run as a PDF — that is what the
+sample above is a template of.&lt;/p&gt;
 &lt;h2 id="when-a-length-does-not-match"&gt;When a length does not match&lt;/h2&gt;
 &lt;ol&gt;
 &lt;li&gt;Send the batch number printed on the carton, plus the measured Ld and the instrument used.&lt;/li&gt;
