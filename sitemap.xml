@@ -8,6 +8,15 @@
   <url><loc>https://caumert.com/applications/small-machinery/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/applications/special-vehicles/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/brand-cross-reference/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/catalogue/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/catalogue/agricultural/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/catalogue/atv-utv/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/catalogue/automotive/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/catalogue/farm-utv/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/catalogue/golf-cart/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/catalogue/industrial/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/catalogue/motorcycle-oe/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/catalogue/snowmobile/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/contact/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/cross-reference/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/downloads/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -92,6 +101,15 @@
   <url><loc>https://caumert.com/zh/applications/special-vehicles/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/authors/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/brand-cross-reference/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/catalogue/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/catalogue/agricultural/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/catalogue/atv-utv/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/catalogue/automotive/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/catalogue/farm-utv/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/catalogue/golf-cart/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/catalogue/industrial/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/catalogue/motorcycle-oe/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/catalogue/snowmobile/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/categories/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/contact/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/cross-reference/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
