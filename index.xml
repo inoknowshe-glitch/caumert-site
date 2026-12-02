@@ -10380,7 +10380,7 @@ that number is always verified against the drawing before an order is accepted.&
 &lt;th&gt;Top x height (mm)&lt;/th&gt;
 &lt;th&gt;Li -&amp;gt; Ld&lt;/th&gt;
 &lt;th&gt;Ld -&amp;gt; La&lt;/th&gt;
-&lt;th&gt;Available Li (mm)&lt;/th&gt;
+&lt;th&gt;Length range (mm)&lt;/th&gt;
 &lt;/tr&gt;
 &lt;/thead&gt;
 &lt;tbody&gt;

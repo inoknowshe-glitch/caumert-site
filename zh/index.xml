@@ -4183,7 +4183,7 @@
 &lt;th&gt;顶宽 x 高 (mm)&lt;/th&gt;
 &lt;th&gt;Li -&amp;gt; Ld&lt;/th&gt;
 &lt;th&gt;Ld -&amp;gt; La&lt;/th&gt;
-&lt;th&gt;可做长度 Li (mm)&lt;/th&gt;
+&lt;th&gt;可做长度区间 (mm)&lt;/th&gt;
 &lt;/tr&gt;
 &lt;/thead&gt;
 &lt;tbody&gt;
