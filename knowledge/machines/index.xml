@@ -1,4 +1,62 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Machine &amp; vehicle applications | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/machines/</link><atom:link href="https://caumert.com/knowledge/machines/index.xml" rel="self" type="application/rss+xml"/><description>Machine &amp; vehicle applications</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Machine &amp; vehicle applications</title><link>https://caumert.com/knowledge/machines/</link></image><item><title>Toyota Hilux — timing and accessory drives on the common diesel engines</title><link>https://caumert.com/knowledge/machines/toyota-hilux/</link><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/machines/toyota-hilux/</guid><description>&lt;h2 id="why-the-hilux-dominates"&gt;Why the Hilux dominates&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Machine &amp; vehicle applications | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/machines/</link><atom:link href="https://caumert.com/knowledge/machines/index.xml" rel="self" type="application/rss+xml"/><description>Machine &amp; vehicle applications</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Machine &amp; vehicle applications</title><link>https://caumert.com/knowledge/machines/</link></image><item><title>Scooter CVT belts, rollers and sliding shoes — what wears together</title><link>https://caumert.com/knowledge/machines/scooter-variator-rollers-and-sliding-shoes/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/machines/scooter-variator-rollers-and-sliding-shoes/</guid><description>&lt;p&gt;Scooter CVT drives — GY6 and its copies, Honda PCX, Yamaha, Piaggio — run a wide, thin belt between two variable pulleys. The belt is only one wear part in the system.&lt;/p&gt;
+&lt;h2 id="the-four-wear-parts"&gt;The four wear parts&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Belt.&lt;/strong&gt; Wears on the flanks, loses width, glazes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rollers.&lt;/strong&gt; Develop flats; flat rollers make the engine hold a lower ratio and the belt run hot.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sliding shoes.&lt;/strong&gt; Groove and stick; the variator stops moving smoothly.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clutch and springs.&lt;/strong&gt; Weak springs change engagement speed, which changes belt load.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="belt-measurement"&gt;Belt measurement&lt;/h2&gt;
+&lt;p&gt;Measure three things: &lt;strong&gt;length (Ld or pitch), top width and thickness/angle&lt;/strong&gt;. A belt 1 mm narrower than spec sits lower in the pulley, changes the ratio and slips. Length alone is not enough.&lt;/p&gt;
+&lt;h2 id="compound"&gt;Compound&lt;/h2&gt;
+&lt;p&gt;Scooter CVT belts run hot and take shock at engagement. Aramid-cord, CR-based belts handle that; cheap NR belts stretch and glaze in a few hundred kilometres.&lt;/p&gt;
+&lt;h2 id="service-pattern"&gt;Service pattern&lt;/h2&gt;
+&lt;p&gt;At every belt change: inspect rollers for flats, shoes for grooves, clutch shoes for wear, and clean the pulley faces. A glazed pulley face re-glazes a new belt quickly.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Truck accessory drives — 6PK, 8PK and why the rib count matters</title><link>https://caumert.com/knowledge/machines/truck-accessory-poly-v-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/machines/truck-accessory-poly-v-drives/</guid><description>&lt;p&gt;A heavy truck accessory drive is a single poly-V belt around six to eight pulleys, with an automatic tensioner. The belt number reads as ribs plus pitch length, for example 8PK 1120 — eight ribs, PK profile, 1120 mm pitch length.&lt;/p&gt;
+&lt;h2 id="reading-the-number"&gt;Reading the number&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ribs:&lt;/strong&gt; 6PK, 8PK, 10PK. Rib count sets how much power the belt can carry.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Section:&lt;/strong&gt; PK is the automotive poly-V profile; PJ and PL are smaller and larger.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Length:&lt;/strong&gt; pitch length in millimetres.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A belt with the right length and the wrong rib count will run, slip and destroy itself. Measure the old belt&amp;rsquo;s rib count before ordering.&lt;/p&gt;
+&lt;h2 id="what-actually-fails"&gt;What actually fails&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Tensioner.&lt;/strong&gt; The spring weakens, the arm seizes, or the pulley bearing goes. A seized tensioner polishes the belt back.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Alignment.&lt;/strong&gt; A mis-set alternator or a bent bracket makes the belt walk and chirp.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contamination.&lt;/strong&gt; Oil from a leaking front cover, or water splash, causes slip and noise.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Length stretch.&lt;/strong&gt; Poly-V belts stretch little, but a belt at the end of the tensioner travel is a belt that is about to slip.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="replacement-discipline"&gt;Replacement discipline&lt;/h2&gt;
+&lt;p&gt;Replace the belt and inspect the tensioner together. On a truck, a belt that fails at speed takes the fan and sometimes the radiator with it.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Why a new automotive belt chirps — misalignment, tensioner and rib seating</title><link>https://caumert.com/knowledge/machines/automotive-belt-noise-misalignment/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/machines/automotive-belt-noise-misalignment/</guid><description>&lt;p&gt;Automotive poly-V belts chirp for a narrow set of reasons. The sound comes from the ribs sliding rather than gripping — a small, high-frequency slip.&lt;/p&gt;
+&lt;h2 id="the-usual-causes"&gt;The usual causes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ribs not seated.&lt;/strong&gt; After fitting, the belt must be run briefly and re-checked; a rib sitting on a pulley shoulder instead of in its groove chirps immediately.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tensioner at the end of travel.&lt;/strong&gt; A belt slightly too long leaves the tensioner near its limit; the tension is low and the chirp appears cold.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pulley runout or alignment.&lt;/strong&gt; A bent bracket or a worn bearing tilts the pulley; the belt walks and the ribs rub.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contamination.&lt;/strong&gt; Coolant or oil on a pulley face makes the ribs slip until it burns off — or forever, if the leak continues.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="diagnosis-order"&gt;Diagnosis order&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Run the engine and watch the belt tracking.&lt;/li&gt;
+&lt;li&gt;Check every rib in every groove by hand (engine off).&lt;/li&gt;
+&lt;li&gt;Measure tensioner arm position against the marks.&lt;/li&gt;
+&lt;li&gt;Check pulley runout with a dial gauge where available.&lt;/li&gt;
+&lt;li&gt;Only then replace the belt.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="what-not-to-do"&gt;What not to do&lt;/h2&gt;
+&lt;p&gt;Do not fit a shorter belt to &amp;ldquo;tighten it up&amp;rdquo;. Over-tension loads the tensioner and the front bearing, and the chirp becomes a bearing whine.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Toyota Hilux — timing and accessory drives on the common diesel engines</title><link>https://caumert.com/knowledge/machines/toyota-hilux/</link><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/machines/toyota-hilux/</guid><description>&lt;h2 id="why-the-hilux-dominates"&gt;Why the Hilux dominates&lt;/h2&gt;
 &lt;p&gt;It is the default light commercial vehicle in West Africa, the Gulf and Central Asia. Parts demand follows the vehicle, and the vehicle is everywhere.&lt;/p&gt;
 &lt;h2 id="the-two-systems"&gt;The two systems&lt;/h2&gt;
 &lt;ul&gt;

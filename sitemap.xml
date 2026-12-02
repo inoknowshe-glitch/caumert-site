@@ -43,12 +43,15 @@
   <url><loc>https://caumert.com/knowledge/agriculture/grain-auger-elevator/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/grain-dryer-and-elevator-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/greenhouse-horticulture/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/agriculture/irrigation-pivot-and-pump-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/manure-slurry-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/mowers-tedders-rakes/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/orchard-vineyard-tea/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/agriculture/packing-house-grading-line-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/potato-and-root-crop-equipment/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/pre-season-checklist/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/private-label-for-dealers/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/agriculture/rice-mill-and-flour-mill-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/rice-transplanter-belt-selection/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/rice-wheat-maize-harvest/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/round-baler-belt-slip-and-bale-shape/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -58,6 +61,7 @@
   <url><loc>https://caumert.com/knowledge/agriculture/stocking-for-harvest/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/straw-chopper-forage-blower/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/sugarcane-cotton/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/agriculture/tmr-feed-mixer-wagon-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/tractor-poly-v-alternator-fan-drive/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/tractor-pto-fan-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/transplanter-and-seeder-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -93,8 +97,13 @@
   <url><loc>https://caumert.com/knowledge/heavy/crusher-and-screen-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/heavy/drilling-rig-and-air-compressor/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/heavy/excavator-cooling-and-alternator/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/heavy/paper-corrugator-and-packaging-line-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/heavy/quarry-and-mine-conveyor/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/heavy/sand-washing-and-dewatering/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/heavy/sawmill-and-woodworking-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/heavy/textile-mill-spinning-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/heavy/wastewater-treatment-blower-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/heavy/workshop-compressor-and-machine-tool-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/installation/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/installation/aligning-pulleys/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/installation/banded-set-fitting-order/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -105,6 +114,7 @@
   <url><loc>https://caumert.com/knowledge/installation/v-belt-tension-by-deflection/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/machines/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/machines/atv-utv-cvt/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/machines/automotive-belt-noise-misalignment/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/machines/chinese-heavy-truck-engines/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/machines/chinese-light-trucks/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/machines/forklift-and-warehouse-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -112,8 +122,10 @@
   <url><loc>https://caumert.com/knowledge/machines/isuzu-4jb1/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/machines/nissan-np300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/machines/scooter-cvt/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/machines/scooter-variator-rollers-and-sliding-shoes/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/machines/stationary-engines/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/machines/toyota-hilux/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/machines/truck-accessory-poly-v-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/maintenance/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/maintenance/batch-code-traceability/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/maintenance/belt-storage-shelf-life/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -152,11 +164,13 @@
   <url><loc>https://caumert.com/knowledge/selection/belt-length-from-centre-distance/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/selection/belt-speed/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/selection/belts-per-drive/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/selection/high-temperature-and-oven-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/selection/li-ld-la/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/selection/load-sharing-on-multi-belt-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/selection/measuring-an-unmarked-belt/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/selection/minimum-pulley-diameter/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/selection/service-factor-and-design-power/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/selection/v-belt-cross-reference-by-dimensions/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/standards/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/standards/antistatic-belts-iso-1813/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/standards/ce-marking-belts/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>

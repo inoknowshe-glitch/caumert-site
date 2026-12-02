@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CAUMERT | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/</link><atom:link href="https://caumert.com/index.xml" rel="self" type="application/rss+xml"/><description>CAUMERT</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>CAUMERT</title><link>https://caumert.com/</link></image><item><title>Industrial belt catalogue 2026 — compounds, cords and code reading</title><link>https://caumert.com/catalogue/industrial/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/catalogue/industrial/</guid><description>&lt;div class="cm-book-bar"&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CAUMERT | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/</link><atom:link href="https://caumert.com/index.xml" rel="self" type="application/rss+xml"/><description>CAUMERT</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>CAUMERT</title><link>https://caumert.com/</link></image><item><title>Industrial belt catalogue 2026 — compounds, cords and code reading</title><link>https://caumert.com/catalogue/industrial/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://caumert.com/catalogue/industrial/</guid><description>&lt;div class="cm-book-bar"&gt;
 &lt;a class="cm-btn cm-btn--red" href="https://caumert.com/rfq/"&gt;Ask for a row or a quote&lt;/a&gt;
 &lt;a class="cm-btn cm-btn--line" href="https://caumert.com/downloads/caumert-industrial-catalogue-2026.xlsx" download&gt;Excel — this book&lt;/a&gt;
 &lt;a class="cm-btn cm-btn--line" href="https://caumert.com/part-finder/"&gt;Find by OE number&lt;/a&gt;
@@ -3796,7 +3796,284 @@ and
 &lt;li&gt;3L is 9.5 × 4.8, half the groove depth of SPZ; mixing them grinds the sheave bottom.&lt;/li&gt;
 &lt;li&gt;When a customer quotes inches (La), convert with the per-section La − Li difference before quoting.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;The printed catalogue carries the full size spectrum per machine family — HA 635 to HA 2000 on combines, AV10 to AV22 on tractors — plus the OE cross-query channels. Download it below; the pages here keep the same logic and link to each machine page.&lt;/p&gt;</description></item><item><title>Forage harvester drives: where the belt load actually comes from</title><link>https://caumert.com/knowledge/agriculture/forage-harvester-drive-belts/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/agriculture/forage-harvester-drive-belts/</guid><description>&lt;p&gt;A forage harvester drive sees two kinds of load: steady torque through the blower and cutterhead, and shock loads when something hard goes through the machine. Belts survive steady torque well; they die from shock, and from the misalignment that follows every maintenance session.&lt;/p&gt;
+&lt;p&gt;The printed catalogue carries the full size spectrum per machine family — HA 635 to HA 2000 on combines, AV10 to AV22 on tractors — plus the OE cross-query channels. Download it below; the pages here keep the same logic and link to each machine page.&lt;/p&gt;</description></item><item><title>Aeration blower and sludge pump drives — damp, continuous and unforgiving</title><link>https://caumert.com/knowledge/heavy/wastewater-treatment-blower-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/wastewater-treatment-blower-drives/</guid><description>&lt;p&gt;Wastewater plants are continuous processes with wet air. Root blowers, sludge pumps, mixers, screens and clarifier drives all run belt-driven, and most of them are outside or in wet wells.&lt;/p&gt;
+&lt;h2 id="duty"&gt;Duty&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Continuous, 24/7.&lt;/strong&gt; No shift change to fit a belt; plan the replacement.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Humid, corrosive air.&lt;/strong&gt; H₂S and condensate attack hardware and some compounds.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Constant load.&lt;/strong&gt; A blower runs at fixed speed and fixed pressure; a worn groove shows up as heat.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="specification"&gt;Specification&lt;/h2&gt;
+&lt;p&gt;EPDM for wet, ozone-rich air; CR where oil from gearboxes is present. Cogged belts on the small motor pulleys of blower drives. Banded sets where two belts share the blower load. Guards made of stainless or coated steel, with drain slots.&lt;/p&gt;
+&lt;h2 id="the-spare-that-matters"&gt;The spare that matters&lt;/h2&gt;
+&lt;p&gt;Keep one matched set on the shelf for the critical blower. A plant that waits three days for a belt has a permit problem, not a belt problem.&lt;/p&gt;
+&lt;h2 id="monitoring"&gt;Monitoring&lt;/h2&gt;
+&lt;p&gt;Infrared thermometer on the guard after start-up: a belt running 10–15 °C hotter than the others on the same machine is slipping or misaligned. Vibration on the blower is a bearing or coupling issue, not a belt issue — check before replacing belts.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Belts above 90 °C — ovens, kilns and hot-air fans</title><link>https://caumert.com/knowledge/selection/high-temperature-and-oven-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/selection/high-temperature-and-oven-drives/</guid><description>&lt;p&gt;A belt in a hot-air fan or an oven conveyor lives in air, not in contact with the hot product. That makes the air temperature, not the process temperature, the number that matters.&lt;/p&gt;
+&lt;h2 id="compound-limits-published-typical"&gt;Compound limits (published, typical)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;NR/SBR:&lt;/strong&gt; comfortable to about 70 °C; above that, hardening and cracking.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CR:&lt;/strong&gt; about 90–100 °C continuous; good also against oil mist.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EPDM:&lt;/strong&gt; about 120–130 °C, and the best choice for steam and hot wet air.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;HNBR:&lt;/strong&gt; similar heat range to EPDM with oil resistance added.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;These are compound limits, not guarantees: the cord, the adhesion system and the cure all move the number. We quote the limit used for the batch on the datasheet.&lt;/p&gt;
+&lt;h2 id="rule-of-thumb-on-life"&gt;Rule of thumb on life&lt;/h2&gt;
+&lt;p&gt;Belt life roughly halves for every 10 °C above the comfortable range for the compound. That is why a fan drive that runs 20 °C too hot eats belts every season.&lt;/p&gt;
+&lt;h2 id="design-fixes-before-compound-fixes"&gt;Design fixes before compound fixes&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Move the belt out of the hot-air path — a deflector costs less than HNBR.&lt;/li&gt;
+&lt;li&gt;Ventilate the guard: slots at the low point and a chimney at the top.&lt;/li&gt;
+&lt;li&gt;Check pulley alignment hot as well as cold; metal grows.&lt;/li&gt;
+&lt;li&gt;Keep the belt away from radiant heat from a burner or a kiln shell.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="when-the-drive-is-already-hot"&gt;When the drive is already hot&lt;/h2&gt;
+&lt;p&gt;Use EPDM, cogged construction where pulleys are small, and a slightly larger pulley if the design allows — lower belt temperature beats a better compound.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Center-pivot irrigation and pump drives — belts in sun, dust and water</title><link>https://caumert.com/knowledge/agriculture/irrigation-pivot-and-pump-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/irrigation-pivot-and-pump-drives/</guid><description>&lt;p&gt;An irrigation pivot is a slow, high-torque drive that runs unattended. Each tower carries a gearmotor and a short belt run to the wheel reduction; the wellhead carries a pump driven by a larger V-belt or banded set. Both live outdoors.&lt;/p&gt;
+&lt;h2 id="what-the-duty-does-to-a-belt"&gt;What the duty does to a belt&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;UV and ozone.&lt;/strong&gt; Plain NR/SBR cracks on the back first. EPDM is the compound that survives years of sun; CR is the cheaper compromise where oil mist is also present.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Water and grit.&lt;/strong&gt; Splash does not destroy a belt by itself, but it carries abrasive dust into the groove. Worn grooves then wear the belt faster than the belt wears itself.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Start-stop on a timer.&lt;/strong&gt; A pivot starts against a full pipe and wet soil. The motor pulls starting current, the belt takes the shock, and a loose belt slips for a second every start.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="the-pump-side"&gt;The pump side&lt;/h2&gt;
+&lt;p&gt;Wellhead pumps run long hours at near-constant load. Two checks matter more than the belt brand: pulley alignment, and whether the groove has worn to the point where the belt bottoms out. A belt that sits on its base instead of its flanks is already slipping.&lt;/p&gt;
+&lt;h2 id="specification-that-holds-up"&gt;Specification that holds up&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;EPDM for pivot and outdoor pump drives; CR where gearbox oil mist is present.&lt;/li&gt;
+&lt;li&gt;Cogged construction where the small pulley is under the minimum diameter for the section.&lt;/li&gt;
+&lt;li&gt;Banded sets on the pump where two or three belts share the load.&lt;/li&gt;
+&lt;li&gt;Guard with drain holes — a guard that holds water is worse than no guard.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="service-interval"&gt;Service interval&lt;/h2&gt;
+&lt;p&gt;Walk the pivot once a season: belt tension by deflection, groove wear with a profile gauge, guard bolts, and the gearbox oil level that usually causes the belt failure people blame on the belt. Tension again after the first week — new belts settle. Related reading:
+,
+.&lt;/p&gt;</description></item><item><title>Corrugator and packaging line drives — heat, dust and registration</title><link>https://caumert.com/knowledge/heavy/paper-corrugator-and-packaging-line-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/paper-corrugator-and-packaging-line-drives/</guid><description>&lt;p&gt;Packaging plants combine heat, paper dust and timing. A belt that stretches a little changes the cut length; a belt that slips changes the register.&lt;/p&gt;
+&lt;h2 id="duty-by-machine"&gt;Duty by machine&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Corrugator:&lt;/strong&gt; high ambient temperature near the flutes, continuous load, paper dust.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Folder-gluer:&lt;/strong&gt; timing belts and V-belts on folding rollers; registration matters.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Die cutter:&lt;/strong&gt; shock every stroke; banded sets and slip protection.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Conveyors and stackers:&lt;/strong&gt; low power, dusty, many small pulleys.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="specification"&gt;Specification&lt;/h2&gt;
+&lt;p&gt;Near heat, use CR or EPDM depending on the measured guard temperature; keep the belt out of the hot-air path where the design allows. For registration drives, ask for low-stretch cord and matched sets measured on the same rig. For conveyors, cogged belts on small rollers.&lt;/p&gt;
+&lt;h2 id="paper-dust"&gt;Paper dust&lt;/h2&gt;
+&lt;p&gt;Paper dust is hygroscopic and mildly abrasive. It packs into grooves and, mixed with lubricant mist, forms a paste. Clean grooves with a dry brush weekly; never wash a belt run with water in a dry plant.&lt;/p&gt;
+&lt;h2 id="timing-checks"&gt;Timing checks&lt;/h2&gt;
+&lt;p&gt;After any belt change on a folder-gluer, run a waste sheet and check the fold position before production. A one-millimetre belt difference is a visible fold error.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Cross-referencing a V-belt by dimensions, not by brand name</title><link>https://caumert.com/knowledge/selection/v-belt-cross-reference-by-dimensions/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/selection/v-belt-cross-reference-by-dimensions/</guid><description>&lt;p&gt;Cross-referencing starts with three measurements and one conversion.&lt;/p&gt;
+&lt;h2 id="step-1--measure-the-section"&gt;Step 1 — measure the section&lt;/h2&gt;
+&lt;p&gt;Top width and height identify the section family:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;10 mm × 6 mm ≈ Z / O / 3L / 10&lt;/li&gt;
+&lt;li&gt;13 mm × 8 mm ≈ A / 4L / 13&lt;/li&gt;
+&lt;li&gt;17 mm × 11 mm ≈ B / 5L / 17&lt;/li&gt;
+&lt;li&gt;22 mm × 14 mm ≈ C&lt;/li&gt;
+&lt;li&gt;32 mm × 19 mm ≈ D&lt;/li&gt;
+&lt;li&gt;SPB 16.3 × 13, SPA 12.7 × 10, SPZ 9.7 × 8, SPC 22 × 18&lt;/li&gt;
+&lt;li&gt;3V 9.7 × 8, 5V 15.8 × 13.5, 8V 25.4 × 23&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Near-matches matter: SPB and B differ in height and angle; fitting the wrong one grinds the groove.&lt;/p&gt;
+&lt;h2 id="step-2--measure-length-on-one-basis"&gt;Step 2 — measure length on one basis&lt;/h2&gt;
+&lt;p&gt;Measure the inside length with a tape, or the outside length over the back. Convert:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Li → Ld: add the section constant (for example +40 mm on SPB)&lt;/li&gt;
+&lt;li&gt;Ld → La: add the outside constant&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The converter on this site does the arithmetic for the sections we stock.&lt;/p&gt;
+&lt;h2 id="step-3--only-then-read-the-brand-code"&gt;Step 3 — only then read the brand code&lt;/h2&gt;
+&lt;p&gt;Gates, Optibelt, ContiTech, Bando and Mitsuboshi each name the same belt differently. A code is useful to confirm, not to define.&lt;/p&gt;
+&lt;h2 id="what-to-send-for-a-quote"&gt;What to send for a quote&lt;/h2&gt;
+&lt;p&gt;Top width, height, measured length and how you measured it, plus a photo of the stamping. With those four items any belt can be matched without a brand name.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Packing house and grading line drives — washdown, fruit acid and small pulleys</title><link>https://caumert.com/knowledge/agriculture/packing-house-grading-line-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/packing-house-grading-line-drives/</guid><description>&lt;p&gt;Packing houses are wet factories. The same line that grades tomatoes in July runs peaches in August, and the wash water carries soil, wax and fruit acid into every guard.&lt;/p&gt;
+&lt;h2 id="duty-profile"&gt;Duty profile&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Low power, many small pulleys.&lt;/strong&gt; Brush rollers, sizing chains, transfer conveyors.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Washdown every night.&lt;/strong&gt; Water and detergent reach the belt run.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Acid and sugar.&lt;/strong&gt; Fruit juice attacks some compounds and softens dust into a sticky film.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="compound-and-construction"&gt;Compound and construction&lt;/h2&gt;
+&lt;p&gt;EPDM handles water, detergent and ozone; CR is the practical choice where a little oil from the packing machinery is also present. Avoid open NR/SBR belts in a washdown area — they swell, then glaze.&lt;/p&gt;
+&lt;p&gt;Cogged belts are the default on small rollers: they bend around a 60–80 mm pulley without the internal heat that kills a wrapped belt at that radius.&lt;/p&gt;
+&lt;h2 id="hardware-details-that-decide-life"&gt;Hardware details that decide life&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Pulleys:&lt;/strong&gt; stainless or coated; rust scale on a cast pulley is abrasive.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Guards:&lt;/strong&gt; drilled or slotted at the low point so water leaves; a guard that holds water breeds corrosion and slip.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Take-up:&lt;/strong&gt; accessible without tools, because nobody adjusts what takes ten minutes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Bearings:&lt;/strong&gt; washdown-rated seals. A failing bearing drags the belt and looks like belt slip.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="nightly-and-weekly-routine"&gt;Nightly and weekly routine&lt;/h2&gt;
+&lt;p&gt;At washdown, leave guards open to dry where the design allows. Weekly: check tension, look for glazed flanks, feel pulley rims for rust. Seasonal: replace belts as a set on multi-belt drives, not one at a time.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Rice mill and flour mill drives — dust, continuous load and belt choice</title><link>https://caumert.com/knowledge/agriculture/rice-mill-and-flour-mill-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/rice-mill-and-flour-mill-drives/</guid><description>&lt;p&gt;Rice and flour milling is a continuous, dusty duty. The machines are simple — husker, polisher, aspirator, bucket elevator, fan — and almost every one of them is belt driven.&lt;/p&gt;
+&lt;h2 id="the-failure-pattern"&gt;The failure pattern&lt;/h2&gt;
+&lt;p&gt;In a mill, belts do not usually break. They:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;wear on the flanks until the belt sits too deep in the groove;&lt;/li&gt;
+&lt;li&gt;stretch on the elevator head shaft until the take-up runs out;&lt;/li&gt;
+&lt;li&gt;glaze and squeal on the fan drive after a bearing starts to seize.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Husk and bran dust is abrasive. Once it packs into a groove it acts like sandpaper on every pass of the belt.&lt;/p&gt;
+&lt;h2 id="what-to-specify"&gt;What to specify&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Enclosed, vented guards.&lt;/strong&gt; Open belt runs in a mill coat everything downstream in dust.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Matched sets on the elevator.&lt;/strong&gt; Two belts on the head shaft must share load; a mixed pair means one belt does all the work.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cogged belts on small fan pulleys.&lt;/strong&gt; More flexible, cooler running, less slip at speed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CR where oil mist from gearboxes is present&lt;/strong&gt;, otherwise NR/SBR is adequate.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="alignment-and-take-up"&gt;Alignment and take-up&lt;/h2&gt;
+&lt;p&gt;The bucket elevator is the usual trouble spot: head and boot shafts must be parallel, or the belt walks and rubs the casing. Check the take-up travel — a belt that has used all the adjustment is a belt that will slip next week.&lt;/p&gt;
+&lt;h2 id="a-daily-habit-that-pays"&gt;A daily habit that pays&lt;/h2&gt;
+&lt;p&gt;Listen at start-up. A mill that sounds different at 6 a.m. is telling you a bearing, a pulley or a belt has changed overnight. Squeal on a fan drive is a bearing warning more often than a belt warning.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Sawmill and woodworking drives — chips, resin and shock loads</title><link>https://caumert.com/knowledge/heavy/sawmill-and-woodworking-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/sawmill-and-woodworking-drives/</guid><description>&lt;p&gt;Sawmills and woodworking shops share one duty: a drive that is open to chips, dust and resin, and that takes a shock when a blade or feed roll jams.&lt;/p&gt;
+&lt;h2 id="machines-and-their-drives"&gt;Machines and their drives&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Band saw / resaw:&lt;/strong&gt; flywheel mass plus a jam equals a very short, very sharp overload.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Chipper:&lt;/strong&gt; heavy rotor, high inertia, and a feed that can stall.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Edger, sander, planer:&lt;/strong&gt; high speed, small pulleys, resin build-up.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dust extraction fan:&lt;/strong&gt; continuous, abrasive, and often neglected.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="specification"&gt;Specification&lt;/h2&gt;
+&lt;p&gt;Banded sets on chipper and resaw drives: the shock is shared and the belts cannot jump a groove. Cogged belts on sander and small-pulley drives run cooler. Where resin builds up, a wrapped belt with a smooth back sheds it better than a raw-edge belt with a textured back.&lt;/p&gt;
+&lt;h2 id="cleaning-resin"&gt;Cleaning resin&lt;/h2&gt;
+&lt;p&gt;Resin on a pulley changes friction and traps chips. Clean with a compatible solvent, never with a sharp scraper that scores the groove. Check the groove profile afterwards: a scored groove wears belts fast.&lt;/p&gt;
+&lt;h2 id="alignment-after-every-blade-change"&gt;Alignment after every blade change&lt;/h2&gt;
+&lt;p&gt;Blade changes move the wheel or the motor mount. Re-check pulley alignment and tension afterwards; most &amp;ldquo;belt problems&amp;rdquo; that start the day after maintenance started with the maintenance.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Scooter CVT belts, rollers and sliding shoes — what wears together</title><link>https://caumert.com/knowledge/machines/scooter-variator-rollers-and-sliding-shoes/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/machines/scooter-variator-rollers-and-sliding-shoes/</guid><description>&lt;p&gt;Scooter CVT drives — GY6 and its copies, Honda PCX, Yamaha, Piaggio — run a wide, thin belt between two variable pulleys. The belt is only one wear part in the system.&lt;/p&gt;
+&lt;h2 id="the-four-wear-parts"&gt;The four wear parts&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Belt.&lt;/strong&gt; Wears on the flanks, loses width, glazes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rollers.&lt;/strong&gt; Develop flats; flat rollers make the engine hold a lower ratio and the belt run hot.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sliding shoes.&lt;/strong&gt; Groove and stick; the variator stops moving smoothly.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clutch and springs.&lt;/strong&gt; Weak springs change engagement speed, which changes belt load.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="belt-measurement"&gt;Belt measurement&lt;/h2&gt;
+&lt;p&gt;Measure three things: &lt;strong&gt;length (Ld or pitch), top width and thickness/angle&lt;/strong&gt;. A belt 1 mm narrower than spec sits lower in the pulley, changes the ratio and slips. Length alone is not enough.&lt;/p&gt;
+&lt;h2 id="compound"&gt;Compound&lt;/h2&gt;
+&lt;p&gt;Scooter CVT belts run hot and take shock at engagement. Aramid-cord, CR-based belts handle that; cheap NR belts stretch and glaze in a few hundred kilometres.&lt;/p&gt;
+&lt;h2 id="service-pattern"&gt;Service pattern&lt;/h2&gt;
+&lt;p&gt;At every belt change: inspect rollers for flats, shoes for grooves, clutch shoes for wear, and clean the pulley faces. A glazed pulley face re-glazes a new belt quickly.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Textile mill drives — carding, drawing and winding belts in a fibre-filled room</title><link>https://caumert.com/knowledge/heavy/textile-mill-spinning-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/textile-mill-spinning-drives/</guid><description>&lt;p&gt;A textile mill is a dust factory with precise timing. Carding, drawing, roving, ring spinning and winding all depend on belts that hold speed.&lt;/p&gt;
+&lt;h2 id="the-two-enemies"&gt;The two enemies&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Fibre fly.&lt;/strong&gt; Airborne fibre packs into grooves and around shafts. Once it wraps a pulley it changes the effective diameter and the belt starts to slip or run hot.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Humidity.&lt;/strong&gt; Mills humidify to control static in the yarn. That humidity also reaches the belt: NR/SBR absorbs it, swells slightly and loses modulus. CR and EPDM hold dimension better.&lt;/p&gt;
+&lt;h2 id="anti-static-matters"&gt;Anti-static matters&lt;/h2&gt;
+&lt;p&gt;Where dust and fibre are present, a belt that accumulates static is a fire risk. Belts to ISO 1813 carry a conductive path; ask for the antistatic grade explicitly on carding and cleaning machinery.&lt;/p&gt;
+&lt;h2 id="specification-notes"&gt;Specification notes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Narrow sections (SPZ, SPA) on the high-speed spindles and winding heads.&lt;/li&gt;
+&lt;li&gt;Cogged belts where pulley diameters are small and speeds high.&lt;/li&gt;
+&lt;li&gt;Matched sets on multi-belt drives — a mixed set throws the draft ratio off.&lt;/li&gt;
+&lt;li&gt;Guards with felt seals on the worst dust points, cleaned on a schedule rather than when the line stops.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="maintenance-rhythm"&gt;Maintenance rhythm&lt;/h2&gt;
+&lt;p&gt;Weekly: blow out grooves, check for wrapped fibre on shafts, feel pulley temperature. Monthly: tension and alignment. On spindle tapes and apron belts this is a different product; the V-belt side is the main drive and the fan.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>TMR feed mixer wagon drives — shock, dust and reverse running</title><link>https://caumert.com/knowledge/agriculture/tmr-feed-mixer-wagon-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/tmr-feed-mixer-wagon-drives/</guid><description>&lt;p&gt;Feed mixer wagons are the hardest working belt drive on a livestock farm. The auger turns slowly, at high torque, through material that changes density every load.&lt;/p&gt;
+&lt;h2 id="where-the-shock-comes-from"&gt;Where the shock comes from&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Starting with the mixer full. The motor has to break the auger loose from packed silage.&lt;/li&gt;
+&lt;li&gt;Frozen or baled material. A block travels up the auger and stops it for a moment before the clutch slips.&lt;/li&gt;
+&lt;li&gt;Reverse running to clear a bridge. Many wagons reverse the auger, which loads the belt on the back side.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="belt-construction"&gt;Belt construction&lt;/h2&gt;
+&lt;p&gt;A wrapped classical or narrow belt handles the load; a &lt;strong&gt;banded set&lt;/strong&gt; is better because the shock is shared and one belt cannot jump a groove. Where the drive pulley is small, a cogged belt runs cooler and survives the repeated starts.&lt;/p&gt;
+&lt;h2 id="the-clutch-is-part-of-the-drive"&gt;The clutch is part of the drive&lt;/h2&gt;
+&lt;p&gt;A slip clutch that has seized turns the belt into the fuse. Check it at the start of every season: slip it deliberately, clean the plates, set it to the maker&amp;rsquo;s torque. A clutch that slips too easily polishes the belt and smells of rubber in the yard.&lt;/p&gt;
+&lt;h2 id="weekly-checks-during-the-season"&gt;Weekly checks during the season&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Tension by deflection on the longest span.&lt;/li&gt;
+&lt;li&gt;Belt temperature after a load — hot enough to hurt means slip, not load.&lt;/li&gt;
+&lt;li&gt;Dust on the guard: a full guard keeps chips out but traps heat, so clean the vents.&lt;/li&gt;
+&lt;li&gt;Pulley alignment after the first loads — the gearbox mounts settle.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Truck accessory drives — 6PK, 8PK and why the rib count matters</title><link>https://caumert.com/knowledge/machines/truck-accessory-poly-v-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/machines/truck-accessory-poly-v-drives/</guid><description>&lt;p&gt;A heavy truck accessory drive is a single poly-V belt around six to eight pulleys, with an automatic tensioner. The belt number reads as ribs plus pitch length, for example 8PK 1120 — eight ribs, PK profile, 1120 mm pitch length.&lt;/p&gt;
+&lt;h2 id="reading-the-number"&gt;Reading the number&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ribs:&lt;/strong&gt; 6PK, 8PK, 10PK. Rib count sets how much power the belt can carry.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Section:&lt;/strong&gt; PK is the automotive poly-V profile; PJ and PL are smaller and larger.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Length:&lt;/strong&gt; pitch length in millimetres.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A belt with the right length and the wrong rib count will run, slip and destroy itself. Measure the old belt&amp;rsquo;s rib count before ordering.&lt;/p&gt;
+&lt;h2 id="what-actually-fails"&gt;What actually fails&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Tensioner.&lt;/strong&gt; The spring weakens, the arm seizes, or the pulley bearing goes. A seized tensioner polishes the belt back.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Alignment.&lt;/strong&gt; A mis-set alternator or a bent bracket makes the belt walk and chirp.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contamination.&lt;/strong&gt; Oil from a leaking front cover, or water splash, causes slip and noise.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Length stretch.&lt;/strong&gt; Poly-V belts stretch little, but a belt at the end of the tensioner travel is a belt that is about to slip.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="replacement-discipline"&gt;Replacement discipline&lt;/h2&gt;
+&lt;p&gt;Replace the belt and inspect the tensioner together. On a truck, a belt that fails at speed takes the fan and sometimes the radiator with it.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Why a new automotive belt chirps — misalignment, tensioner and rib seating</title><link>https://caumert.com/knowledge/machines/automotive-belt-noise-misalignment/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/machines/automotive-belt-noise-misalignment/</guid><description>&lt;p&gt;Automotive poly-V belts chirp for a narrow set of reasons. The sound comes from the ribs sliding rather than gripping — a small, high-frequency slip.&lt;/p&gt;
+&lt;h2 id="the-usual-causes"&gt;The usual causes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ribs not seated.&lt;/strong&gt; After fitting, the belt must be run briefly and re-checked; a rib sitting on a pulley shoulder instead of in its groove chirps immediately.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tensioner at the end of travel.&lt;/strong&gt; A belt slightly too long leaves the tensioner near its limit; the tension is low and the chirp appears cold.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pulley runout or alignment.&lt;/strong&gt; A bent bracket or a worn bearing tilts the pulley; the belt walks and the ribs rub.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contamination.&lt;/strong&gt; Coolant or oil on a pulley face makes the ribs slip until it burns off — or forever, if the leak continues.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="diagnosis-order"&gt;Diagnosis order&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Run the engine and watch the belt tracking.&lt;/li&gt;
+&lt;li&gt;Check every rib in every groove by hand (engine off).&lt;/li&gt;
+&lt;li&gt;Measure tensioner arm position against the marks.&lt;/li&gt;
+&lt;li&gt;Check pulley runout with a dial gauge where available.&lt;/li&gt;
+&lt;li&gt;Only then replace the belt.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="what-not-to-do"&gt;What not to do&lt;/h2&gt;
+&lt;p&gt;Do not fit a shorter belt to &amp;ldquo;tighten it up&amp;rdquo;. Over-tension loads the tensioner and the front bearing, and the chirp becomes a bearing whine.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Workshop compressors and machine tools — the belts behind the air line</title><link>https://caumert.com/knowledge/heavy/workshop-compressor-and-machine-tool-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/workshop-compressor-and-machine-tool-drives/</guid><description>&lt;p&gt;A piston or screw compressor is a load that cycles: run, unload, run. Every start is a shock, and the drive runs hot because the guard is designed for noise, not airflow.&lt;/p&gt;
+&lt;h2 id="compressor-drives"&gt;Compressor drives&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Piston compressors:&lt;/strong&gt; two or three A/B or SPB belts, often in a tight guard. Heat and oil mist are both present → CR.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Screw compressors:&lt;/strong&gt; usually direct or gear driven; where a belt is used it is a banded set at high speed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Unloader cycling:&lt;/strong&gt; every cycle loads the belt again. A loose belt slips at each start and glazes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="machine-tools"&gt;Machine tools&lt;/h2&gt;
+&lt;p&gt;Lathes, drills, mills and saws: short centre distances, small pulleys, and a operator who changes speed by moving the belt. Here the belt must bend easily — cogged, or a variable-speed belt on the older Reeves drives.&lt;/p&gt;
+&lt;h2 id="the-energy-argument"&gt;The energy argument&lt;/h2&gt;
+&lt;p&gt;A belt run 10 % under tension slips a few percent continuously. On a compressor that runs eight hours a day, that slip is measurable on the electricity bill. Tension is not a comfort item.&lt;/p&gt;
+&lt;h2 id="checks"&gt;Checks&lt;/h2&gt;
+&lt;p&gt;Monthly: tension by deflection, belt temperature after a cycle, oil mist on the guard floor, pulley alignment. Yearly: replace as a set, check the motor pulley groove.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Forage harvester drives: where the belt load actually comes from</title><link>https://caumert.com/knowledge/agriculture/forage-harvester-drive-belts/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/agriculture/forage-harvester-drive-belts/</guid><description>&lt;p&gt;A forage harvester drive sees two kinds of load: steady torque through the blower and cutterhead, and shock loads when something hard goes through the machine. Belts survive steady torque well; they die from shock, and from the misalignment that follows every maintenance session.&lt;/p&gt;
 &lt;h2 id="the-shock-path"&gt;The shock path&lt;/h2&gt;
 &lt;p&gt;When a stone or a piece of metal passes the cutterhead, the drive sees a torque spike in milliseconds. The belt stretches, the tensioner takes a hit, and the belt can jump a groove. After two or three such events the belt has a loose spot and starts to run hot at that point.&lt;/p&gt;
 &lt;p&gt;Practical protection:&lt;/p&gt;

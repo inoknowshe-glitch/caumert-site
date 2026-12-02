@@ -1,4 +1,54 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Selection &amp; sizing | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/selection/</link><atom:link href="https://caumert.com/knowledge/selection/index.xml" rel="self" type="application/rss+xml"/><description>Selection &amp; sizing</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Selection &amp; sizing</title><link>https://caumert.com/knowledge/selection/</link></image><item><title>Working out belt length from pulley diameter and centre distance</title><link>https://caumert.com/knowledge/selection/belt-length-from-centre-distance/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/belt-length-from-centre-distance/</guid><description>&lt;p&gt;When a belt number has worn off, the drive itself is the catalogue. Length follows from pulley size and centre distance.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Selection &amp; sizing | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/selection/</link><atom:link href="https://caumert.com/knowledge/selection/index.xml" rel="self" type="application/rss+xml"/><description>Selection &amp; sizing</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Selection &amp; sizing</title><link>https://caumert.com/knowledge/selection/</link></image><item><title>Belts above 90 °C — ovens, kilns and hot-air fans</title><link>https://caumert.com/knowledge/selection/high-temperature-and-oven-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/selection/high-temperature-and-oven-drives/</guid><description>&lt;p&gt;A belt in a hot-air fan or an oven conveyor lives in air, not in contact with the hot product. That makes the air temperature, not the process temperature, the number that matters.&lt;/p&gt;
+&lt;h2 id="compound-limits-published-typical"&gt;Compound limits (published, typical)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;NR/SBR:&lt;/strong&gt; comfortable to about 70 °C; above that, hardening and cracking.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CR:&lt;/strong&gt; about 90–100 °C continuous; good also against oil mist.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EPDM:&lt;/strong&gt; about 120–130 °C, and the best choice for steam and hot wet air.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;HNBR:&lt;/strong&gt; similar heat range to EPDM with oil resistance added.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;These are compound limits, not guarantees: the cord, the adhesion system and the cure all move the number. We quote the limit used for the batch on the datasheet.&lt;/p&gt;
+&lt;h2 id="rule-of-thumb-on-life"&gt;Rule of thumb on life&lt;/h2&gt;
+&lt;p&gt;Belt life roughly halves for every 10 °C above the comfortable range for the compound. That is why a fan drive that runs 20 °C too hot eats belts every season.&lt;/p&gt;
+&lt;h2 id="design-fixes-before-compound-fixes"&gt;Design fixes before compound fixes&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Move the belt out of the hot-air path — a deflector costs less than HNBR.&lt;/li&gt;
+&lt;li&gt;Ventilate the guard: slots at the low point and a chimney at the top.&lt;/li&gt;
+&lt;li&gt;Check pulley alignment hot as well as cold; metal grows.&lt;/li&gt;
+&lt;li&gt;Keep the belt away from radiant heat from a burner or a kiln shell.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="when-the-drive-is-already-hot"&gt;When the drive is already hot&lt;/h2&gt;
+&lt;p&gt;Use EPDM, cogged construction where pulleys are small, and a slightly larger pulley if the design allows — lower belt temperature beats a better compound.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Cross-referencing a V-belt by dimensions, not by brand name</title><link>https://caumert.com/knowledge/selection/v-belt-cross-reference-by-dimensions/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/selection/v-belt-cross-reference-by-dimensions/</guid><description>&lt;p&gt;Cross-referencing starts with three measurements and one conversion.&lt;/p&gt;
+&lt;h2 id="step-1--measure-the-section"&gt;Step 1 — measure the section&lt;/h2&gt;
+&lt;p&gt;Top width and height identify the section family:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;10 mm × 6 mm ≈ Z / O / 3L / 10&lt;/li&gt;
+&lt;li&gt;13 mm × 8 mm ≈ A / 4L / 13&lt;/li&gt;
+&lt;li&gt;17 mm × 11 mm ≈ B / 5L / 17&lt;/li&gt;
+&lt;li&gt;22 mm × 14 mm ≈ C&lt;/li&gt;
+&lt;li&gt;32 mm × 19 mm ≈ D&lt;/li&gt;
+&lt;li&gt;SPB 16.3 × 13, SPA 12.7 × 10, SPZ 9.7 × 8, SPC 22 × 18&lt;/li&gt;
+&lt;li&gt;3V 9.7 × 8, 5V 15.8 × 13.5, 8V 25.4 × 23&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Near-matches matter: SPB and B differ in height and angle; fitting the wrong one grinds the groove.&lt;/p&gt;
+&lt;h2 id="step-2--measure-length-on-one-basis"&gt;Step 2 — measure length on one basis&lt;/h2&gt;
+&lt;p&gt;Measure the inside length with a tape, or the outside length over the back. Convert:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Li → Ld: add the section constant (for example +40 mm on SPB)&lt;/li&gt;
+&lt;li&gt;Ld → La: add the outside constant&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The converter on this site does the arithmetic for the sections we stock.&lt;/p&gt;
+&lt;h2 id="step-3--only-then-read-the-brand-code"&gt;Step 3 — only then read the brand code&lt;/h2&gt;
+&lt;p&gt;Gates, Optibelt, ContiTech, Bando and Mitsuboshi each name the same belt differently. A code is useful to confirm, not to define.&lt;/p&gt;
+&lt;h2 id="what-to-send-for-a-quote"&gt;What to send for a quote&lt;/h2&gt;
+&lt;p&gt;Top width, height, measured length and how you measured it, plus a photo of the stamping. With those four items any belt can be matched without a brand name.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Working out belt length from pulley diameter and centre distance</title><link>https://caumert.com/knowledge/selection/belt-length-from-centre-distance/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/belt-length-from-centre-distance/</guid><description>&lt;p&gt;When a belt number has worn off, the drive itself is the catalogue. Length follows from pulley size and centre distance.&lt;/p&gt;
 &lt;h2 id="the-open-drive-formula"&gt;The open-drive formula&lt;/h2&gt;
 &lt;p&gt;For two pulleys, diameters D and d, centre distance C:&lt;/p&gt;
 &lt;p&gt;L = 2C + 1.57(D + d) + (D − d)² / 4C&lt;/p&gt;

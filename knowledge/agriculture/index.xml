@@ -1,4 +1,89 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Agriculture &amp; off-highway drives | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/agriculture/</link><atom:link href="https://caumert.com/knowledge/agriculture/index.xml" rel="self" type="application/rss+xml"/><description>Agriculture &amp; off-highway drives</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Agriculture &amp; off-highway drives</title><link>https://caumert.com/knowledge/agriculture/</link></image><item><title>Forage harvester drives: where the belt load actually comes from</title><link>https://caumert.com/knowledge/agriculture/forage-harvester-drive-belts/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/agriculture/forage-harvester-drive-belts/</guid><description>&lt;p&gt;A forage harvester drive sees two kinds of load: steady torque through the blower and cutterhead, and shock loads when something hard goes through the machine. Belts survive steady torque well; they die from shock, and from the misalignment that follows every maintenance session.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Agriculture &amp; off-highway drives | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/agriculture/</link><atom:link href="https://caumert.com/knowledge/agriculture/index.xml" rel="self" type="application/rss+xml"/><description>Agriculture &amp; off-highway drives</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Agriculture &amp; off-highway drives</title><link>https://caumert.com/knowledge/agriculture/</link></image><item><title>Center-pivot irrigation and pump drives — belts in sun, dust and water</title><link>https://caumert.com/knowledge/agriculture/irrigation-pivot-and-pump-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/irrigation-pivot-and-pump-drives/</guid><description>&lt;p&gt;An irrigation pivot is a slow, high-torque drive that runs unattended. Each tower carries a gearmotor and a short belt run to the wheel reduction; the wellhead carries a pump driven by a larger V-belt or banded set. Both live outdoors.&lt;/p&gt;
+&lt;h2 id="what-the-duty-does-to-a-belt"&gt;What the duty does to a belt&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;UV and ozone.&lt;/strong&gt; Plain NR/SBR cracks on the back first. EPDM is the compound that survives years of sun; CR is the cheaper compromise where oil mist is also present.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Water and grit.&lt;/strong&gt; Splash does not destroy a belt by itself, but it carries abrasive dust into the groove. Worn grooves then wear the belt faster than the belt wears itself.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Start-stop on a timer.&lt;/strong&gt; A pivot starts against a full pipe and wet soil. The motor pulls starting current, the belt takes the shock, and a loose belt slips for a second every start.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="the-pump-side"&gt;The pump side&lt;/h2&gt;
+&lt;p&gt;Wellhead pumps run long hours at near-constant load. Two checks matter more than the belt brand: pulley alignment, and whether the groove has worn to the point where the belt bottoms out. A belt that sits on its base instead of its flanks is already slipping.&lt;/p&gt;
+&lt;h2 id="specification-that-holds-up"&gt;Specification that holds up&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;EPDM for pivot and outdoor pump drives; CR where gearbox oil mist is present.&lt;/li&gt;
+&lt;li&gt;Cogged construction where the small pulley is under the minimum diameter for the section.&lt;/li&gt;
+&lt;li&gt;Banded sets on the pump where two or three belts share the load.&lt;/li&gt;
+&lt;li&gt;Guard with drain holes — a guard that holds water is worse than no guard.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="service-interval"&gt;Service interval&lt;/h2&gt;
+&lt;p&gt;Walk the pivot once a season: belt tension by deflection, groove wear with a profile gauge, guard bolts, and the gearbox oil level that usually causes the belt failure people blame on the belt. Tension again after the first week — new belts settle. Related reading:
+,
+.&lt;/p&gt;</description></item><item><title>Packing house and grading line drives — washdown, fruit acid and small pulleys</title><link>https://caumert.com/knowledge/agriculture/packing-house-grading-line-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/packing-house-grading-line-drives/</guid><description>&lt;p&gt;Packing houses are wet factories. The same line that grades tomatoes in July runs peaches in August, and the wash water carries soil, wax and fruit acid into every guard.&lt;/p&gt;
+&lt;h2 id="duty-profile"&gt;Duty profile&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Low power, many small pulleys.&lt;/strong&gt; Brush rollers, sizing chains, transfer conveyors.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Washdown every night.&lt;/strong&gt; Water and detergent reach the belt run.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Acid and sugar.&lt;/strong&gt; Fruit juice attacks some compounds and softens dust into a sticky film.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="compound-and-construction"&gt;Compound and construction&lt;/h2&gt;
+&lt;p&gt;EPDM handles water, detergent and ozone; CR is the practical choice where a little oil from the packing machinery is also present. Avoid open NR/SBR belts in a washdown area — they swell, then glaze.&lt;/p&gt;
+&lt;p&gt;Cogged belts are the default on small rollers: they bend around a 60–80 mm pulley without the internal heat that kills a wrapped belt at that radius.&lt;/p&gt;
+&lt;h2 id="hardware-details-that-decide-life"&gt;Hardware details that decide life&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Pulleys:&lt;/strong&gt; stainless or coated; rust scale on a cast pulley is abrasive.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Guards:&lt;/strong&gt; drilled or slotted at the low point so water leaves; a guard that holds water breeds corrosion and slip.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Take-up:&lt;/strong&gt; accessible without tools, because nobody adjusts what takes ten minutes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Bearings:&lt;/strong&gt; washdown-rated seals. A failing bearing drags the belt and looks like belt slip.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="nightly-and-weekly-routine"&gt;Nightly and weekly routine&lt;/h2&gt;
+&lt;p&gt;At washdown, leave guards open to dry where the design allows. Weekly: check tension, look for glazed flanks, feel pulley rims for rust. Seasonal: replace belts as a set on multi-belt drives, not one at a time.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Rice mill and flour mill drives — dust, continuous load and belt choice</title><link>https://caumert.com/knowledge/agriculture/rice-mill-and-flour-mill-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/rice-mill-and-flour-mill-drives/</guid><description>&lt;p&gt;Rice and flour milling is a continuous, dusty duty. The machines are simple — husker, polisher, aspirator, bucket elevator, fan — and almost every one of them is belt driven.&lt;/p&gt;
+&lt;h2 id="the-failure-pattern"&gt;The failure pattern&lt;/h2&gt;
+&lt;p&gt;In a mill, belts do not usually break. They:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;wear on the flanks until the belt sits too deep in the groove;&lt;/li&gt;
+&lt;li&gt;stretch on the elevator head shaft until the take-up runs out;&lt;/li&gt;
+&lt;li&gt;glaze and squeal on the fan drive after a bearing starts to seize.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Husk and bran dust is abrasive. Once it packs into a groove it acts like sandpaper on every pass of the belt.&lt;/p&gt;
+&lt;h2 id="what-to-specify"&gt;What to specify&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Enclosed, vented guards.&lt;/strong&gt; Open belt runs in a mill coat everything downstream in dust.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Matched sets on the elevator.&lt;/strong&gt; Two belts on the head shaft must share load; a mixed pair means one belt does all the work.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cogged belts on small fan pulleys.&lt;/strong&gt; More flexible, cooler running, less slip at speed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CR where oil mist from gearboxes is present&lt;/strong&gt;, otherwise NR/SBR is adequate.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="alignment-and-take-up"&gt;Alignment and take-up&lt;/h2&gt;
+&lt;p&gt;The bucket elevator is the usual trouble spot: head and boot shafts must be parallel, or the belt walks and rubs the casing. Check the take-up travel — a belt that has used all the adjustment is a belt that will slip next week.&lt;/p&gt;
+&lt;h2 id="a-daily-habit-that-pays"&gt;A daily habit that pays&lt;/h2&gt;
+&lt;p&gt;Listen at start-up. A mill that sounds different at 6 a.m. is telling you a bearing, a pulley or a belt has changed overnight. Squeal on a fan drive is a bearing warning more often than a belt warning.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>TMR feed mixer wagon drives — shock, dust and reverse running</title><link>https://caumert.com/knowledge/agriculture/tmr-feed-mixer-wagon-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/tmr-feed-mixer-wagon-drives/</guid><description>&lt;p&gt;Feed mixer wagons are the hardest working belt drive on a livestock farm. The auger turns slowly, at high torque, through material that changes density every load.&lt;/p&gt;
+&lt;h2 id="where-the-shock-comes-from"&gt;Where the shock comes from&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Starting with the mixer full. The motor has to break the auger loose from packed silage.&lt;/li&gt;
+&lt;li&gt;Frozen or baled material. A block travels up the auger and stops it for a moment before the clutch slips.&lt;/li&gt;
+&lt;li&gt;Reverse running to clear a bridge. Many wagons reverse the auger, which loads the belt on the back side.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="belt-construction"&gt;Belt construction&lt;/h2&gt;
+&lt;p&gt;A wrapped classical or narrow belt handles the load; a &lt;strong&gt;banded set&lt;/strong&gt; is better because the shock is shared and one belt cannot jump a groove. Where the drive pulley is small, a cogged belt runs cooler and survives the repeated starts.&lt;/p&gt;
+&lt;h2 id="the-clutch-is-part-of-the-drive"&gt;The clutch is part of the drive&lt;/h2&gt;
+&lt;p&gt;A slip clutch that has seized turns the belt into the fuse. Check it at the start of every season: slip it deliberately, clean the plates, set it to the maker&amp;rsquo;s torque. A clutch that slips too easily polishes the belt and smells of rubber in the yard.&lt;/p&gt;
+&lt;h2 id="weekly-checks-during-the-season"&gt;Weekly checks during the season&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Tension by deflection on the longest span.&lt;/li&gt;
+&lt;li&gt;Belt temperature after a load — hot enough to hurt means slip, not load.&lt;/li&gt;
+&lt;li&gt;Dust on the guard: a full guard keeps chips out but traps heat, so clean the vents.&lt;/li&gt;
+&lt;li&gt;Pulley alignment after the first loads — the gearbox mounts settle.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Forage harvester drives: where the belt load actually comes from</title><link>https://caumert.com/knowledge/agriculture/forage-harvester-drive-belts/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/agriculture/forage-harvester-drive-belts/</guid><description>&lt;p&gt;A forage harvester drive sees two kinds of load: steady torque through the blower and cutterhead, and shock loads when something hard goes through the machine. Belts survive steady torque well; they die from shock, and from the misalignment that follows every maintenance session.&lt;/p&gt;
 &lt;h2 id="the-shock-path"&gt;The shock path&lt;/h2&gt;
 &lt;p&gt;When a stone or a piece of metal passes the cutterhead, the drive sees a torque spike in milliseconds. The belt stretches, the tensioner takes a hit, and the belt can jump a groove. After two or three such events the belt has a loose spot and starts to run hot at that point.&lt;/p&gt;
 &lt;p&gt;Practical protection:&lt;/p&gt;
