@@ -47,8 +47,10 @@
   <url><loc>https://caumert.com/knowledge/agriculture/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/baler-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/combine-harvester-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/agriculture/combine-header-belt-drive-wear/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/feed-line-barn-fans/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/field-failure-atlas/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/agriculture/forage-harvester-drive-belts/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/grain-auger-elevator/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/grain-dryer-and-elevator-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/greenhouse-horticulture/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -58,12 +60,16 @@
   <url><loc>https://caumert.com/knowledge/agriculture/potato-and-root-crop-equipment/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/pre-season-checklist/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/private-label-for-dealers/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/agriculture/rice-transplanter-belt-selection/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/rice-wheat-maize-harvest/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/agriculture/round-baler-belt-slip-and-bale-shape/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/section-id-on-farm-machines/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/sprayer-orchard-fans/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/agriculture/sprayer-pump-drive-belt-service/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/stocking-for-harvest/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/straw-chopper-forage-blower/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/sugarcane-cotton/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/knowledge/agriculture/tractor-poly-v-alternator-fan-drive/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/tractor-pto-fan-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/transplanter-and-seeder-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/knowledge/agriculture/variable-speed-farm-drives/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -1316,6 +1322,7 @@
   <url><loc>https://caumert.com/zh/sections/spz-section/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/sections/xpz-xpc/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/sections/z-section/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/zh/sizes/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/sizing/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/structures/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/zh/tags/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>

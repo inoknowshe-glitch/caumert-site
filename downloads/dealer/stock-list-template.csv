@@ -1,0 +1,4 @@
+﻿sku,brand,section,ld_mm,li_mm,compound,qty_on_hand,reorder_point,lead_time_days,last_cost_usd,notes
+SPB-2360,CAUMERT,SPB,2360,2300,CR,0,100,15,,
+A-1180,CAUMERT,A,1180,1155,CR,0,100,15,,
+8PK-1620,CAUMERT,8PK,1620,1600,EPDM,0,50,15,,
