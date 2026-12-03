@@ -366,10 +366,16 @@
     var v = INPUT.value;
     t = setTimeout(function(){ if (INDEX) search(v); }, 140);
   });
+  function scrollToRes(){
+    var el = COUNT && COUNT.parentNode ? COUNT.parentNode : RES;
+    if (!el) return;
+    var y = el.getBoundingClientRect().top + window.pageYOffset - 96;
+    if (y > window.pageYOffset + 40) window.scrollTo({ top: y, behavior: 'smooth' });
+  }
   document.querySelectorAll('.cm-finder-chips button').forEach(function(b){
-    b.addEventListener('click', function(){ INPUT.value = b.dataset.q; if (INDEX) search(b.dataset.q); INPUT.focus(); });
+    b.addEventListener('click', function(){ INPUT.value = b.dataset.q; if (INDEX) search(b.dataset.q); INPUT.focus(); scrollToRes(); });
   });
   var pre = new URLSearchParams(location.search).get('q');
   if (pre) INPUT.value = pre;
-  load().then(function(){ if (INPUT.value) search(INPUT.value); });
+  load().then(function(){ if (INPUT.value) { search(INPUT.value); setTimeout(scrollToRes, 500); } });
 })();
