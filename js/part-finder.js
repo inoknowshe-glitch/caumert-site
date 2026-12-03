@@ -9,8 +9,12 @@
   function norm(s){ return (s||'').toUpperCase().replace(/[\s\u3000]/g,'').replace(/×/g,'X'); }
 
   function clip(s, n){
-    s = String(s||'').replace(/\s+/g,' ').replace(/\s*\|[\s|—–-]*$/,'').trim();
-    if (s.length <= n) return s.replace(/[;,]+$/,'');
+    s = String(s||'').replace(/\[([^\]]*)\]\([^)]*\)/g,'$1').replace(/[*`]/g,'').replace(/\s+/g,' ').trim();
+    for (var g=0; g<3; g++){
+      s = s.replace(/\s*[|/·]\s*[|/·—–-]*\s*$/,'').replace(/[\s|/·,;:—–-]+$/,'');
+      s = s.replace(/\s*\|\s*[A-Z0-9]{1,3}\s*$/,'');
+    }
+    if (s.length <= n) return s;
     var cut = s.slice(0, n), sp = cut.lastIndexOf(' ');
     if (sp > n*0.6) cut = cut.slice(0, sp);
     return cut.replace(/[,;:.\-]+$/,'') + '…';
@@ -259,8 +263,8 @@
           + '<span class="cm-res-main"><b>'+ hl(x.t, norm(raw)) +'</b>'
           + '<i>'+ clip([x.y, x.o, x.s].filter(Boolean).join(' · '), 140) +'</i>'
           + '<u>'+x.b+'</u>'
+          + (x.p ? '<em class="cm-res-cat">'+PF_I18N.rowLink+'</em>' : '')
           + '</span><span class="cm-res-go">→</span></a>';
-        if (x.p) html += '<a class="cm-res-cat" href="'+x.u+'">'+PF_I18N.rowLink+'</a>';
       }
       html += '</div>';
     });
