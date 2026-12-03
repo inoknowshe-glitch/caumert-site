@@ -1,4 +1,168 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Agriculture &amp; off-highway drives | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/agriculture/</link><atom:link href="https://caumert.com/knowledge/agriculture/index.xml" rel="self" type="application/rss+xml"/><description>Agriculture &amp; off-highway drives</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Agriculture &amp; off-highway drives</title><link>https://caumert.com/knowledge/agriculture/</link></image><item><title>Center-pivot irrigation and pump drives — belts in sun, dust and water</title><link>https://caumert.com/knowledge/agriculture/irrigation-pivot-and-pump-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/irrigation-pivot-and-pump-drives/</guid><description>&lt;p&gt;An irrigation pivot is a slow, high-torque drive that runs unattended. Each tower carries a gearmotor and a short belt run to the wheel reduction; the wellhead carries a pump driven by a larger V-belt or banded set. Both live outdoors.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Agriculture &amp; off-highway drives | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/agriculture/</link><atom:link href="https://caumert.com/knowledge/agriculture/index.xml" rel="self" type="application/rss+xml"/><description>Agriculture &amp; off-highway drives</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 08:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Agriculture &amp; off-highway drives</title><link>https://caumert.com/knowledge/agriculture/</link></image><item><title>Aquaculture aerator and pump drives — 24/7 duty in salt and sun</title><link>https://caumert.com/knowledge/agriculture/aquaculture-aerator-and-pump-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/aquaculture-aerator-and-pump-drives/</guid><description>&lt;p&gt;Fish and shrimp farms run paddlewheel aerators and water pumps continuously through the growing season. The drive is simple — a motor, two pulleys and a belt — but the duty is continuous, outdoors and often in salt air.&lt;/p&gt;
+&lt;h2 id="the-environment-is-the-problem"&gt;The environment is the problem&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Continuous running.&lt;/strong&gt; A barn fan runs when it is hot; an aerator runs every hour of the grow-out.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sun.&lt;/strong&gt; Direct UV on a belt left exposed hardens the rubber compound and starts surface cracks.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Salt and spray.&lt;/strong&gt; Salt air plus water spray attacks the belt and corrodes the pulleys.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Night condensation.&lt;/strong&gt; The drive cools and gets wet every night, then starts again at dawn with a damp belt.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="what-to-specify"&gt;What to specify&lt;/h2&gt;
+&lt;p&gt;A quality wrapped belt in a compound suited to outdoor duty, sized with a service factor above one because the drive runs unattended. Where the motor pulley is small, a cogged belt runs cooler. Banded sets suit twin-belt aerator drives where one belt failing stops the paddle.&lt;/p&gt;
+&lt;h2 id="maintenance-that-actually-gets-done"&gt;Maintenance that actually gets done&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Weekly:&lt;/strong&gt; look for spray hitting the belt, clear debris from the guard, check tension.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Monthly:&lt;/strong&gt; inspect the pulleys for corrosion and the belt for cracks on the back and edges.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Season start:&lt;/strong&gt; replace any belt with visible cracks or a glazed band. A belt that fails at night can kill a pond&amp;rsquo;s stock before anyone notices.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Keep a spare belt on the farm. Aerator duty is continuous and a stalled paddle is an oxygen crash, not just a breakdown.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Cotton picker and stripper drives — fibre, heat and long days</title><link>https://caumert.com/knowledge/agriculture/cotton-picker-and-stripper-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/cotton-picker-and-stripper-drives/</guid><description>&lt;p&gt;Cotton harvest is a short, intense season. A picker works long days in heat, in dust, and in plant trash that wraps around anything that turns.&lt;/p&gt;
+&lt;h2 id="the-drive-load-in-a-cotton-field"&gt;The drive load in a cotton field&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Fibre wrap.&lt;/strong&gt; Cotton builds up on shafts and pulleys and drags until the belt overheats.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dust and defoliant.&lt;/strong&gt; Fine dust plus chemical residue makes a sticky abrasive on the grooves.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Heat.&lt;/strong&gt; Ambient heat plus a drive in a tight compartment means the belt runs near its limit all day.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Long shifts.&lt;/strong&gt; Twenty-hour days leave no window for a proper repair.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="where-to-look-first"&gt;Where to look first&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Fan and cleaning drives&lt;/strong&gt; — the highest-speed belts on the machine, and the first to glaze.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Spindle and drive belts&lt;/strong&gt; on the picking units, where trash accumulates fastest.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tension&lt;/strong&gt; — check at refuel with the machine stopped; a hot belt reads longer than a cold one, so set it cold.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="selection-notes"&gt;Selection notes&lt;/h2&gt;
+&lt;p&gt;Choose a wrapped belt with good heat and oil resistance; the engine compartment is hot and the hydraulic system is everywhere. On drives with two or three belts, fit a &lt;strong&gt;banded set&lt;/strong&gt; so a single belt cannot drop into a groove and run at the wrong speed.&lt;/p&gt;
+&lt;p&gt;Keep a full set of the belts the machine uses on the service truck. A dealer who can supply the exact section and length during cotton season keeps the customer; one who cannot loses the account to whoever can.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Grain cart and auger wagon drives — long slow belts under a full load</title><link>https://caumert.com/knowledge/agriculture/grain-cart-and-auger-wagon-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/grain-cart-and-auger-wagon-drives/</guid><description>&lt;p&gt;Grain carts and auger wagons look simple: one PTO, one gearbox, one or two belts. In practice the unloading auger is the highest-torque drive on the machine and it runs only when everything else is already hot and dusty.&lt;/p&gt;
+&lt;h2 id="the-duty-cycle-nobody-plans-for"&gt;The duty cycle nobody plans for&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The auger starts &lt;strong&gt;full of grain&lt;/strong&gt;. A loaded auger needs breakaway torque far above its running torque.&lt;/li&gt;
+&lt;li&gt;Unloading often happens &lt;strong&gt;while the cart is moving&lt;/strong&gt; over a headland, so the drive sees tilt and vibration at the same time.&lt;/li&gt;
+&lt;li&gt;Harvest runs late: the belt is asked to do its hardest work at the end of a fourteen-hour day.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="what-to-look-at-on-the-drive"&gt;What to look at on the drive&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Belt section and length.&lt;/strong&gt; These drives are usually classical or narrow V, quoted on the datum length. Ordering by the number printed on the old belt is only safe if the old belt is the right one.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pulley condition.&lt;/strong&gt; A worn unloading-auger pulley grooves deeper than the belt and the belt bottoms out, slips and burns without ever being overtightened.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Guard vents.&lt;/strong&gt; A sealed guard on a dusty machine traps heat; the belt cooks from the inside.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clutch or shear bolt.&lt;/strong&gt; If the unloading drive has one, it must be free. A seized clutch is the usual reason a cart eats a belt mid-season.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="field-spares-that-make-sense"&gt;Field spares that make sense&lt;/h2&gt;
+&lt;p&gt;A dealer supporting a harvest crew should carry the unloading-auger belt and the main drive belt for the models in the area, in the length actually fitted, plus one banded set for the biggest cart. A belt change in the field takes minutes; waiting for a part takes a day.&lt;/p&gt;
+&lt;p&gt;Tension is set by deflection on the longest span, with the auger empty and cool. Re-check after the first load: a new belt stretches once and then settles.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Mower conditioner roller drives — wet grass, high speed and no guard</title><link>https://caumert.com/knowledge/agriculture/mower-conditioner-roller-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/mower-conditioner-roller-drives/</guid><description>&lt;p&gt;A mower conditioner cuts and crushes grass in one pass. The cutter bar is usually gear-driven, but the conditioning rollers and the conveyor on wider machines are belt driven — and they live in the worst environment on the farm.&lt;/p&gt;
+&lt;h2 id="where-the-failures-come-from"&gt;Where the failures come from&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Grass wrap.&lt;/strong&gt; Long wet grass wraps around a roller shaft and grows until it drags on the belt or the guard.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Heat.&lt;/strong&gt; The drive sits inside a hood with no airflow, next to a gearbox that is already hot.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Small pulleys.&lt;/strong&gt; Roller drives use small pulleys to reach roller speed, so the belt bends sharply many times per minute.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Vibration.&lt;/strong&gt; An unbalanced roller or a failed bearing shows up first as a belt that walks off.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="checks-between-fields"&gt;Checks between fields&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Look for wrap on both roller ends and cut it away before it becomes a bearing problem.&lt;/li&gt;
+&lt;li&gt;Feel the roller bearings with the machine cold; a warm bearing is on its way out.&lt;/li&gt;
+&lt;li&gt;Check belt tension — mower belts are often set by a spring idler, and a weak spring means slip under load.&lt;/li&gt;
+&lt;li&gt;Look at the belt&amp;rsquo;s back for cracks; a cogged belt shows flex cracks early and warns you.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="choosing-the-belt"&gt;Choosing the belt&lt;/h2&gt;
+&lt;p&gt;Where the pulley is small, a &lt;strong&gt;cogged&lt;/strong&gt; belt runs cooler and lasts longer than a wrapped one, because the teeth absorb the bend. Where the drive is a single belt on a wide machine, a &lt;strong&gt;banded set&lt;/strong&gt; keeps the belts from whipping and jumping when the rollers load up.&lt;/p&gt;
+&lt;p&gt;When a belt has run hot, the pulley grooves glaze and a new belt will slip on them. Clean the grooves with a wire brush and solvent before fitting.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Poultry house fans and feed line drives — dust, ammonia and continuous air</title><link>https://caumert.com/knowledge/agriculture/poultry-house-fans-and-feed-lines/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/poultry-house-fans-and-feed-lines/</guid><description>&lt;p&gt;A modern poultry house depends on airflow. Tunnel fans, side-wall fans and feed-line augers are belt driven, and they run in air carrying dust, feathers and ammonia.&lt;/p&gt;
+&lt;h2 id="what-kills-belts-in-a-poultry-house"&gt;What kills belts in a poultry house&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Dust build-up.&lt;/strong&gt; Fine dust settles on the belt and pulleys and turns into a crust that slips and glazes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ammonia and moisture.&lt;/strong&gt; The litter emits ammonia; combined with condensation it attacks rubber and corrodes pulleys.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Continuous duty in summer.&lt;/strong&gt; Fans run flat out for weeks; heat plus dust is a compounding failure.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Concealed position.&lt;/strong&gt; A fan belt is often behind a shutter and nobody looks at it until the house is hot.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="practical-regime"&gt;Practical regime&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Before summer:&lt;/strong&gt; replace every fan belt that has run a full season, clean the grooves, check the fan turns freely.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Weekly:&lt;/strong&gt; clear dust from the drive and the guard, and check tension on feed-line drives.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Watch airflow, not belts.&lt;/strong&gt; A house that cannot hold its set-point is often a set of glazed belts, not a controller fault.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="choosing-the-belt"&gt;Choosing the belt&lt;/h2&gt;
+&lt;p&gt;Use an antistatic belt where dust and feed create a static risk, and a wrapped belt with good heat resistance on the fan drive. Feed-line augers are small-pulley drives; a cogged belt there runs cooler and copes with the frequent starts of a feed run.&lt;/p&gt;
+&lt;p&gt;Keep the spare belts inside a sealed bag, away from the house. A belt stored on a hook in an ammonia atmosphere ages before it is fitted.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Rotary tiller and power harrow drives — dust, stones and side load</title><link>https://caumert.com/knowledge/agriculture/rotary-tiller-and-power-harrow-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/rotary-tiller-and-power-harrow-drives/</guid><description>&lt;p&gt;A rotary tiller is the farm implement that punishes a belt drive hardest per hour of work. The rotor turns slowly at very high torque and meets stones, roots and wire several times a minute.&lt;/p&gt;
+&lt;h2 id="what-the-drive-actually-sees"&gt;What the drive actually sees&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Shock torque.&lt;/strong&gt; A stone stops the rotor for a fraction of a second; the motor keeps turning, so the belt absorbs the difference.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Side load.&lt;/strong&gt; A misaligned gearbox or a bent rotor shaft pulls the belt sideways against the pulley flange.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dust.&lt;/strong&gt; Tillage dust is abrasive and settles inside the guard, where it acts as a grinding paste on the pulley grooves.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="sizing-and-construction"&gt;Sizing and construction&lt;/h2&gt;
+&lt;p&gt;Size the drive on the peak torque the clutch allows through, not on the engine rating. A &lt;strong&gt;banded set&lt;/strong&gt; of two or three wrapped belts shares the shock and will not jump a groove when the rotor stops dead. On compact tractors with a single-belt drive, a cogged belt runs cooler because the teeth give the heat somewhere to go on the back bend.&lt;/p&gt;
+&lt;h2 id="the-slip-clutch-is-the-fuse"&gt;The slip clutch is the fuse&lt;/h2&gt;
+&lt;p&gt;Most rotavator gearboxes carry a friction clutch or a shear bolt. A clutch left seized for two seasons turns the belt into the fuse:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Slip it deliberately at the start of the season and let it chatter for a second.&lt;/li&gt;
+&lt;li&gt;Clean the plates, check the springs, set it to the implement maker&amp;rsquo;s torque.&lt;/li&gt;
+&lt;li&gt;After a stone strike, check the belt for a glazed band and the pulley for a warm spot.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="tension-and-alignment-on-a-dirty-drive"&gt;Tension and alignment on a dirty drive&lt;/h2&gt;
+&lt;p&gt;Set tension by deflection on the longest span with the rotor stopped and the guard open. After the first hour of work, re-check: the gearbox mounts settle under load and the belt loses its first stretch. A belt that has been running misaligned for a week will show a polished edge and a frayed side — that is a pulley alignment problem, not a belt quality problem.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Silage blower and bunker drives — high speed, wet crop, short season</title><link>https://caumert.com/knowledge/agriculture/silage-bunker-and-blower-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/silage-bunker-and-blower-drives/</guid><description>&lt;p&gt;A forage blower is a high-speed fan with a paddle impeller. It runs for two or three weeks a year and then sits for eleven months. Almost every failure happens in that short window, which makes preparation the whole game.&lt;/p&gt;
+&lt;h2 id="why-blower-drives-fail-early"&gt;Why blower drives fail early&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Imbalance.&lt;/strong&gt; A chipped paddle or a lump of frozen silage puts a once-per-revolution load on the shaft; the belt feels it as a pulse.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Speed.&lt;/strong&gt; Blower pulleys are small and the belt speed is high. A small pulley plus high speed is the worst combination for flex fatigue.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Wet crop and grit.&lt;/strong&gt; Silage juice plus sand makes a sticky abrasive that settles in the grooves.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Short seasons hide wear.&lt;/strong&gt; A belt stored on the machine through winter takes a set on the pulley curve.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="preparing-the-drive-before-the-season"&gt;Preparing the drive before the season&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Check the impeller for missing or bent paddles and have it balanced if it has been repaired.&lt;/li&gt;
+&lt;li&gt;Inspect the pulley grooves for a polished band at the bottom — that is the sign the belt has been bottoming out.&lt;/li&gt;
+&lt;li&gt;Fit a fresh belt if the old one has been on for more than two seasons, and keep the old one as a spare.&lt;/li&gt;
+&lt;li&gt;Set tension cold, then re-check after the first hour.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="running-it"&gt;Running it&lt;/h2&gt;
+&lt;p&gt;Listen at the start of each load. A blower that changes note is either choking or losing a belt. A belt that smells hot after a load is slipping, and a slipping belt on a blower is usually a tension or pulley problem rather than a belt problem.&lt;/p&gt;
+&lt;p&gt;Keep the intake low so stones stay out, and never clear a choke with the drive running. On trailed blowers, check the PTO shaft alignment: a shaft running at an angle shortens belt life as much as a bad pulley does.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Sugarcane harvester drives — mud, cane trash and continuous shock</title><link>https://caumert.com/knowledge/agriculture/sugarcane-harvester-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/sugarcane-harvester-drives/</guid><description>&lt;p&gt;Sugarcane harvesting is the heaviest field duty in agriculture per tonne of crop. The machine cuts, chops and cleans cane while moving through mud, and the base-cutter and chopper drives take the worst of it.&lt;/p&gt;
+&lt;h2 id="load-pattern"&gt;Load pattern&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Continuous high power&lt;/strong&gt; at the chopper and extractor fans.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Repeated shock&lt;/strong&gt; when a stool of cane or a stone enters the cut.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Water and mud&lt;/strong&gt; on everything, every day.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reverse running&lt;/strong&gt; to clear a choke — the belt is loaded on the back side.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="drives-to-watch"&gt;Drives to watch&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Base-cutter drive — often a banded set; a single belt failure there stops the machine.&lt;/li&gt;
+&lt;li&gt;Chopper and elevator drives — high power, frequent shock.&lt;/li&gt;
+&lt;li&gt;Extractor fan — high speed, dust loaded.&lt;/li&gt;
+&lt;li&gt;Clean-fan and primary-extractor drives — smaller belts, easy to neglect.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="practice-that-holds-up"&gt;Practice that holds up&lt;/h2&gt;
+&lt;p&gt;Set tension cold and check it at every shift change; cane machines work two or three shifts in season. Keep the slip clutches free and set to the maker&amp;rsquo;s torque — a seized clutch makes the belt the fuse. Wash the drive area at the end of the day but do not pressure-wash a hot belt.&lt;/p&gt;
+&lt;p&gt;Carry spares on the machine, not at the yard. In cane country the nearest dealer can be hours away and a stopped harvester costs more per hour than a full set of belts.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Center-pivot irrigation and pump drives — belts in sun, dust and water</title><link>https://caumert.com/knowledge/agriculture/irrigation-pivot-and-pump-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/agriculture/irrigation-pivot-and-pump-drives/</guid><description>&lt;p&gt;An irrigation pivot is a slow, high-torque drive that runs unattended. Each tower carries a gearmotor and a short belt run to the wheel reduction; the wellhead carries a pump driven by a larger V-belt or banded set. Both live outdoors.&lt;/p&gt;
 &lt;h2 id="what-the-duty-does-to-a-belt"&gt;What the duty does to a belt&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;UV and ozone.&lt;/strong&gt; Plain NR/SBR cracks on the back first. EPDM is the compound that survives years of sun; CR is the cheaper compromise where oil mist is also present.&lt;/li&gt;

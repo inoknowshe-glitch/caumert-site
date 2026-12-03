@@ -1,4 +1,26 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Selection &amp; sizing | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/selection/</link><atom:link href="https://caumert.com/knowledge/selection/index.xml" rel="self" type="application/rss+xml"/><description>Selection &amp; sizing</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Selection &amp; sizing</title><link>https://caumert.com/knowledge/selection/</link></image><item><title>Belts above 90 °C — ovens, kilns and hot-air fans</title><link>https://caumert.com/knowledge/selection/high-temperature-and-oven-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/selection/high-temperature-and-oven-drives/</guid><description>&lt;p&gt;A belt in a hot-air fan or an oven conveyor lives in air, not in contact with the hot product. That makes the air temperature, not the process temperature, the number that matters.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Selection &amp; sizing | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/selection/</link><atom:link href="https://caumert.com/knowledge/selection/index.xml" rel="self" type="application/rss+xml"/><description>Selection &amp; sizing</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 08:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Selection &amp; sizing</title><link>https://caumert.com/knowledge/selection/</link></image><item><title>Matching a belt to a machine — manual, plate or measurement</title><link>https://caumert.com/knowledge/selection/matching-a-belt-by-machine-manual/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/selection/matching-a-belt-by-machine-manual/</guid><description>&lt;p&gt;When a customer asks for a belt for a machine, the answer can come from three places. Knowing which to trust, and in what order, prevents most wrong-belt returns.&lt;/p&gt;
+&lt;h2 id="1-the-manual-or-parts-book"&gt;1. The manual or parts book&lt;/h2&gt;
+&lt;p&gt;The most reliable source: it gives the section, the length basis and often the quantity. Use the machine&amp;rsquo;s serial range, because makers change drives mid-production.&lt;/p&gt;
+&lt;h2 id="2-the-machine-plate-or-sticker"&gt;2. The machine plate or sticker&lt;/h2&gt;
+&lt;p&gt;Some machines carry a belt listing on the plate or under the hood. It is reliable when legible, but stickers get replaced and plates get misread.&lt;/p&gt;
+&lt;h2 id="3-the-old-belt"&gt;3. The old belt&lt;/h2&gt;
+&lt;p&gt;Only useful if you &lt;strong&gt;measure&lt;/strong&gt; it:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Top width and height give the section family.&lt;/li&gt;
+&lt;li&gt;Outside length, inside length and pitch length differ; note which basis the number uses.&lt;/li&gt;
+&lt;li&gt;Compare with the table for the section rather than assuming the printed number is the datum length.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="what-to-do-when-sources-disagree"&gt;What to do when sources disagree&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Measure the pulleys: groove width and depth tell you the section the drive was built for.&lt;/li&gt;
+&lt;li&gt;Measure the centre distance and pulley diameters, then calculate the belt length.&lt;/li&gt;
+&lt;li&gt;If the drive has been modified, the manual is wrong and the measurement is right.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Never fit a belt that is longer &amp;ldquo;to make it easier&amp;rdquo; — a longer belt runs slack, slips and overheats. A shorter belt overloads the bearings.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Belts above 90 °C — ovens, kilns and hot-air fans</title><link>https://caumert.com/knowledge/selection/high-temperature-and-oven-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/selection/high-temperature-and-oven-drives/</guid><description>&lt;p&gt;A belt in a hot-air fan or an oven conveyor lives in air, not in contact with the hot product. That makes the air temperature, not the process temperature, the number that matters.&lt;/p&gt;
 &lt;h2 id="compound-limits-published-typical"&gt;Compound limits (published, typical)&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;NR/SBR:&lt;/strong&gt; comfortable to about 70 °C; above that, hardening and cracking.&lt;/li&gt;

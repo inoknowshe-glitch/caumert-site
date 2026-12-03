@@ -1,4 +1,200 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Mining, construction &amp; heavy duty | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/heavy/</link><atom:link href="https://caumert.com/knowledge/heavy/index.xml" rel="self" type="application/rss+xml"/><description>Mining, construction &amp; heavy duty</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Mining, construction &amp; heavy duty</title><link>https://caumert.com/knowledge/heavy/</link></image><item><title>Aeration blower and sludge pump drives — damp, continuous and unforgiving</title><link>https://caumert.com/knowledge/heavy/wastewater-treatment-blower-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/wastewater-treatment-blower-drives/</guid><description>&lt;p&gt;Wastewater plants are continuous processes with wet air. Root blowers, sludge pumps, mixers, screens and clarifier drives all run belt-driven, and most of them are outside or in wet wells.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Mining, construction &amp; heavy duty | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/heavy/</link><atom:link href="https://caumert.com/knowledge/heavy/index.xml" rel="self" type="application/rss+xml"/><description>Mining, construction &amp; heavy duty</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 08:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Mining, construction &amp; heavy duty</title><link>https://caumert.com/knowledge/heavy/</link></image><item><title>Boiler forced-draft and induced-draft fan drives — heat, speed and continuous load</title><link>https://caumert.com/knowledge/heavy/boiler-forced-draft-fan-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/boiler-forced-draft-fan-drives/</guid><description>&lt;p&gt;Boilers depend on forced-draft and induced-draft fans that run continuously for months. The belt drive on those fans is a small part of the plant but a common cause of unplanned stops.&lt;/p&gt;
+&lt;h2 id="duty"&gt;Duty&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Continuous, often at fixed speed for weeks.&lt;/li&gt;
+&lt;li&gt;Hot air on the ID side; the drive may sit near hot ducting.&lt;/li&gt;
+&lt;li&gt;Dust load on the fan, which shows up as vibration.&lt;/li&gt;
+&lt;li&gt;Long intervals between inspections.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="failure-modes"&gt;Failure modes&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Misalignment after bearing work.&lt;/strong&gt; A fan bearing change that leaves the pulley out of line will destroy a belt in weeks.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Small pulleys.&lt;/strong&gt; Speed increase on a small motor pulley means high belt speed and fast flex fatigue.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Heat.&lt;/strong&gt; A drive in a hot compartment runs above ambient; every 15 °C above the belt&amp;rsquo;s rated range cuts life sharply.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Vibration.&lt;/strong&gt; An unbalanced fan loads the belt once per revolution; the belt fails at the point where it enters the pulley.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="good-practice"&gt;Good practice&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Balance the fan after any repair, and check the coupling or belt alignment with a straight edge, not by eye.&lt;/li&gt;
+&lt;li&gt;Fit the largest pulley the layout permits; larger pulleys mean lower belt speed and longer life.&lt;/li&gt;
+&lt;li&gt;Ventilate the drive compartment and keep the guard&amp;rsquo;s vents open.&lt;/li&gt;
+&lt;li&gt;Log belt changes by date and running hours; a fan that eats belts every six months has a mechanical cause, not a belt problem.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Keep one spare belt per fan on site. A plant that waits for a delivery on an ID fan belt is a plant that is one fan away from a derate.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Bottling and packaging conveyor drives — washdown, stops and starts</title><link>https://caumert.com/knowledge/heavy/bottling-and-packaging-conveyor-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/bottling-and-packaging-conveyor-drives/</guid><description>&lt;p&gt;Bottling, filling and packaging lines combine chemical washdown with frequent starts and stops. The conveyor and capper drives are V-belt or timing-belt drives that see both.&lt;/p&gt;
+&lt;h2 id="conditions"&gt;Conditions&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Caustic and acid washdown sprays, sometimes hot.&lt;/li&gt;
+&lt;li&gt;Condensation from cold fill areas.&lt;/li&gt;
+&lt;li&gt;Frequent motor starts with a loaded conveyor.&lt;/li&gt;
+&lt;li&gt;Guards that trap water and cleaning fluid.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="what-fails"&gt;What fails&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Swollen belt&lt;/strong&gt; from chemical absorption.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rust on pulleys&lt;/strong&gt; creating an abrasive surface.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Slip at start&lt;/strong&gt; when a belt has lost tension after cleaning.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Timing belt tooth wear&lt;/strong&gt; on capper and indexer drives where positioning matters.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="practice"&gt;Practice&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Mount drives above the spray zone where possible, or shield them.&lt;/li&gt;
+&lt;li&gt;Use a belt rated for the cleaning chemistry; ask the supplier for the compound, not just the size.&lt;/li&gt;
+&lt;li&gt;Check tension weekly with the conveyor loaded, and re-set after any belt change.&lt;/li&gt;
+&lt;li&gt;On timing drives, check tooth wear and pulley alignment; a worn tooth shows as position drift before it fails.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Keep a spare of every belt on the line in a dry store. A line stopped for a €20 belt is an expensive afternoon.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Cement bucket elevator and screw conveyor drives — abrasive dust and starting torque</title><link>https://caumert.com/knowledge/heavy/cement-bucket-elevator-and-screw-conveyor/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/cement-bucket-elevator-and-screw-conveyor/</guid><description>&lt;p&gt;In a cement plant, bucket elevators and screw conveyors move material continuously and start against a full casing. Those two facts drive the belt selection.&lt;/p&gt;
+&lt;h2 id="starting-torque-not-running-torque"&gt;Starting torque, not running torque&lt;/h2&gt;
+&lt;p&gt;A loaded bucket elevator needs far more torque to break away than to run. If the drive is sized on running power, the belt slips at every start, glazes, and eventually fails in a way that looks like a belt quality problem.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Take the motor&amp;rsquo;s starting characteristic into account.&lt;/li&gt;
+&lt;li&gt;Add a service factor for the duty class.&lt;/li&gt;
+&lt;li&gt;Check the pulley diameter against the belt section — small pulleys and high torque is a poor pair.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="dust"&gt;Dust&lt;/h2&gt;
+&lt;p&gt;Cement dust is abrasive and alkaline. It settles in the guard, absorbs condensation, and turns into a paste that polishes the grooves and the belt edges.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Vent the guard, do not seal it tight.&lt;/li&gt;
+&lt;li&gt;Clean the grooves at every shutdown with a brush, not a solvent that swells rubber.&lt;/li&gt;
+&lt;li&gt;Check the belt edges for a polished band — that is the dust signature.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="belt-choice"&gt;Belt choice&lt;/h2&gt;
+&lt;p&gt;On twin- and triple-belt drives, use a &lt;strong&gt;banded set&lt;/strong&gt;: if one belt drops a groove under shock, the set keeps running and the elevator does not stop the line. Where the drive has a single belt on a large pulley, a heavy wrapped belt with a strong cord is the right default.&lt;/p&gt;
+&lt;p&gt;Tension by deflection with the elevator empty and stopped. Re-check after the first loaded run, and again after a week — new belts settle.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Cooling tower fan drives — wet air, slow speed, big pulleys</title><link>https://caumert.com/knowledge/heavy/cooling-tower-fan-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/cooling-tower-fan-drives/</guid><description>&lt;p&gt;A cooling tower fan is a large, slow-turning propeller driven by a motor through a belt reduction. The drive sits in saturated air, often at the top of the tower where nobody looks.&lt;/p&gt;
+&lt;h2 id="the-environment"&gt;The environment&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Constant mist and condensation on the belt and pulleys.&lt;/li&gt;
+&lt;li&gt;Slow speed but high torque at the fan shaft.&lt;/li&gt;
+&lt;li&gt;Large pulleys, heavy belts, and a long centre distance.&lt;/li&gt;
+&lt;li&gt;Very long service intervals between inspections.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="problems-specific-to-towers"&gt;Problems specific to towers&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Wet slip.&lt;/strong&gt; Water on a belt reduces friction; the belt slips, glazes and then slips at normal tension.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Corrosion.&lt;/strong&gt; Steel pulleys rust; rust scales act as an abrasive and chew the belt edges.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Belt whip on long spans.&lt;/strong&gt; A long centre distance with a slack belt whips and slaps the guard.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fan imbalance from ice or scale.&lt;/strong&gt; A fouled blade loads the belt once per revolution.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="setting-up-correctly"&gt;Setting up correctly&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Align the pulleys with a straight edge across both faces; on large pulleys a small error becomes a large side load.&lt;/li&gt;
+&lt;li&gt;Set tension on the slack side so the long span does not whip; check by deflection at the middle.&lt;/li&gt;
+&lt;li&gt;Use a belt with good moisture resistance and avoid storing spares in the tower&amp;rsquo;s wet air.&lt;/li&gt;
+&lt;li&gt;Inspect at every planned shutdown: edges, back cracks, and pulley rust.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;When a tower fan belt fails, the plant loses its condenser vacuum performance quietly. Treat belt condition as a process question, not a maintenance afterthought.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Plastic extruder and pelletizer drives — heat, oil and steady load</title><link>https://caumert.com/knowledge/heavy/plastic-extruder-and-pelletizer-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/plastic-extruder-and-pelletizer-drives/</guid><description>&lt;p&gt;Plastic extrusion is a continuous process: the screw turns for weeks, the barrel is hot, and the gearbox is often leaking oil. The belt drive between motor and gearbox has to survive all three.&lt;/p&gt;
+&lt;h2 id="duty-and-environment"&gt;Duty and environment&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;High, steady torque at low speed on the extruder.&lt;/li&gt;
+&lt;li&gt;Pelletizers run faster with a cutter head that can jam.&lt;/li&gt;
+&lt;li&gt;Barrel temperatures radiate into the drive compartment.&lt;/li&gt;
+&lt;li&gt;Oil from the gearbox or the hydraulic unit reaches the belt.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="failure-signatures"&gt;Failure signatures&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Swollen, soft belt&lt;/strong&gt; — oil absorption. The belt grows, loses tension and slips.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hard, cracked back&lt;/strong&gt; — heat ageing from a hot compartment.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Glazed edges&lt;/strong&gt; — misalignment between motor and gearbox after a coupling or bearing job.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sudden failure at the cutter&lt;/strong&gt; — a jammed pelletizer head shock-loading a belt sized for running torque only.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="what-to-do"&gt;What to do&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Use an oil-resistant, heat-resistant belt compound and state the condition to the supplier.&lt;/li&gt;
+&lt;li&gt;Shield the belt from radiant heat and keep the compartment ventilated.&lt;/li&gt;
+&lt;li&gt;Fix the oil leak; a belt is not a seal.&lt;/li&gt;
+&lt;li&gt;Size the pelletizer drive on stall torque, not running torque.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;On multi-belt drives use matched or banded sets so the load is shared; a single belt carrying more than its share in an oily compartment fails first and looks like a random failure.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Printing press and folder drives — registration, speed and ink mist</title><link>https://caumert.com/knowledge/heavy/printing-press-and-folder-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/printing-press-and-folder-drives/</guid><description>&lt;p&gt;A web press or a folder runs at high speed with exacting registration. Belt drives on the folder, the delivery and the auxiliary units must transmit power without any slip at all.&lt;/p&gt;
+&lt;h2 id="why-slip-matters-here"&gt;Why slip matters here&lt;/h2&gt;
+&lt;p&gt;A belt that slips one percent does not just lose speed: it changes phase between units, and the cut-off or the folder registration drifts. Operators chase the register while the real cause is a glazed belt.&lt;/p&gt;
+&lt;h2 id="conditions"&gt;Conditions&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ink mist and spray powder settle on pulleys and belts.&lt;/li&gt;
+&lt;li&gt;High speed, small pulleys on auxiliary drives.&lt;/li&gt;
+&lt;li&gt;Long runs at constant speed, then sudden stops.&lt;/li&gt;
+&lt;li&gt;Frequent guard openings for make-ready.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="practice"&gt;Practice&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Clean pulley grooves and belt backs at every shift change; ink mist is sticky and abrasive.&lt;/li&gt;
+&lt;li&gt;Set tension by frequency (pluck or gauge), not by feel — press drives are often over-tensioned, which shortens bearing life.&lt;/li&gt;
+&lt;li&gt;Align pulleys after any unit move; a folder is rebuilt often.&lt;/li&gt;
+&lt;li&gt;Log belt changes; a press that needs a folder belt every few months has an alignment or pulley problem.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Where registration is critical, a timing belt is the right choice, but only with correct pulley wear — a worn tooth profile gives backlash that no tension setting can fix.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Textile dyeing and finishing drives — steam, chemicals and wet heat</title><link>https://caumert.com/knowledge/heavy/textile-dyeing-and-finishing-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/textile-dyeing-and-finishing-drives/</guid><description>&lt;p&gt;Spinning is a dry, dusty duty; dyeing and finishing is the opposite. These machines run wet, hot and often with aggressive chemistry.&lt;/p&gt;
+&lt;h2 id="conditions"&gt;Conditions&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Saturated steam and condensation around the drive.&lt;/li&gt;
+&lt;li&gt;Chemical liquors: caustic, peroxide, dye salts.&lt;/li&gt;
+&lt;li&gt;High ambient heat from the drying cans.&lt;/li&gt;
+&lt;li&gt;Long campaigns at constant speed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="what-happens-to-a-belt"&gt;What happens to a belt&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Hardening&lt;/strong&gt; from heat: the back cracks, the edges chip.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Swelling&lt;/strong&gt; from chemical contact: tension is lost and the belt slips.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Corroded pulleys&lt;/strong&gt;: rust and chemical deposits grind the belt.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Bearing heat&lt;/strong&gt; transferring into the drive compartment.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="selection-and-care"&gt;Selection and care&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Specify heat and moisture resistance; if the drive can be sprayed, specify chemical resistance too.&lt;/li&gt;
+&lt;li&gt;Move the drive out of the steam path or fit a shield that keeps steam out but lets heat escape.&lt;/li&gt;
+&lt;li&gt;Clean grooves without solvents that swell rubber.&lt;/li&gt;
+&lt;li&gt;Check pulleys for rust at every bearing change and dress or replace them.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;On multi-belt drives, matched sets keep load sharing even; a single swollen belt in a set will run loose while its neighbours carry the load and fail next.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Wood chipper and pellet mill drives — shock, dust and a jam every week</title><link>https://caumert.com/knowledge/heavy/wood-chipper-and-pellet-mill-drives/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/wood-chipper-and-pellet-mill-drives/</guid><description>&lt;p&gt;Wood processing drives two very different machines with one common problem: an unpredictable load. A chipper meets a crotch piece; a pellet mill meets a damp plug. Both stop the rotor for a moment.&lt;/p&gt;
+&lt;h2 id="chipper"&gt;Chipper&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Knife condition sets the load: dull knives double the torque needed.&lt;/li&gt;
+&lt;li&gt;Feed roller jams are routine; the belt takes the shock.&lt;/li&gt;
+&lt;li&gt;Sawdust packs into the guard and around the pulley.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="pellet-mill"&gt;Pellet mill&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The die and rollers run at high pressure; a damp or over-fed batch stalls the mill.&lt;/li&gt;
+&lt;li&gt;The main drive is usually a banded set on large pulleys.&lt;/li&gt;
+&lt;li&gt;Ambient dust plus heat from the die makes the compartment hostile.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="rules-that-hold"&gt;Rules that hold&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Size on stall torque&lt;/strong&gt; with the clutch setting as the ceiling.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Keep the clutch free.&lt;/strong&gt; A seized clutch transfers the stall straight into the belt.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clean the guard every shift.&lt;/strong&gt; Sawdust in a guard is insulation; insulation is heat; heat is belt life.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Check alignment after knife or die changes&lt;/strong&gt; — maintenance work moves the drive.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Banded sets are the default above about 30 kW on these drives; a single belt that jumps a groove runs hot and fails while the others look new.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>Aeration blower and sludge pump drives — damp, continuous and unforgiving</title><link>https://caumert.com/knowledge/heavy/wastewater-treatment-blower-drives/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/heavy/wastewater-treatment-blower-drives/</guid><description>&lt;p&gt;Wastewater plants are continuous processes with wet air. Root blowers, sludge pumps, mixers, screens and clarifier drives all run belt-driven, and most of them are outside or in wet wells.&lt;/p&gt;
 &lt;h2 id="duty"&gt;Duty&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Continuous, 24/7.&lt;/strong&gt; No shift change to fit a belt; plan the replacement.&lt;/li&gt;

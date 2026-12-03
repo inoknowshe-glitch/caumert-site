@@ -1,4 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Maintenance &amp; after-sales | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/maintenance/</link><atom:link href="https://caumert.com/knowledge/maintenance/index.xml" rel="self" type="application/rss+xml"/><description>Maintenance &amp; after-sales</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Maintenance &amp; after-sales</title><link>https://caumert.com/knowledge/maintenance/</link></image><item><title>How to read a failed V-belt — five wear patterns and what each one means</title><link>https://caumert.com/knowledge/maintenance/reading-a-failed-belt/</link><pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/maintenance/reading-a-failed-belt/</guid><description>&lt;p&gt;A belt that fails in service is a report about the drive. Read it before the belt is thrown away.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Maintenance &amp; after-sales | CAUMERT — V-Belts &amp; Synchronous Belts</title><link>https://caumert.com/knowledge/maintenance/</link><atom:link href="https://caumert.com/knowledge/maintenance/index.xml" rel="self" type="application/rss+xml"/><description>Maintenance &amp; after-sales</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-US</language><lastBuildDate>Thu, 03 Dec 2026 08:00:00 +0800</lastBuildDate><image><url>https://caumert.com/media/sharing.jpg</url><title>Maintenance &amp; after-sales</title><link>https://caumert.com/knowledge/maintenance/</link></image><item><title>Vibration and shock loads — when the belt is blamed for a machine fault</title><link>https://caumert.com/knowledge/maintenance/vibration-and-shock-loads/</link><pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate><guid>https://caumert.com/knowledge/maintenance/vibration-and-shock-loads/</guid><description>&lt;p&gt;Repeated belt failures are a diagnostic signal. The belt is the cheapest, weakest part of the drive train, so it fails first when something else is wrong.&lt;/p&gt;
+&lt;h2 id="faults-the-belt-reports"&gt;Faults the belt reports&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Imbalance&lt;/strong&gt; — a fan, pulley or rotor out of balance loads the belt once per revolution. The belt fails at the same point each time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Misalignment&lt;/strong&gt; — angular or parallel offset produces a polished edge and side wear.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Worn pulley&lt;/strong&gt; — a groove deeper than the belt makes the belt bottom out and slip.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Seized clutch or jam&lt;/strong&gt; — shock torque far above design.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Bearing collapse&lt;/strong&gt; — the shaft moves, the centre distance changes and tension is lost.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="a-short-diagnostic-sequence"&gt;A short diagnostic sequence&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ask where the belt failed: edge, back, one spot, or all over.&lt;/li&gt;
+&lt;li&gt;Check the pulleys with a straight edge and a groove gauge.&lt;/li&gt;
+&lt;li&gt;Run the machine without the belt and feel for vibration.&lt;/li&gt;
+&lt;li&gt;Check the clutch or jam protection setting.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Only when all of those are correct is the belt itself suspect — and then the question is compound and cord, not size.&lt;/p&gt;
+&lt;p&gt;Related:
+,
+,
+.&lt;/p&gt;</description></item><item><title>How to read a failed V-belt — five wear patterns and what each one means</title><link>https://caumert.com/knowledge/maintenance/reading-a-failed-belt/</link><pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/maintenance/reading-a-failed-belt/</guid><description>&lt;p&gt;A belt that fails in service is a report about the drive. Read it before the belt is thrown away.&lt;/p&gt;
 &lt;h2 id="1-both-edges-worn-bands-of-rubber-missing"&gt;1. Both edges worn, bands of rubber missing&lt;/h2&gt;
 &lt;p&gt;The belt has been running against the groove wall. Cause: parallel offset or angular misalignment. Fix the pulleys; a new belt will do the same within weeks.&lt;/p&gt;
 &lt;h2 id="2-flanks-cracked-cords-visible"&gt;2. Flanks cracked, cords visible&lt;/h2&gt;
