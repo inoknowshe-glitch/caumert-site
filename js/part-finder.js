@@ -219,15 +219,37 @@
       if (ka !== kb) return ka - kb;
       return b[0] - a[0];
     });
-    var LIMIT = 40;
-    var top = hits.slice(0, LIMIT);
-    var noRows = top.length === 0;
-    EMPTY.hidden = top.length > 0 || specOn;
-    COUNT.textContent = top.length ? (hits.length > LIMIT ? hits.length + '+' : String(hits.length)) : '';
+    PF_STATE.raw = raw;
+    PF_STATE.hits = hits;
+    PF_STATE.specOn = specOn;
+    PF_STATE.limit = 40;
+    PF_STATE.type = 'all';
+    renderResults();
+  }
+
+  function groupOf(x){
+    if (x.k === 'spec' || x.k === 'model' || x.k === 'note' || x.k === 'app' || x.k === 'machine' || x.k === 'product' || x.k === 'news') return x.k;
+    return x.p ? 'oe' : 'cat';
+  }
+
+  function renderResults(){
+    var raw = PF_STATE.raw || '', hits = PF_STATE.hits || [], specOn = PF_STATE.specOn;
     var KIND_LABEL = {
       spec: PF_I18N.kSpec, model: PF_I18N.kModel, note: PF_I18N.kNote,
-      app: PF_I18N.kApp, machine: PF_I18N.kMachine, product: PF_I18N.kProduct, news: PF_I18N.kNews
+      app: PF_I18N.kApp, machine: PF_I18N.kMachine, product: PF_I18N.kProduct,
+      news: PF_I18N.kNews, oe: PF_I18N.kOe, cat: PF_I18N.kCat
     };
+    var visible = hits;
+    if (PF_STATE.type !== 'all') {
+      visible = hits.filter(function(h){ return groupOf(h[1]) === PF_STATE.type; });
+    }
+    var top = visible.slice(0, PF_STATE.limit);
+    var noRows = top.length === 0;
+
+    EMPTY.hidden = top.length > 0 || specOn;
+    if (hits.length) COUNT.textContent = (PF_STATE.type === 'all' ? hits.length : visible.length + ' / ' + hits.length) + '';
+    else COUNT.textContent = '';
+
     var html = '';
     if (noRows && specOn) {
       html += '<div class="cm-res-none">'+ PF_I18N.noneSpec + ' <a href="'+PF_I18N.resultLink+'">'+PF_I18N.contact+'</a></div>';
@@ -248,26 +270,35 @@
         + '<a class="cm-none-a" href="'+PF_I18N.partsLink+'">'+PF_I18N.partsLabel+'</a>'
         + '<a class="cm-none-a" href="'+PF_I18N.rfq+'">'+PF_I18N.rfqLine+'</a>';
     }
-    if (top.length) {
-      // counts per result type, so the page shows what it actually returned
+
+    if (hits.length) {
+      // type filter: what the search actually returned, one chip per kind present
       var counts = {}, order = [];
-      top.forEach(function(h){
-        var k = h[1].k === 'oe' ? 'oe' : h[1].k;
+      hits.forEach(function(h){
+        var k = groupOf(h[1]);
         if (!counts[k]) { counts[k] = 0; order.push(k); }
         counts[k]++;
       });
+      var orderRank = { oe:0, model:1, spec:2, note:3, app:4, machine:5, product:6, news:7, cat:8 };
+      order.sort(function(a,b){ return (orderRank[a]||9) - (orderRank[b]||9); });
       var plural = function(k, n){
         if (k === 'oe') return n + (n > 1 ? ' OE pages' : ' OE page');
         if (k === 'model') return n + (n > 1 ? ' size pages' : ' size page');
         var base = KIND_LABEL[k] || PF_I18N.kCat;
         return n + ' ' + base.toLowerCase() + (n > 1 ? 's' : '');
       };
-      var bars = order.map(function(k){ return plural(k, counts[k]); }).join(' · ');
-      var total = hits.length > LIMIT ? 'Showing first ' + LIMIT + ' of ' + hits.length + ' matches' : hits.length + (hits.length > 1 ? ' matches' : ' match');
+      var chips = '<button type="button" class="cm-ftab' + (PF_STATE.type === 'all' ? ' is-on' : '') + '" data-ftype="all">All <b>' + hits.length + '</b></button>';
+      order.forEach(function(k){
+        chips += '<button type="button" class="cm-ftab' + (PF_STATE.type === k ? ' is-on' : '') + '" data-ftype="' + k + '">'
+          + (KIND_LABEL[k] || k) + ' <b>' + counts[k] + '</b></button>';
+      });
+      var total = visible.length + (visible.length > 1 ? ' matches' : ' match');
       html += '<div class="cm-res-h"><b>' + total + '</b>'
-           + ' <em class="cm-res-kinds">' + bars + '</em>'
-           + ' <a class="cm-res-rfq" href="'+PF_I18N.rfq+'">'+PF_I18N.rfqLine+'</a></div><div class="cm-res-list">';
+           + ' <em class="cm-res-kinds">' + order.map(function(k){ return plural(k, counts[k]); }).join(' · ') + '</em>'
+           + ' <a class="cm-res-rfq" href="'+PF_I18N.rfq+'">'+PF_I18N.rfqLine+'</a></div>'
+           + '<div class="cm-res-ftabs">' + chips + '</div><div class="cm-res-list">';
     }
+
     top.forEach(function(h){
       var x = h[1];
       html += '<div class="cm-res-cell">';
@@ -301,8 +332,33 @@
       html += '</div>';
     });
     if (top.length) html += '</div>';
+    if (visible.length > top.length) {
+      html += '<div class="cm-res-more"><button type="button" id="pfMore">'
+        + PF_I18N.more.replace('{n}', Math.min(20, visible.length - top.length))
+        + ' <span>↓</span></button>'
+        + '<em>' + top.length + ' / ' + visible.length + '</em></div>';
+    }
     RES.innerHTML = html;
   }
+
+  var PF_STATE = { raw: '', hits: [], limit: 40, type: 'all', specOn: false };
+
+
+  RES.addEventListener('click', function(ev){
+    var b = ev.target.closest ? ev.target.closest('[data-ftype]') : null;
+    if (b) {
+      PF_STATE.type = b.getAttribute('data-ftype');
+      PF_STATE.limit = 40;
+      renderResults();
+      var y = RES.getBoundingClientRect().top + window.pageYOffset - 90;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+      return;
+    }
+    if (ev.target && ev.target.id === 'pfMore') {
+      PF_STATE.limit += 20;
+      renderResults();
+    }
+  });
 
   var t;
   INPUT.addEventListener('input', function(){
