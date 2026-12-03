@@ -350,7 +350,7 @@
       PF_STATE.type = b.getAttribute('data-ftype');
       PF_STATE.limit = 40;
       renderResults();
-      var y = RES.getBoundingClientRect().top + window.pageYOffset - 90;
+      var y = RES.getBoundingClientRect().top + window.pageYOffset - 156;
       window.scrollTo({ top: y, behavior: 'smooth' });
       return;
     }
@@ -369,7 +369,7 @@
   function scrollToRes(){
     var el = COUNT && COUNT.parentNode ? COUNT.parentNode : RES;
     if (!el) return;
-    var y = el.getBoundingClientRect().top + window.pageYOffset - 96;
+    var y = el.getBoundingClientRect().top + window.pageYOffset - 156;
     if (y > window.pageYOffset + 40) window.scrollTo({ top: y, behavior: 'smooth' });
   }
   document.querySelectorAll('.cm-finder-chips button').forEach(function(b){
