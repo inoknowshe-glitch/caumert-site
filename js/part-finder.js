@@ -118,8 +118,8 @@
 
   function load(){
     return Promise.all([
-      fetch('/data/part-index.json?v={{ now.Unix }}').then(function(r){ return r.json(); }),
-      fetch('/data/content-index.json?v={{ now.Unix }}').then(function(r){ return r.json(); }).catch(function(){ return { r: [] }; })
+      fetch('/data/part-index.json?v=' + Date.now()).then(function(r){ return r.json(); }),
+      fetch('/data/content-index.json?v=' + Date.now()).then(function(r){ return r.json(); }).catch(function(){ return { r: [] }; })
     ]).then(function(res){
       INDEX = res[0].r.concat(res[1].r || []);
       HAY = INDEX.map(function(x){ return norm([x.c,x.t,x.o,x.q,x.b,x.s,x.y].join(' ')); });
