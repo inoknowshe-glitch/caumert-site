@@ -73,10 +73,22 @@
     return PF_I18N.section;
   }
 
-  function specCard(p, href, label){
+  function specCard(p, href, label, model){
     var rows = [];
     if (p.kind === 'polyv') rows = [['Section', p.section],['Ribs', p.ribs],['Pitch length', p.length + ' mm']];
-    if (p.kind === 'v') rows = [['Section', p.section],['Length (Ld/Li basis)', p.length]];
+    if (p.kind === 'v') {
+      rows = [['Section', p.section],['Datum length Ld', p.length + ' mm']];
+      if (model && model.s) {
+        var li = /Li\s([0-9.]+)/.exec(model.s), la = /La\s([0-9.]+)/.exec(model.s);
+        if (li) rows.push(['Inside length Li', li[1] + ' mm']);
+        if (la) rows.push(['Outside length La', la[1] + ' mm']);
+      }
+      var sec = null, i0;
+      for (i0 = 0; i0 < INDEX.length; i0++){
+        if (INDEX[i0].k === 'spec' && INDEX[i0].c && norm(INDEX[i0].c) === norm(p.section)) { sec = INDEX[i0]; break; }
+      }
+      if (sec && sec.top && sec.h) rows.push(['Top / height', sec.top + ' / ' + sec.h]);
+    }
     if (p.kind === 'timing') rows = [['Pitch', p.pitch],['Width', p.width + ' mm']];
     if (p.kind === 'classic') rows = [['Section', p.section],['Length (inches, outside)', p.inches]];
     if (p.kind === 'agri') rows = [['Section', p.section],['Length (inches, outside)', p.inches]];
@@ -136,10 +148,10 @@
     var p = parseCode(raw);
     var specOn = false;
     var specModel = (p && p.kind === 'v') ? findModel(p.title) : null;
-    if (p) { SPEC.innerHTML = specCard(p, specModel ? specModel.u : specHref(p), specModel ? PF_I18N.sizePage : specLabel(p)); SPEC.hidden = false; specOn = true; } else { SPEC.hidden = true; }
+    if (p) { SPEC.innerHTML = specCard(p, specModel ? specModel.u : specHref(p), specModel ? PF_I18N.sizePage : specLabel(p), specModel); SPEC.hidden = false; specOn = true; } else { SPEC.hidden = true; }
 
-    // recognised but not stocked: show the closest stocked sizes in that section
-    if (p && p.kind === 'v' && !specModel) {
+    // always show the nearest stocked lengths in the same section, whether or not this one is listed
+    if (p && p.kind === 'v') {
       var near = [];
       var want = +p.length;
       for (var j=0;j<INDEX.length;j++){
@@ -150,9 +162,10 @@
         }
       }
       near.sort(function(a,b){ return a[0]-b[0]; });
+      if (specModel) near = near.filter(function(n){ return norm(n[1].c) !== norm(p.title); });
       if (near.length) {
         var nh = '<div class="cm-near"><span class="cm-near-h">'+PF_I18N.nearSizes+'</span><div class="cm-near-list">';
-        near.slice(0,3).forEach(function(n){ nh += '<a class="cm-near-a" href="'+n[1].u+'">'+n[1].t.replace(' V-belt','')+'</a>'; });
+        near.slice(0, 4).forEach(function(n){ nh += '<a class="cm-near-a" href="'+n[1].u+'">'+n[1].t.replace(' V-belt','')+'</a>'; });
         nh += '</div></div>';
         SPEC.innerHTML = SPEC.innerHTML.replace(/<div class="cm-spec-card">/, '<div class="cm-spec-card">' + nh);
       }
@@ -187,6 +200,25 @@
       if (score && (!specOn || score >= 30 || (x.k === 'model' && nearLen(x, p)))) hits.push([score, x]);
     }
     hits.sort(function(a,b){ return b[0]-a[0] || (a[1].k==='spec'?-1:1); });
+    // a product-family page that repeats a size page already in the results adds nothing
+    var modelKeys = {};
+    hits.forEach(function(h){ if (h[1].k === 'model' && h[1].c) modelKeys[norm(h[1].c)] = 1; });
+    hits = hits.filter(function(h){
+      var x = h[1];
+      if (x.k === 'model' && specModel && x.c && norm(x.c) === norm(p.title)) return false;
+      if (x.k !== 'product' || !x.t) return true;
+      var nt = norm(x.t);
+      for (var k in modelKeys) { if (nt.indexOf(k) === 0) return false; }
+      return true;
+    });
+    // part pages first, notes/applications second, news and catalogue copy last
+    var KR = { oe: 0, model: 0, spec: 0, note: 1, app: 1, machine: 1, product: 2, news: 3 };
+    hits.sort(function(a, b){
+      var ka = KR[a[1].k] === undefined ? 4 : KR[a[1].k];
+      var kb = KR[b[1].k] === undefined ? 4 : KR[b[1].k];
+      if (ka !== kb) return ka - kb;
+      return b[0] - a[0];
+    });
     var LIMIT = 40;
     var top = hits.slice(0, LIMIT);
     var noRows = top.length === 0;
