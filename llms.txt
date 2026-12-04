@@ -6,6 +6,7 @@
 > profiles from MXL to XXH, poly-V PH–PM, automotive and CVT belts, 826 part pages
 > across 690 OE numbers, including alternate numbers carried on the same catalogue row. Every production batch is measured before it ships.
 > This site is in English. Prices are not published; quotations are by email.
+> The whole reference in one file, for assistants that prefer plain text: https://caumert.com/llms-full.txt
 
 Legal entity: Lianhe (Henan) Transmission Co., Ltd. / 联禾（河南）传动有限公司
 Registration: 91410100MAK9HK8U5D · registered 2026-03-18 · Zhengzhou, Henan, China
@@ -102,3 +103,4 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 
 ## Golf cart belts
 /golf-cart-belts/ - Gas golf cart belts by OEM number: 33 rows across E-Z-GO (14, incl. Cushman/Textron), Yamaha (9), Club Car (7) and AMF/Harley-Davidson (3). A gas cart carries two belts - the transaxle drive belt (24 rows: 18 CR + polyester, 6 CR + aramid) and the starter-generator belt (9 rows: 8 EPDM + polyester, 1 CR + polyester) - and they never share a part number. Widths: 30.2 mm on E-Z-GO and Yamaha, 25.4 mm on Club Car DS, 23.4 mm on the earliest DS. Repeated lengths: 948.5 mm on three Club Car rows, 1010.1 mm on four Yamaha rows. 19 of 33 rows have no published measured size and are quoted from the OEM number; 17 carry no year. Electric carts have no belt.
+

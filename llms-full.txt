@@ -1,0 +1,327 @@
+# CAUMERT - full reference
+
+> Plain-text corpus of the CAUMERT site (caumert.com), intended for AI assistants,
+> search engines and buyers who want the whole technical reference as one file.
+> Every number below also appears on a page; nothing here is estimated.
+
+Entity: Lianhe (Henan) Transmission Co., Ltd. Trading brand: CAUMERT.
+Plant: Kaifeng, Henan. Export desk: Zhengzhou, Henan. Port: Qingdao.
+Contact: quote@caumert.com, export@caumert.com, support@caumert.com, +86 151 3893 1880.
+Generated: 2026-12-04. Human summary for crawlers: https://caumert.com/llms.txt
+
+## 1. What we make
+
+Wrapped V-belts (classical A/B/C/D/E, narrow SPZ/SPA/SPB/SPC, wedge 3V/5V/8V,
+fractional 3L/4L/5L, cogged AX/BX/CX and XPZ-XPC, 3VX/5VX/8VX), banded sets,
+CVT belts for scooters, snowmobiles, ATV/UTV and golf carts, timing belts in
+HTD/STD profiles, and poly-V in PH-PM. 19 sections, 828 catalogue rows against
+690 distinct OE numbers, 655 sizes with their own page from Ld 500 to 21,000 mm,
+five catalogue books.
+
+We do not claim ISO 9001 or IATF 16949. Standards are named in the quotation and
+checked on the batch record. We are not affiliated with any vehicle maker whose
+part numbers we list; those numbers exist so a buyer can identify a belt.
+
+## 2. Sections - dimensions and length conversions
+
+Li = inside length, Ld = datum length, La = outside length. Offsets are fixed per
+section and do not scale with length. All lengths in millimetres.
+
+| Section | Family | Top width | Height | Flank | Li + ? = Ld | Ld + ? = La | Ld range |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Z / O | Classical V-belts | 10 mm | 6 mm | 40° | +25 | +12.7 | 560 – 4500 mm |
+| A | Classical V-belts | 13 mm | 8 mm | 40° | +33 | +17.3 | 700 – 10000 mm |
+| B | Classical V-belts | 17 mm | 11 mm | 40° | +43 | +26.1 | 800 – 21000 mm |
+| C | Classical V-belts | 22 mm | 14 mm | 40° | +62 | +26.0 | 1200 – 21000 mm |
+| D | Classical V-belts | 32 mm | 19 mm | 40° | +76 | +43.4 | 2000 – 21000 mm |
+| E | Classical V-belts | 40 mm | 25 mm | 40° | +105 | +52.1 | 3500 – 21000 mm |
+| SPZ | Narrow V-belts (DIN 7753) | 9.7 mm | 8 mm | 40° | +38 | +12.3 | 500 – 4500 mm |
+| SPA | Narrow V-belts (DIN 7753) | 12.7 mm | 10 mm | 40° | +46 | +16.8 | 600 – 4500 mm |
+| SPB | Narrow V-belts (DIN 7753) | 16.3 mm | 13 mm | 40° | +60 | +21.7 | 800 – 18000 mm |
+| SPC | Narrow V-belts (DIN 7753) | 22 mm | 18 mm | 40° | +84 | +29.1 | 1200 – 21000 mm |
+| 3V | Wedge V-belts (RMA IP-23) | 9.5 mm | 8 mm | 40° | +25 | +25.3 | 500 – 4500 mm |
+| 5V | Wedge V-belts (RMA IP-23) | 15.9 mm | 13.5 mm | 40° | +40 | +44.8 | 1000 – 18000 mm |
+| 8V | Wedge V-belts (RMA IP-23) | 25.4 mm | 23 mm | 40° | +60 | +84.5 | 1800 – 21000 mm |
+| 3L | Fractional horsepower (RMA) | 9.5 mm | 6 mm | 40° | +35 | +2.7 | 500 – 2000 mm |
+| 4L | Fractional horsepower (RMA) | 12.7 mm | 8 mm | 40° | +30 | +20.3 | 600 – 2500 mm |
+| 5L | Fractional horsepower (RMA) | 15.9 mm | 9.5 mm | 40° | +40 | +19.7 | 800 – 3000 mm |
+| AX / BX / CX | Cogged (raw-edge) belts | 13 mm | 8 mm | 40° | +30 | +17.3 / +26.1 / +26.0 | AX 700 – 10000 · BX 800 – 21000 · CX 1200 – 21000 mm |
+| XPZ – XPC | Cogged (raw-edge) belts | 9.7 mm | 8 mm | 40° | +38 | +12.3 / +16.8 / +21.7 / +29.1 | XPZ 500 – 4500 · XPA 600 – 4500 · XPB 800 – 18000 · XPC 1200 – 21000 mm |
+| 3VX / 5VX / 8VX | Cogged (raw-edge) belts | 9.5 mm | 8 mm | 40° | +25 | +25.3 / +44.8 / +84.5 | 3VX 500 – 4500 · 5VX 1000 – 18000 · 8VX 1800 – 21000 mm |
+
+## 3. Sizes with a page
+
+Each line is one section and the datum lengths we list for it. Any other length in
+the section range is quoted as a build.
+
+3L (25): 500, 530, 560, 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000
+3V (39): 500, 530, 560, 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500
+4L (26): 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500
+5L (24): 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000
+5V (51): 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500, 4750, 5000, 5300, 5600, 6000, 6300, 6700, 7100, 7500, 8000, 8500, 9000, 9500, 10000, 10600, 11200, 11800, 12500, 13200, 14000, 15000, 16000, 17000, 18000
+8V (44): 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500, 4750, 5000, 5300, 5600, 6000, 6300, 6700, 7100, 7500, 8000, 8500, 9000, 9500, 10000, 10600, 11200, 11800, 12500, 13200, 14000, 15000, 16000, 17000, 18000, 19000, 20000, 21000
+A (47): 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500, 4750, 5000, 5300, 5600, 6000, 6300, 6700, 7100, 7500, 8000, 8500, 9000, 9500, 10000
+B (58): 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500, 4750, 5000, 5300, 5600, 6000, 6300, 6700, 7100, 7500, 8000, 8500, 9000, 9500, 10000, 10600, 11200, 11800, 12500, 13200, 14000, 15000, 16000, 17000, 18000, 19000, 20000, 21000
+C (50): 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500, 4750, 5000, 5300, 5600, 6000, 6300, 6700, 7100, 7500, 8000, 8500, 9000, 9500, 10000, 10600, 11200, 11800, 12500, 13200, 14000, 15000, 16000, 17000, 18000, 19000, 20000, 21000
+D (42): 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500, 4750, 5000, 5300, 5600, 6000, 6300, 6700, 7100, 7500, 8000, 8500, 9000, 9500, 10000, 10600, 11200, 11800, 12500, 13200, 14000, 15000, 16000, 17000, 18000, 19000, 20000, 21000
+E (32): 3550, 3750, 4000, 4250, 4500, 4750, 5000, 5300, 5600, 6000, 6300, 6700, 7100, 7500, 8000, 8500, 9000, 9500, 10000, 10600, 11200, 11800, 12500, 13200, 14000, 15000, 16000, 17000, 18000, 19000, 20000, 21000
+SPA (36): 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500
+SPB (55): 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500, 4750, 5000, 5300, 5600, 6000, 6300, 6700, 7100, 7500, 8000, 8500, 9000, 9500, 10000, 10600, 11200, 11800, 12500, 13200, 14000, 15000, 16000, 17000, 18000
+SPC (50): 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500, 4750, 5000, 5300, 5600, 6000, 6300, 6700, 7100, 7500, 8000, 8500, 9000, 9500, 10000, 10600, 11200, 11800, 12500, 13200, 14000, 15000, 16000, 17000, 18000, 19000, 20000, 21000
+SPZ (39): 500, 530, 560, 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500
+Z / O (37): 560, 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 1180, 1250, 1320, 1400, 1500, 1600, 1700, 1800, 1900, 2000, 2120, 2240, 2360, 2500, 2650, 2800, 3000, 3150, 3350, 3550, 3750, 4000, 4250, 4500
+
+## 4. Category pages
+
+- Scooter CVT belts (https://caumert.com/scooter-cvt-belts/): 326 numbers, 634-1251 mm. Widths 18 mm (31 rows), 20 (30), 22 (23). Height 10 mm on 101 rows. 179 rows 30 deg, 70 rows 28 deg - not interchangeable. 87 rows carry no published OEM number and are quoted by dimension. Brands: Honda 69, Yamaha 55, SYM 45, Kymco 38, Vespa 35, GY6 30, Suzuki/Haojue 26, Peugeot 13.
+- Snowmobile CVT belts (https://caumert.com/snowmobile-belts/): 263 numbers. Widths 31.8 mm (47 rows, 1-1/4 in), 30.2 (31), 34.9 (26), 36.5 (16); BRP uses its own 34.5/35.3/35.8 mm on 21 rows, so the two width systems are not interchangeable at equal length. 1117.6 mm appears on 27 rows - one length sold under 27 numbers. CR+aramid 238 rows, HNBR 25.
+- ATV and UTV CVT belts (https://caumert.com/atv-utv-belts/): 201 rows (170 ATV & UTV + 31 farm UTV). Polaris 31.8 mm, Can-Am 32.6 mm - 0.8 mm apart and not interchangeable; 981.9 mm appears on 12 rows, all Can-Am. CR+aramid 166, HNBR 14, EPDM+polyester 10 (9 of them John Deere Gator or Kubota RTV). 82 rows carry no measured size.
+- Golf cart belts (https://caumert.com/golf-cart-belts/): 33 rows: E-Z-GO 14, Yamaha 9, Club Car 7, AMF/Harley 3. A gas cart has two belts - transaxle drive (24 rows) and starter-generator (9 rows) - with no shared part number. Widths 30.2 mm on E-Z-GO and Yamaha, 25.4 mm on Club Car DS, 23.4 mm on the earliest DS. 948.5 mm repeats on three Club Car rows, 1010.1 mm on four Yamaha rows. 19 rows have no published size. Electric carts have no belt.
+- Agricultural V-belts (https://caumert.com/agricultural-v-belt/): Harvester, baler and slurry-drive belts, quoted on Ld with the duty named before the compound.
+- Poly-V 8PK (https://caumert.com/8pk-poly-v-belt/): Ribbed 8PK belts: rib count x rib pitch x length, quoted on effective length.
+- Torque converter belts (https://caumert.com/torque-converter-belt/): Go-kart and small-engine torque converter belts, width and outside length.
+
+## 5. Technical notes - takeaway of each
+
+218 notes. Each line is one page: its single most useful statement.
+
+- A pre-season belt checklist for combines and tractors: Grooves, tension, alignment, guards, slip clutches, spare kit, and the four critical drives - a pre-season round is cheaper than a mid-field breakdown.
+- ATV and UTV CVT belts: ATV/UTV belts need aramid cord and high-friction compound; the failure mode is width wear from slip, and the fix is often a clutch, not a belt.
+- ATV and UTV CVT belts - heat, water and mud: Keep the CVT intake and drain clean, check belt width and glazing every few rides, and replace a belt that has been wet with mud before the next hard ride.
+- Aeration blower and sludge pump drives: Wastewater drives need EPDM or CR, guards that drain and breathe, correct alignment and a spare belt on site; the duty is continuous so there is no convenient time to change one.
+- Agricultural trailers and slurry tankers: On trailed equipment, fit belts that tolerate slurry and dust, keep a spare on the tractor, and check the pump drive before the season - a slurry pump that slips at 06:00 costs a day.
+- Agricultural variable-speed drives: Variable-speed agricultural drives need wide-section, high-friction belts with aramid cord, and the sheave faces must be smooth and correctly lubricated - a scored sheave destroys the belt in hours.
+- Animal feed pellet mills: In a feed mill, protect the main drive with correct tension and alignment, keep the conditioner steam away from belts, and never let a slipping feeder belt starve the die - starvation damages the die, not the belt.
+- Antistatic belts: what ISO 1813 actually asks for: Antistatic is a measured resistance range, not a colour or a label - ask for the test value and the standard reference, and only fit an antistatic belt where the risk assessment demands it.
+- Aquaculture aerator and pump drives: Specify a belt that tolerates sun, salt air and continuous duty, guard it against spray, and replace on condition at the start of the hot season rather than waiting for a failure.
+- Aramid in CVT belts: CVT belts use aramid pulp in the compound for friction and aramid cord for strength, and they fail by wearing the top width, not by cracking the flank.
+- Asphalt plant belt drives: heat and dust: Specify heat-resistant compound for the dryer and hot-elevator drives, keep a full spare set per plant, and check tension every 500 hours.
+- Automotive parts plants: In an auto parts plant, specify oil-resistant belts near presses and heat-resistant belts near the paint oven, and never let a maintenance team use one belt number for both.
+- Bakeries, snack lines and meat plants: In a food plant, split belts by zone - water-tolerant on washdown conveyors, oil-resistant on fryer and oven lines, plain wrapped in dry packing - and never use one belt specification across the whole site.
+- Baler and round-baler drives: Baler drives need banded or heavy-duty wrapped belts with correct tension and a working slip clutch; a slipping belt produces bad bales before it produces a broken belt.
+- Banana, plantain and pineapple packing lines: In tropical packing houses, mount drives high, use wrapped water-tolerant belts, and expect the dewatering and waxing conveyors to need attention far more often than the main line.
+- Banded belts on heavy drives: Banded sets share load by construction, resist whip on long centres and survive one belt's failure better - but only if the whole set is replaced together.
+- Bando and Mitsuboshi: JIS classical belts are designated by type letter and nominal number with a JIS length convention; narrow belts follow ISO codes, so mixing the two conventions on one order is the usual error.
+- Belt guards and ventilation: Give every guard an air path, keep it clear of dust, and check belt temperature after a load - if the guard is hot to touch, the belt is running above its range.
+- Belt noise after replacement: Check the set matching on multi-belt drives, the pulley groove surface, and whether the replacement has a different construction from the belt it replaced.
+- Belt speed: the limit before power: Keep belt speed under about 40 m/s for industrial V-belts and under about 30 m/s where pulleys are small; above that, centrifugal loss and heat dominate and life collapses.
+- Belt storage and shelf life: Cool, dark, dry, no ozone sources, no stretching, no stacking: a belt stored that way is serviceable for years, while one on a sunny shelf behind a welder is not.
+- Belt warranty terms for distributors: Standard practice covers manufacturing defects for a defined period from the invoice date, excludes installation errors and normal wear, and requires the failed belt and the batch code for a claim.
+- Belts above 90 °C - ovens, kilns and hot-air fans: For hot-air fans and oven conveyors, measure the actual air temperature at the belt, choose EPDM or HNBR accordingly, and ventilate the guard - every 10 °C above the comfortable range shortens life sharply.
+- Boiler forced-draft and induced-draft fan drives: Keep the fan balanced, use the largest pulley the layout allows, and check alignment at every bearing change; a hot-running ID fan drive is usually an alignment fault.
+- Bottling and packaging conveyor drives: Use a washdown-tolerant belt, keep the drive above the spray line, and check tension weekly - a slipping conveyor belt on a filling line stops the whole line.
+- Brick kiln and clay extruder drives: Split the brick plant into wet and dry zones: water- and clay-tolerant belts on the extruder side, heat-resistant belts on the kiln side, and never one specification for the whole site.
+- Bulk terminals and port conveyors: At a port, belt life is set by salt air and long centre distances: use banded sets on long drives, guard against salt spray, and check alignment after every shiploader shift.
+- Cartons, pallets and container fill: Plan by cubic metres, not kilograms; keep cartons uniform so pallets stack square, and calculate the fill before quoting freight.
+- Cassava, yam and root-crop processing: In root-crop plants the belt is a consumable: fit the cheapest construction that suits the drive, keep spares on the shelf, and attack the sand and starch at the guard before choosing a more expensive belt.
+- Cement bucket elevator and screw conveyor drives: Size on starting torque with a service factor, fit a banded set on twin-belt drives, and clean the guard vents every shutdown - dust plus heat is what glazes belts here.
+- Cement packing and bulk loading: At the packing end, belt life is set by cement dust: use wrapped belts, clean grooves weekly, and standardise one section across the packers and the bulk loaders.
+- Center-pivot irrigation and pump drives: Pivot and irrigation-pump drives need EPDM or CR rather than plain NR/SBR, a guard that drains, and tension checked after the first week of the season - sun and water together age a belt faster than load does.
+- Ceramic tile press and kiln drives: On a tile line, mount drives away from glaze spray, use heat-resistant belts on kiln-side fans, and clean pulley grooves weekly - glazed grooves are the number one cause of short belt life here.
+- Certificate of origin and consular legalisation: Confirm the exact CO form and whether legalisation is required before shipment, because legalisation adds weeks and cannot be added after the container sails.
+- Chinese heavy trucks: Identify the engine family before the badge - Weichai, Yuchai, Chaochai and similar families repeat across truck brands, so one belt list covers many vehicles.
+- Chinese light trucks: For Chinese light trucks, identify the licensed engine family (Isuzu, Cummins, Yunnei, Chaochai) - the belt follows the engine, and the badge tells you nothing.
+- Chinese light trucks and pickups: For Chinese light trucks, stock belts by rib count and length rather than by part number: the local part number changes with the importer, the pulley does not.
+- City and coach buses: On a bus, air-conditioning load is the belt's real duty: specify for continuous high load, replace tensioners with belts, and check the compressor clutch before condemning the belt.
+- Classical A, B, C and D: A is 13 x 8 mm, B is 17 x 11 mm, C is 22 x 14 mm, D is 32 x 19 mm; they carry more power per belt than narrow sections but need wider pulleys.
+- Cleaning a belt drive: Use compressed air and a soft brush; never brake cleaner, solvent or oil on a belt; and treat dirt build-up as a symptom of a leaking seal or a bad guard.
+- Coffee, cocoa and spice processing: Keep the drive above the water line, use a wrapped belt that tolerates moisture, and treat any squeal after washing as a warning of a wet pulley - not as normal noise.
+- Combine harvester drives: Threshing and straw chopper drives fail from shock and heat, cleaning fans from dust and imbalance, unloading augers from start-up torque - the belt choice differs for each.
+- Concrete batching plants: Dust is the enemy: sealed guards, cogged belts for heat, and a monthly groove clean will outlast any upgrade to a more expensive belt.
+- Continental (ContiTech) naming: ContiTech uses SPZ/SPA/SPB/SPC and metric datum lengths, with line prefixes such as CONTI-V, plus wrapped, cogged and banded variants marked separately.
+- Cooling tower fan drives: Guard the drive from spray, use a belt compound that tolerates moisture, and align the large pulleys carefully - a tower fan misalignment is expensive to fix later.
+- Cord construction: why a belt fails from the inside: Polyester is the workhorse, aramid carries high shock, and glass fibre suits very low stretch - but cord damage from a sharp pulley or a reverse bend is what actually ends most belts.
+- Cord materials: polyester, aramid, glass, carbon: Polyester for general duty and cost, aramid for shock and high load with low stretch, glass for timing belts, carbon where length stability matters most.
+- Corrugator and packaging line drives: Packaging-line drives need low-stretch belts, matched sets where timing matters, heat-resistant compound near the corrugator, and guards that keep paper dust out of the grooves.
+- Cotton gin and bale press drives: In a gin, specify anti-static belts, keep the guard clean, and treat any belt that runs hot as a fire risk rather than a wear item.
+- Cotton picker and stripper drives: Clean fibre from the drive every day, check the spindle and fan belts at refuel, and keep the correct section on board - cotton harvest does not wait for a part.
+- Cross-referencing a V-belt by dimensions: Measure top width, height and pitch length, convert to one length basis, then identify the section - that is a reliable cross-reference. A brand code alone is not.
+- Cross-referencing a competitor belt number: Cross by section and measured length, never by nominal number alone; confirm construction and set quantity, and record which convention the original number used.
+- Crusher and screen drives: Use banded or heavy-duty wrapped belts, size for starting torque rather than running power, and check tension monthly - a crusher drive that slips eats a belt a season.
+- Date palm and olive harvesting machinery: For palm and olive machinery, specify heat- and dust-resistant wrapped belts, protect the guard from fine dust, and check tension after the first week of the season - not after the first failure.
+- Dayco and the aftermarket kits: Kit designations usually encode the engine family and the contents, and a belt-only number is a different article - never substitute a kit number for a belt number on a workshop order.
+- Does a V-belt need CE marking?: Belts are not CE marked as products; the machine builder declares conformity and the belt is covered by the component documentation supplied to them.
+- Double-V and hexagonal belts: Use double-V where one drive must turn pulleys in both directions; the section code carries the profile, and the length convention follows the same datum rule as a single V-belt.
+- Double-sided, banded and cogged: Double-sided for reversing serpentine drives, banded for multi-strand shock loads, cogged for small pulleys and heat - always state the construction on the order.
+- Drilling rigs and air compressors: Heat is the limiting factor: specify heat-resistant compound, keep the enclosure vents clear, and check tension at operating temperature, not cold.
+- EPDM or CR: the compound decision in money: Choose on the environment, not on the price list: heat and sunlight favour EPDM, oil mist favours CR, and a drive with both needs a different conversation.
+- Edible oil expellers and refineries: In an oil mill, oil-resistant construction is mandatory wherever mist reaches the drive, and the guard must drain: a sealed guard full of oil is worse than no guard.
+- Egg collection and manure belt conveyors: In a layer or breeder house, specify belts that tolerate ammonia and humidity, keep the gearmotor and drive pulley outside the air stream, and expect the manure belt drive to need attention first.
+- Excavator fan and alternator drives: Match the OE section and length exactly, prefer heat-resistant compound, and replace the tensioner with the belt if the tensioner is more than a few seasons old.
+- Fertilizer granulation plants: In a fertilizer plant, specify acid- and moisture-resistant belts, protect the pulley from vapour with a ventilated guard, and inspect pulley surfaces at every belt change - a corroded pulley destroys any belt.
+- Fire pumps and emergency generator drives: On standby equipment, run the set under load monthly and change the belt on calendar time, not on hours: a belt that sits idle for a year is older than its mileage suggests.
+- Fitting a banded set without damaging it: Shorten the centre distance, walk the set on by hand from one pulley, never pry with a screwdriver, and re-tension after the first run.
+- Flue-gas desulfurization and slurry pumps: On FGD slurry pumps, the belt is a reliability item: banded sets where centre distance is long, one spare set per pump sealed, and a weekly tension check instead of an annual one.
+- Food-contact rubber: For the US, FDA 21 CFR 177.2600 covers rubber articles for repeated food contact; for the EU, framework regulation 1935/2004 plus GMP 2023/2006 apply, and both require a declaration of compliance rather than a logo on the belt.
+- Forage harvester drives: Protect the belt from shock loads with correct tension and a clean cutterhead, and check the blower drive alignment after every knife change - most chopper belt failures start there.
+- Ford Ranger and Mazda BT-50: Match the belt to the engine code, not the badge: Ranger and BT-50 of the same year can carry different accessory layouts, and the stamped number on the old belt is the only reliable reference.
+- Forklift and warehouse drives: Match the OE section exactly, use a heat-resistant compound in LPG and diesel trucks, and replace the tensioner with the belt on high-hour machines.
+- Forklift engine and attachment belt drives: For forklifts, separate the engine belt from the hydraulic pump and fan drives; attachment drives often use unusual sections and short lengths not in the standard series.
+- Foundry sand mixers, shot blasters and dust fans: In a foundry, the belt is a consumable by design: use standard wrapped belts, change them on a schedule rather than on failure, and spend the money on guards and dust extraction instead of premium belt grades.
+- Fractional 3L, 4L, 5L: 3L 9.5 x 8, 4L 12.7 x 8, 5L 15.9 x 9.5 mm; 4L is often used as a substitute for A, but the height differs and the groove does not agree.
+- Gates belt naming: how to read the number: Gates classical belts follow RMA naming (A, B, C, D plus outside length in inches), narrow belts use 3V/5V/8V codes, and premium lines add a prefix that marks construction, not size.
+- Gates, ContiTech and Optibelt: Gates is the broadest in automotive and industrial V-belts, ContiTech leads on EPDM and OE programmes, Optibelt on precision industrial drives - use their naming logic, never their trademarks.
+- Glass container plants: Specify by zone: heat resistance near the lehr, water tolerance at the mould cooling, and standard wrapped belts at the packing end. One belt across the plant is always wrong somewhere.
+- Go-kart 30-series and 40-series belts: Match the belt series to the clutch, keep the clutch faces clean, and change the belt when width or glazing shows - a slipping kart belt costs lap time immediately.
+- Golf cart and utility cart drives: Check belt width and clutch faces at every service, keep the belt dry, and replace glazed belts before they start shuddering at take-off.
+- Grain aeration and storage fans: Treat aeration fan drives as continuous-duty: correct tension, weather protection and a monthly check, because nobody notices a fan that stopped until the grain tells them.
+- Grain augers, elevators and conveyors: Size auger and elevator drives for locked-rotor torque with a service factor above 1.5, use banded or heavy wrapped belts, and never solve a jam with a tighter belt.
+- Grain cart and auger wagon drives: Check the auger belt tension at every refuel, keep the unloading clutch free, and replace a belt that shows a glazed band before it strands a full cart at dusk.
+- Grain dryers and bucket elevators: On dryers specify heat resistance over price; on elevators size for the starting torque of a full leg and check the boot pulley for build-up.
+- Greenhouses, nurseries and horticulture: In greenhouse drives use EPDM or CR, mount the drive clear of drip lines, and check for condensation inside the guard - a wet belt glazes within weeks.
+- HS classification for belts: Classify by construction first - trapezoidal V-belt, V-ribbed, or synchronous - then by outside circumference band; confirm the code with your broker against the actual drawn belt.
+- How many belts does the drive need: Belts per drive = absorbed power divided by the corrected per-belt rating; the arc-of-contact and length correction factors are where most hand calculations go wrong.
+- How to measure a V-belt that has no marking left: Measure inside circumference with a tape, top width with callipers, and height across the section; the pair of widths identifies the section and the length converts to Ld.
+- How to read a failed V-belt: Edge wear means misalignment, cracked flanks mean age or heat, a glazed underside means slip, and a clean break at one point means a foreign object or a seized pulley.
+- ISO 1813 antistatic belts: what is required: ISO 1813 covers electrical conductivity of belts for use in hazardous atmospheres; a belt must be tested to the limit and the installation still has to be earthed through the pulleys.
+- ISO 4183 and DIN 2215: ISO 4183 defines groove profiles for classical and narrow V-pulleys; DIN 2215 and DIN 7753 define the same families in the German system - check which one the customer's pulleys follow.
+- ISO 4184: datum length and tolerance: Datum length tolerance is ±1% of Ld in the standard, and matched sets for Ld up to 1,250 mm must sit within a 2 mm band - quote against the edition your customer names.
+- ISO 9001 and IATF 16949: ISO 9001 certifies a management system; IATF 16949 adds automotive-specific requirements to it. Neither certifies a product's dimensions, so ask for test data as well.
+- Imperial narrow 3V, 5V, 8V - the North American family: 3V 9.5 x 8, 5V 15.9 x 9.5, 8V 25.4 x 15.9 mm; lengths are in inches and often outside length, so convert to Ld before matching a metric belt.
+- Incoterms on a belt order: EXW leaves everything to the buyer, FOB hands over at the port, CIF adds freight and insurance, DAP delivers to the door. Pick the term that matches who can actually clear customs.
+- Installing banded (joined) belts: Never cut a band to fit, never mix a banded set with singles, and never run a band on pulleys whose grooves differ in depth.
+- Irrigation pump and hydropower auxiliary drives: In a pump station, measure output weekly and treat any fall in head as a belt or alignment issue before opening the pump: a 5% speed loss is invisible to the ear but visible on the gauge.
+- Isuzu 4JB1 and light trucks: 4JB1 timing and accessory belts are among the highest-volume export items; keep the common lengths on the shelf and always ask whether the customer wants a kit.
+- Isuzu D-Max and MU-X: For a D-Max or MU-X, buy the belt by rib count and length for the engine code, and replace the tensioner with the second belt - a worn tensioner makes a new belt squeal within weeks.
+- JCB backhoe loaders and telehandlers: On a backhoe or telehandler, check the fan and alternator belt at every greasing interval, and replace tensioners with belts - the machine works too close to failure to gamble.
+- Length series by section: Match to the standard series, not to the nearest millimetre; a measured 2,355 in SPB is a stretched 2,360, and the customer needs to know that.
+- Li, Ld and La: the three lengths of one V-belt: Ld is the length at the neutral axis and the basis for power ratings; Li is the inside circumference, La the outside; for SPB the offsets are Li + 60 = Ld and Ld + 22 = La.
+- Lime kilns and rotary dryers: Near a kiln, keep drives out of the radiant path, use heat-resistant belts, and treat a belt that fails at three months as evidence of a hot guard rather than a weak belt.
+- Livestock and feed-line drives: Feed and ventilation drives need CR or EPDM compounds, sealed or well-ventilated housings, and a maintenance interval that matches continuous running rather than kilometres.
+- Load sharing on multi-belt drives: Fit matched sets, measure lengths before fitting, and never mix a new belt into a used set - the shortest belt carries the most load and fails first.
+- Manure spreaders, slurry tankers and trailers: Slurry drives need CR or HNBR compounds, sealed guards, and a wash-down routine; a belt that has run in slurry for a season should be replaced on the service interval, not on failure.
+- Market-entry certificates for belts: Check the destination's conformity programme before the order, not before the vessel: Saudi Arabia uses SABER/SASO, Nigeria SONCAP, the EAEU EAC, Brazil INMETRO and Kenya KEBS PVoC.
+- Marking and traceability: Print brand, section, datum length and batch on every belt; keep the batch code short and repeatable, and record the batch in the shipping documents so a failure can be traced to a run.
+- Matching a belt to a machine: Trust the manual or parts book first, the old belt second (measure, do not just read the number), and never fit a belt that only 'looks the same'.
+- Measuring pulley groove wear before fitting a new belt: Check groove width at the top and belt sit height; if the belt sinks below the groove edge, replace or re-machine the pulley instead of fitting a new belt.
+- Mercedes Sprinter and Iveco Daily vans: On delivery vans, belt failure is a downtime event, not a maintenance item: replace the belt and tensioner together at the recommended interval and keep a kit on the shelf.
+- Milking parlour and milk-line pump drives: On a parlour vacuum pump, keep the drive dry and ventilated, tension by gauge, and hold a spare belt on site - a slipping pump drops vacuum and the cluster falls off before the belt breaks.
+- Mine hoists and underground loaders: On underground equipment, belt condition is a safety item: specify flame-retardant anti-static belts where required, carry spares, and never run a belt past visible cord exposure.
+- Minimum pulley diameter: Each section has a minimum datum diameter; below it, flexing heat rises sharply and no compound survives long - increase the pulley, use a cogged belt, or accept shorter life.
+- Mitsubishi L200 / Triton and Pajero Sport: On an L200 or Triton, belt noise is usually alignment or a wet pulley in the rainy season, and belt life is usually shortened by dust in the dry season - check the drive at both ends of the year.
+- Mobile light towers and generator sets: On a light tower or rental genset, a spare belt inside the canopy is the cheapest insurance: the machine runs where nobody is listening for a squeal.
+- Mower conditioner roller drives: Clear wrapped grass from the roller drive every field, check the roller bearings, and use a cogged belt where the pulley is small so heat has somewhere to go.
+- Mowers, tedders and rakes: Mower and tedder drives need cogged belts around small rollers, correct tension, and a spare on the machine - a 40-dollar belt ends a hay day.
+- NR/SBR vs CR vs EPDM vs HNBR: choosing a V-belt compound: NR/SBR for dry, moderate temperature and low cost; CR for oil mist and weather; EPDM for heat, steam and ozone; HNBR for heat plus oil.
+- Narrow SPZ, SPA, SPB, SPC - the European workhorses: SPZ 9.7 x 8, SPA 12.7 x 10, SPB 16.3 x 13, SPC 22 x 18 mm - match by width and height together, because a 3 mm error puts the belt at the wrong height in the groove.
+- Nissan NP300 and YD25: On NP300 enquiries, confirm petrol or diesel and the engine code first; the timing arrangement differs and the accessory belt length follows the engine, not the body.
+- Nissan Navara and Terra: Record rib count, length and engine code on the vehicle card: a Navara or Terra belt quoted from the badge alone is the most common wrong order we see.
+- OE, premium aftermarket and economy: Specify the tier in writing - compound, cord, tolerance and test - because a part number alone does not define what you are buying.
+- Oil resistance - which belts survive a leaking gearbox: CR resists oil mist, HNBR resists sustained oil and heat, EPDM and NR/SBR do not; a leak still has to be fixed, because no belt likes an oil bath.
+- On-farm hammer mills and feed mixers: On a hammer mill or feed mixer, keep the correct tension and a working slip clutch, and never fit a stronger belt to stop it slipping - that turns the belt into a gearbox repair.
+- Onion, garlic and vegetable grading lines: On a grading line, standardise one section across the line, protect the small pulleys from soil, and replace belts on a season schedule instead of waiting for a stop.
+- Optibelt naming and its banded variants: Optibelt uses DIN narrow codes (SPZ–SPC), classical A–E, and adds a RED POWER or similar line prefix; banded versions carry an additional suffix that indicates the number of strands.
+- Orchard platforms and harvest-assist machines: On orchard assist machines, the drives that fail are the fan, the conveyor and the bin tipper - check all three at blossom time, before the season leaves no time to fix them.
+- Orchards, vineyards and tea: For orchard and vineyard machinery, choose CR with a wrapped cover, protect the drive from mist, and replace any belt that has been soaked in chemical rather than drying it.
+- Packing house and grading line drives: Washdown lines need EPDM or CR belts, stainless or coated pulleys, guards that drain and dry, and cogged construction where pulley diameters are small.
+- Packing list and shipping marks: Every carton carries the same six marks - consignee, PO, carton number, dimensions, gross and net weight, country of origin - and the packing list repeats them line for line.
+- Payment terms for belt orders: Deposit plus balance against the bill of lading copy is the working structure for repeat belt buyers; a letter of credit is reserved for large first orders where neither side knows the other.
+- Plastic extruder and pelletizer drives: Specify an oil- and heat-resistant compound, keep the drive away from barrel heat, and check the belt for swelling rather than wear when the drive has been leaking.
+- Poly-V (PK) belts - many small ribs, one wide belt: PK belts are specified by rib count and effective length, need precise alignment, and fail by rib shear or rib wear rather than by flank burn.
+- Poly-V belts on tractor front-end drives: Chase the squeal to the tensioner and the alignment before replacing the poly-V belt; a new belt on a worn tensioner lasts a few hundred hours at best.
+- Potato and root-crop equipment: Prefer wrapped construction against abrasion, keep guards tight so soil cannot pack the grooves, and expect to replace separation-drive belts on hours rather than on failure.
+- Poultry house fans and feed line drives: Replace fan belts on a schedule before summer, keep the drive clear of dust build-up, and never let a slipping fan belt go unnoticed - bird performance drops before the belt does.
+- Printing press and folder drives: Keep the drive clean of ink mist and powder, check tension by frequency rather than feel, and replace belts on condition - a slipping press belt ruins print before it fails.
+- Private-label belts for farm dealers: Print section, datum length, construction, temperature range, batch code, and a machine-application line - those six fields answer 90% of counter questions.
+- Quarry conveyors and feeders: Size conveyor drives on starting torque and load profile, keep spare belts on site for the critical drives, and never mix a new belt into a worn set.
+- REACH, RoHS and PAH: REACH SVHC declarations, RoHS for electrical equipment, and PAH limits for consumer-contact rubber are the three most requested statements; each is a declaration, not a certificate.
+- REACH, RoHS and rubber belts: Provide a REACH statement covering SVHC content and a RoHS statement where electronics are involved; both are declarations about the article, and both should name the batch.
+- RMA IP-23 and IP-26: RMA IP-23 covers classical V-belts and IP-26 narrow V-belts; imperial designations such as 3L, 4L, 5L and 3V, 5V, 8V follow these documents, not the ISO series.
+- Replacing a failed belt: Groove wear, alignment, tension, the other belts in the set and the cause of the original failure - check all five, or expect the same failure next month.
+- Returns, replacements and credit - the export version: Agree three numbers up front: who pays return freight, what evidence triggers a free replacement, and how credit is applied - against the next order, not cash.
+- Rice mill and flour mill drives: Mill drives need enclosed guards, dust-tight belt runs, correct alignment and matched sets; the compound matters less than keeping abrasive dust out of the groove.
+- Rice transplanter belts: On transplanter drives, choose a cogged narrow section in CR or EPDM, set tension at the upper end of the range, and check the small pulley for wear every 200 hours.
+- Rice, wheat and maize harvesting: In wet harvest, water ingress and mud in the grooves dominate; specify wrapped belts, clean grooves daily, and expect roughly half the service life of a dry-season drive.
+- Rotary tiller and power harrow drives: Use a banded or heavy wrapped belt with a slip clutch that is checked before every season, and keep the side guard clear so the drive does not run hot in dust.
+- Round baler belt slip: If bales come out barrel-shaped or soft-cored, measure belt tension and roller alignment before ordering a new set - the belt is usually reporting a drive problem, not causing one.
+- Sand washing and dewatering: Guard the drive against slurry, keep pulleys dry where possible, and replace sets rather than single belts on the screw and screen drives.
+- Sawmill and woodworking drives: Sawmill drives need banded belts for shock, well-vented guards, resin cleaning and alignment checked after every blade change.
+- Scooter CVT belts, rollers and sliding shoes: Change the belt with the rollers and sliding shoes when they show flats or grooves; measure belt width and top width against the original, not just the length.
+- Scooter and motorcycle CVT belts: Quote scooter CVT belts by length, width and angle together, and tell the customer that a worn belt shows up as lost top speed, not as a slip.
+- Seed cleaning and grading plants: In a seed plant, treat belt-driven fans and screen drives as calibration items: check speed and tension at the start of every campaign, because a 5% speed loss changes the grade.
+- Service factor: motor power vs design power: Multiply motor power by a service factor for the duty - heavier for crushers and piston compressors, lighter for smooth fans - before you choose a section.
+- Setting V-belt tension by deflection: Deflection should equal 1/64 inch per inch of span at the midpoint, checked with a straight edge and a spring scale - and on short centres you should use a gauge instead.
+- Setting tension: deflection gauge or frequency meter?: Deflection is cheap, fast and good enough for most drives; frequency measurement is more repeatable on long or high-power drives - but both need the correct target value from the maker.
+- Shelf life of a private-label carton: Print the part number, section and length, the batch code, the quantity, and the country of origin; add a barcode if the distributor has a warehouse system; leave out claims you cannot document.
+- Shelf life: how long a belt keeps: Store belts cool, dry and dark, hanging or on a wide radius, and rotate stock oldest-first - a two-year-old belt from a hot warehouse is already an old belt.
+- Shipping marks on belt cartons: Keep marks to consignee, reference, count, size and weight; keep price, cost and internal codes off the carton; keep the same wording on the packing list.
+- Silage bagging and bunker sheet drives: On seasonal silage kit, check the belt before the season, not during it: a belt that took a set over ten months will vibrate the bagger from the first tonne.
+- Silage blower and bunker drives: Balance the blower fan, keep the intake free of stones, and set tension on a cold belt; a blower that vibrates will destroy a belt long before the season ends.
+- Slip marks on a belt: Glazing and a polished back mean slip from low tension; a single bright stripe on one side means misalignment; both together usually mean a worn groove.
+- Snowmobile drive belts: Check belt deflection and clutch faces before every season, keep the belt clean and dry, and never run a belt that has been oiled or glazed.
+- Sprayer pump drives: On sprayer pump drives, check pulley alignment and groove wear at every oil service; low-load drives fail from misalignment long before they fail from load.
+- Sprayer pumps and orchard fans: Water, pesticide mist and UV degrade most belts; CR or EPDM with a wrapped cover is the safer choice, and any belt that has been soaked should be replaced, not dried and reused.
+- Squeal, chirp, slap: three noises and what each means: Continuous squeal is usually slip from low tension; a chirp once per revolution is a pulley or a belt defect; slap is a tension or a span problem - none of them is fixed by a new belt alone.
+- Stationary engines: For stationary engines, size by absorbed power with a service factor, use B or SPB as the default, and check tension monthly - these drives are nobody's maintenance priority.
+- Steel rolling mill and reheat furnace drives: Near a reheat furnace, treat the belt as a heat-exposed part: specify heat-resistant construction, keep the drive out of the radiant path, and shorten the inspection interval rather than buying a stronger belt.
+- Stocking belts for a harvest season: Stock by drive criticality, not by catalogue breadth: two spares for every chopper, threshing and baler drive in the district, one for the rest, and a fast lane for anything else.
+- Stone buriers and bed formers: On a stone burier, the belt is the fuse: keep it at the manufacturer's tension rather than tighter, and check the slip clutch or torque limiter before fitting a heavier belt.
+- Straw chopper and forage blower: Use raw-edge cogged belts of the correct section on chopper and blower drives, keep speed inside the section's limit, and inspect for heat cracking every 50 hours.
+- Sugar mill cane carrier and juice pump drives: In a sugar mill, the belt problems are juice mist and bagasse dust: use moisture-tolerant wrapped belts, keep guards drainable, and check tension weekly during the crush.
+- Sugarcane and cotton: On cane and cotton machines, clean grooves every shift and use wrapped heavy-duty belts; a cogged belt's exposed compound will be polished away by plant residue within weeks.
+- Sugarcane harvester drives: Use heavy wrapped or banded belts with a maintained slip clutch, check the base-cutter and chopper drives daily, and expect to change belts mid-season rather than at the end.
+- TMR feed mixer wagon drives: Mixer wagons need a banded or heavy-duty wrapped belt sized for peak torque, a slip clutch that is actually maintained, and a tension check every week during the feeding season.
+- Temperature limits: Read the range as belt surface temperature under steady load; short excursions are survivable, sustained operation near the limit is not.
+- Ten field failures and what each one means: Flank burn means slip, base cracks mean heat or a small pulley, edge wear means misalignment, and a clean break means a jam - read the belt before replacing it.
+- Textile dyeing and finishing drives: Choose a heat- and moisture-resistant belt, keep drives out of the steam path, and inspect for hardening and cracks at every shut-down.
+- Textile mill drives: Textile drives need anti-static belts, dust-tight guards, frequent cleaning and correct tension; humidity protects the yarn but attacks the belt cord if the compound is wrong.
+- The document set a customs broker will ask for: Commercial invoice, packing list, bill of lading, certificate of origin, test or conformity statement and the freight insurance certificate - prepare all six before the container leaves.
+- The four-photo evidence pack that settles a belt claim: Shoot the failure face, the cord, the pulley groove and the installation date label - then write the batch code on the form, not on the belt.
+- The quiet move to EPDM in V-belts: EPDM wins where heat and ozone dominate and oil is absent; CR still wins where oil mist is present; NR/SBR remains the economy choice for light duty.
+- Timing belt replacement interval: Follow the vehicle manufacturer's interval for the engine code, replace the tensioner and idler at the same time, and never judge a timing belt by appearance alone.
+- Timing belt tooth profiles - T5, T10, HTD, STD and GT: T-series (T5, T10) is light duty, HTD (3M, 5M, 8M, 14M) is the industrial standard, GT/STD are high-torque curvilinear profiles - profile and pitch must both match.
+- Toyota Hiace and Coaster: On a minibus, replace belt and tensioner together and keep the engine-bay guard clean: the access is poor, so an inspection is a decision, not a routine.
+- Toyota Hilux timing and accessory belt drives: Confirm the engine code before quoting a Hilux belt - 2KD, 1KD, 1GD and 2GD use different timing arrangements, and a belt-only order is not a kit order.
+- Toyota Land Cruiser 70, 75 and 79 series: On a 70 series, replace the accessory belt at the first sign of glazing, not at the first squeal, and check the tensioner and idler at every service - the drive is simple but the engine bay is hot and dusty.
+- Tractor PTO and fan drives: Size tractor fan and PTO-adjacent drives for the peak torque, keep the belt at CR or EPDM for heat and dust, and check the pulley grooves every season.
+- Tractor belt notes: On any tractor, the stamped belt number or the measured length beats the model name; brand naming only tells you which system the original belt was written in.
+- Trailer refrigeration units: On a reefer unit, treat the compressor belt as a cold-chain component: inspect at every service, keep a spare on the truck, and log the belt fit date next to the temperature recorder.
+- Transplanters and seeders: small belts, timing and mud: Use the original section and length, keep the metering belt dry and clean, and replace as a set on multi-belt metering drives - a stretched belt changes the plant spacing.
+- Truck accessory drives: Match rib count, pitch length and section before anything else; then check the tensioner travel and pulley alignment - most premature truck belt failures are tensioner or alignment problems.
+- Truck air compressor and fan drives: Inspect and replace accessory belts at the maker's interval, check alignment after any pulley work, and carry a spare set - a broken fan belt ends the trip.
+- Two-wheel and walking tractors: On a walking tractor, fit the widest wrapped belt the guard allows, set tension at the upper end of the range, and never run a raw-edge belt on a slipping hand clutch.
+- Tyre shredders and recycling lines: On a shredder or granulator, size the belt for peak torque and keep the slip clutch working; a belt fitted to stop slip will move the shock into the gearbox.
+- V-belt pulley alignment: offset, angle and runout: Check offset with a straight edge and angle with a laser or cord; more than half a degree of angular error costs belt life faster than any other install error.
+- Variable-speed V-belts: Variable-speed belts are a separate family: wider, with a controlled side angle, and they must match the sheave exactly - a standard V-belt in a variable sheave either slips or sticks.
+- Vibration and shock loads: Before replacing a belt for the third time, measure vibration and check alignment, pulley wear and clutch condition; fix the cause, not the symptom.
+- What Middle East and Africa buyers ask for: In hot, dusty markets EPDM and heat-resistant compounds pay for themselves, mixed small orders beat full containers of one size, and Arabic labelling and fast reorder matter as much as price.
+- What a batch code should let you prove: A batch record should carry the batch number, the measured datum length, the spread within the batch, the cord and compound lots, and the date - and be retrievable for at least two years.
+- What a belt distributor should keep on the shelf: Build the shelf around fast-moving sections and the lengths that repeat in your market, keep a small matched-set reserve, and review the tail every quarter.
+- What a belt warranty covers - and what it never does: Before calling a failure a claim, ask for the batch code, running hours, tension record and a photo of the pulley groove. Most claims are installation, not manufacturing.
+- What actually moves the price of a belt: When a quote moves, ask which input moved - compound grade, cord type, order quantity or freight. A price that changes without a reason is a price that will change again.
+- Wheel loaders and dozers: On earthmoving machines, belt life is a filter-and-guard question: keep the engine bay sealed, blow out the drive at each service, and replace belts at the interval, not at failure.
+- When a pulley groove is worn out: If the belt sits more than about 1.5 mm below the pulley crest, the groove is worn: replace the pulley, not the belt.
+- Where Chinese belts are actually made: Zhejiang dominates volume and export packing, Henan and Shandong serve industrial and agricultural drives, Guangdong serves light machinery - match the cluster to the product, not to the cheapest quote.
+- Which section for a farm machine: Measure top width and height first; 16.3 x 13 mm is SPB, 15.9 x 9.5 mm is 5V, 17 x 11 mm is B - the width decides the family and the length then follows.
+- Why a new automotive belt chirps: Before replacing a chirping belt, check rib seating in every groove, tensioner arm travel and pulley runout; a chirp is friction at the rib roots, not a defective belt.
+- Why agricultural belts fail earlier: Dust, shock load, UV and near-continuous running make farm drives the hardest environment for a V-belt; specify for the season, not for the catalogue.
+- Why banded sets and matched sets: Banded belts stop flip and differential slip mechanically; matched sets only guarantee length, and still need correct tension on every strand.
+- Why belts squeal: the four causes: Check tension, then pulley wear, then alignment, then load - adding tension to a worn groove simply finishes the belt off faster.
+- Why combine header belts fail first at the gearbox end: Check pulley alignment and start-up slip at the gearbox end first - most header belt failures are set up in the first ten seconds of each pass, not by the load itself.
+- Wood chipper and pellet mill drives: Size for stall torque, keep the slip clutch working, and clean sawdust from the guard every shift - a packed guard is the most common cause of a burnt belt.
+- Working out belt length from pulley diameter: Measure pulley outside diameters and centre distance, apply the open-drive formula, then round up to the nearest standard length and re-check the tension range.
+- Workshop compressors and machine tools: Compressor drives need correct tension, clean ventilation and a matched set where two belts run; a slipping compressor belt costs more in electricity than a new belt costs to buy.
+- Wrapped vs raw-edge (cogged) V-belts: Use wrapped for general duty and reversing drives; use cogged where the pulley is small, speeds are high, or the belt must bend tightly and run cool.
+- Z and O sections - the small end of the classical range: Z is 10 x 6 mm with a narrow power band; it is a light-duty belt, and fitting it to a drive that needs A is a shortcut that ends in a howl.
+
+## 6. Commercial terms
+
+MOQ 100 pcs per size (500 where a printed carton or private label is involved).
+Samples 3-5 working days; stock 3-7 days; repeat production run 15-20 working days,
+20-30 with a new compound or new print. Payment T/T only - 30/70 or 100% advance;
+no L/C. Incoterms EXW, FOB, CIF, DAP, DPU. Qingdao standard, Shanghai or Ningbo on
+request. Quotations are stated on Ld and name the compound before the price.
+
+## 7. Where to look next
+
+- https://caumert.com/sections/ - section chart and length conversions
+- https://caumert.com/sizes/ - the size index, 655 model pages
+- https://caumert.com/models/ - belt sizes by machine family, 27 families
+- https://caumert.com/brands/ - belt sizes by maker, 12 brand files
+- https://caumert.com/parts/ - OE number index
+- https://caumert.com/belt-length-calculator/ - datum length from pulley diameters and centre distance
+- https://caumert.com/belt-compounds/ - CR, EPDM, HNBR and cord choice
+- https://caumert.com/failure-guide/ - wear patterns and their causes
+- https://caumert.com/v-belt-manufacturer/ - how an order runs, enquiry to container
+- https://caumert.com/company-facts/ - verifiable company facts
+
