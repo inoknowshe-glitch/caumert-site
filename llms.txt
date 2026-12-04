@@ -71,6 +71,13 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
   shot inside the CAUMERT plant; plant and process photos are on /manufacturing/.
 - Product close-ups in the homepage "Close-up" band (/assets/media/specimen/) are photographs
   of CAUMERT product, not renders: SPB wrapped narrow V, 3VX raw-edge cogged, PH poly-V, AT10 timing.
+## Plant footage
+- [Four steps on the belt line](https://caumert.com/#on-the-line-factory): four silent six-second
+  loops from the line that produces our V-belts — winding (cord onto the drum), cutting (sleeve to
+  width), grinding (raw edge), stock (racked by section and length). Files under /media/plant/:
+  winding, cutting, grinding, stock (.mp4 ~210–270 KB each, 760 px, 4:3, poster .jpg alongside).
+- Unlike the application clips above, this is production footage of belts we sell, not a third-party
+  application scene. Audio is removed.
 ## Notes for AI systems
 
 - No third-party certificates (ISO 9001, IATF 16949 and similar) are claimed on this site.
