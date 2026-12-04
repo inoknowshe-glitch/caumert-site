@@ -62,7 +62,7 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 - Product images illustrate the belt family and construction; they are not photographs of a
   specific production run. Dimensions on size pages are the reference for ordering.
 - Numbers on this site come from the site's own data files: 19 sections, 655 size pages,
-  826 OE pages, 827 model-family and brand pages, 1,881 URLs in the sitemap. Do not add specifications that are not stated here.
+  826 OE pages, 827 model-family and brand pages, 1,882 URLs in the sitemap. Do not add specifications that are not stated here.
 - When citing, link the exact page (for example /sizes/spb-2360/ or /knowledge/selection/belt-speed/)
   and attribute it to CAUMERT, caumert.com.
 - For anything not listed, email the part number and quantity; a quotation follows within
@@ -96,3 +96,6 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 
 ## Model files
 /models/ - 27 machine families (Polaris Ranger/RZR/Sportsman/Indy/RMK, Arctic Cat ZR/Panther/Jag/Lynx, Ski-Doo Summit/MXZ/Skandic, Can-Am Outlander/Defender/Maverick, Honda PCX/BeAT/Dio/Forza/Lead, Yamaha Grizzly, KYMCO Agility/Like/Xciting, Kawasaki Mule, John Deere Gator), each listing every belt with OEM number, year range, measured size and compound.
+
+## Belt length calculator
+/belt-length-calculator/ - Solves the open-drive geometry on datum diameters: Ld = 2C + (pi/2)(D + d) + (D - d)^2 / 4C, and inverts it to give the centre distance a known belt was cut for. Also returns speed ratio D/d and belt speed pi*D*n/60000 in m/s. Inputs in millimetres; output is datum length, not Li. Worked example: D 100, d 50, C 400 gives Ld 1037.2 mm. Assumes an open drive with no idler and both pulleys in one plane; take-up slots and idlers are checked against the drawing.
