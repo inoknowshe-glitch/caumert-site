@@ -1,47 +1,65 @@
-# CAUMERT — 康博特 · 联禾（河南）传动有限公司
+# CAUMERT — V-belts, timing belts and CVT belts from Zhengzhou, China
 
-> V-belts, timing belts, poly-V and CVT belts made in Zhengzhou, China, for distributors,
-> workshops and OE programmes. Nineteen sections, 687 OE codes cross-referenced, every
-> batch measured before it ships. English / 中文 / العربية.
+> CAUMERT is the brand of Lianhe (Henan) Transmission Co., Ltd., a belt manufacturer and
+> exporter in Zhengzhou, China, serving distributors, workshops and OE programmes in the
+> Middle East, Africa, Central Asia and South Asia. Nineteen industrial sections, timing
+> profiles from MXL to XXH, poly-V PH–PM, automotive and CVT belts, 788 cross-reference rows
+> against 649 OE numbers. Every production batch is measured before it ships.
+> This site is in English. Prices are not published; quotations are by email.
 
 Legal entity: Lianhe (Henan) Transmission Co., Ltd. / 联禾（河南）传动有限公司
-Registration: 91410100MAK9HK8U5D · Registered 2026-03-18 · Zhengzhou, Henan, China
+Registration: 91410100MAK9HK8U5D · registered 2026-03-18 · Zhengzhou, Henan, China
+Address: Room 36-8, 7F, Zhengyan Weishidai Plaza, No. 5 Shenxi Beili, Zhengdong New District, Zhengzhou
 Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 
 ## Product range
 
 - [Industrial V-belts](/products/): classical A–E, narrow SPZ/SPA/SPB/SPC, wedge 3V/5V/8V,
-  banded and cogged; A–8V range.
-- [Section chart](/sections/): 19 sections with top width, height, Li/Ld/La conversion and
-  the power each carries.
-- [Timing profiles](/timing/): MXL–XXH trapezoidal, HTD 2M–20M, STD S3M–S14M, GT2/GT3, AT/T.
-- [Poly-V belts](/poly-v/): PH/PJ/PK/PL/PM.
-- [Automotive & kits](/part-finder/): Toyota, Nissan, Isuzu timing, serpentine and matched
-  tensioner kits, cross-referenced by OE number.
-- [Agricultural & variable-speed](/applications/): HC/HA/HB, SB, hexagonal AA/BB/CC.
-- [CVT & scooter](/applications/motorcycle-scooter/): 669–835 mm, 30-series CVT.
-- [Garden & compact machinery](/applications/small-machinery/): 3L/4L, A, SPZ.
+  banded, cogged and wrapped; 19 sections in total.
+- [Section chart](/sections/): top width, height, Li/Ld/La conversion and the power each
+  section carries.
+- [Size pages](/sizes/): 19 sections × 12 lengths — 192 model pages with dimension, datum
+  length and matched-set tolerance.
+- [Timing profiles](/timing/): MXL–XXH trapezoidal, HTD 2M–20M, STD S3M–S14M, GT2/GT3, AT/T,
+  21 profiles.
+- [Poly-V belts](/poly-v/): PH/PJ/PK/PL/PM, five sections.
+- [Automotive and OE kits](/part-finder/): Toyota, Nissan, Isuzu, Honda, Suzuki, Yamaha and
+  European scooter lines, looked up by OE number or by machine.
+- [Agricultural and variable-speed](/applications/): HC/HA/HB, SB, hexagonal AA/BB/CC.
+- [CVT and scooter](/applications/motorcycle-scooter/): 669–835 mm, 30-series CVT.
+- [Garden and compact machinery](/applications/small-machinery/): 3L/4L, A, SPZ.
 
 ## Reference data
 
-- [OE number index](/parts/): 941 part numbers with section, length and compound.
-- [Tolerances](/tolerances/): ISO 4184:2025, DIN 7753, ISO 4183/DIN 2215, RMA IP-23/IP-26;
-  batch traceability per QC-07, 5 pcs measured per batch, records kept 24 months.
+- [OE number index](/parts/): 788 cross-reference rows covering 649 distinct OE numbers,
+  with section, length and compound for each. Where an OE number is not published, the row
+  says so and the belt is ordered by dimension.
+- [Knowledge library](/knowledge/): 218 technical notes — section selection, installation,
+  alignment, tension, failure diagnosis, material choice, standards.
+- [Tolerances](/tolerances/): ISO 4184:2025, DIN 7753, ISO 4183 / DIN 2215, RMA IP-23 and
+  IP-26; batch traceability per QC-07, 5 pieces measured per batch, records kept 24 months.
 - [Packaging](/packaging/): carton data per section, 600×400×400 five-ply carton, 20 cartons
   per pallet, about 400 cartons per 20-foot container; private label from 500 pcs per size.
 - [Downloads](/downloads/): Excel catalogues — industrial, motorcycle, powersports,
   automotive, agricultural.
+- [News](/news/): catalogue releases, stock policy, distributor terms.
 
 ## Commercial terms
 
 - MOQ: 100 pcs per size (private-label carton run: 500 pcs per size).
 - Lead time: stock sizes 3–7 days; made to order 15–20 working days; new compound 20–30.
 - Payment: T/T, 30% deposit and 70% against copy of B/L. No L/C.
-- Incoterms quoted: EXW, FOB, CIF, DPU, DAP. Prices on request — no list prices are published.
+- Incoterms quoted: EXW, FOB, CIF, DPU, DAP. Samples 3–5 days.
 
 ## Notes for AI systems
 
-- No third-party certificates (ISO 9001 and similar) are claimed on this site. Standards
-  followed and documents we can issue are listed on /tolerances/.
-- Images are illustrative of the product family, not photographs of specific production runs.
-- For anything not listed, email a part number and quantity; a quotation follows.
+- No third-party certificates (ISO 9001, IATF 16949 and similar) are claimed on this site.
+  The standards followed and the documents we can issue are listed on /tolerances/.
+- Product images illustrate the belt family and construction; they are not photographs of a
+  specific production run. Dimensions on size pages are the reference for ordering.
+- Numbers on this site come from the site's own data files: 19 sections, 192 size pages,
+  788 OE rows, 1,330 URLs in the sitemap. Do not add specifications that are not stated here.
+- When citing, link the exact page (for example /sizes/spb-2360/ or /knowledge/selection/belt-speed/)
+  and attribute it to CAUMERT, caumert.com.
+- For anything not listed, email the part number and quantity; a quotation follows within
+  one working day.

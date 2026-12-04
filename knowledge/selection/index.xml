@@ -86,7 +86,7 @@
 &lt;h2 id="then-check-the-section"&gt;Then check the section&lt;/h2&gt;
 &lt;p&gt;Length alone is not enough. The section must match the pulley groove: an A-section belt in a B groove sits low, slips and wears fast. Measure the top width of the old belt, or the groove width at the top.&lt;/p&gt;
 &lt;h2 id="crossed-and-quarter-turn-drives"&gt;Crossed and quarter-turn drives&lt;/h2&gt;
-&lt;p&gt;Crossed drives and quarter-turn drives change the wrap geometry. Do not use the open-drive formula; read the length off the machine drawing or send the geometry to the supplier.&lt;/p&gt;</description></item><item><title>Li, Ld and La — the three lengths and why one belt has three numbers</title><link>https://caumert.com/knowledge/selection/li-ld-la/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/li-ld-la/</guid><description>&lt;p&gt;Every V-belt has three lengths, and each catalogue picks one.&lt;/p&gt;
+&lt;p&gt;Crossed drives and quarter-turn drives change the wrap geometry. Do not use the open-drive formula; read the length off the machine drawing or send the geometry to the supplier.&lt;/p&gt;</description></item><item><title/><link>https://caumert.com/knowledge/selection/li-ld-la/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/li-ld-la/</guid><description>&lt;p&gt;Every V-belt has three lengths, and each catalogue picks one.&lt;/p&gt;
 &lt;h2 id="the-definitions"&gt;The definitions&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Li (inside length)&lt;/strong&gt; — measured around the inside of the belt. Used in some Asian and older European catalogues.&lt;/li&gt;
@@ -140,7 +140,7 @@
 &lt;li&gt;&lt;strong&gt;Step down a section&lt;/strong&gt; — a narrower section bends more easily but carries less power, so more belts are needed.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h2 id="what-not-to-do"&gt;What not to do&lt;/h2&gt;
-&lt;p&gt;Fit a belt below the minimum diameter and expect a longer life from a better compound. Heat from flexing is not a material problem, and no compound fixes it.&lt;/p&gt;</description></item><item><title>Belt speed — the number that caps power before the belt does</title><link>https://caumert.com/knowledge/selection/belt-speed/</link><pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/belt-speed/</guid><description>&lt;p&gt;Belt speed is calculated from pulley diameter and rpm, and it constrains the whole drive.&lt;/p&gt;
+&lt;p&gt;Fit a belt below the minimum diameter and expect a longer life from a better compound. Heat from flexing is not a material problem, and no compound fixes it.&lt;/p&gt;</description></item><item><title>Belt speed: the limit before power</title><link>https://caumert.com/knowledge/selection/belt-speed/</link><pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/belt-speed/</guid><description>&lt;p&gt;Belt speed is calculated from pulley diameter and rpm, and it constrains the whole drive.&lt;/p&gt;
 &lt;h2 id="the-formula"&gt;The formula&lt;/h2&gt;
 &lt;p&gt;Belt speed (m/s) = π × datum diameter (m) × rpm / 60.&lt;/p&gt;
 &lt;p&gt;A 200 mm pulley at 1,450 rpm runs at about 15 m/s. A 400 mm pulley at the same speed is 30 m/s.&lt;/p&gt;
