@@ -312,8 +312,61 @@ Samples 3-5 working days; stock 3-7 days; repeat production run 15-20 working da
 no L/C. Incoterms EXW, FOB, CIF, DAP, DPU. Qingdao standard, Shanghai or Ningbo on
 request. Quotations are stated on Ld and name the compound before the price.
 
-## 7. Where to look next
+## 7. Manufacturing - seven gates
 
+Every belt passes seven gates, and each gate leaves a number that can be checked
+again. Dimensions follow ISO 4184 / DIN 2215 / DIN 7753 and RMA practice; the clause
+is named on the quotation. No ISO 9001 or IATF 16949 certificate is claimed.
+
+1. Compound and mixing - weighed against the recipe, mixed in stages, sheeted on a
+   mill. Holds Mooney viscosity, hardness, compound batch number.
+2. Calendering and cord treatment - sheet thickness and cord dip; a skipped dip
+   moves the failure to the cord-to-rubber interface.
+3. Building - base, cushion, cord and top laid in order on the drum; one position
+   off shifts the load path of the whole belt.
+4. Curing - heat, pressure and time under one curve; under-cure runs soft,
+   over-cure cracks at the flank.
+5. Grinding and matching - 40 degree flank and top width ground to size; belts for
+   multi-belt drives banded by length.
+6. Inspection - five belts per batch on the fixed-tension rig: Ld, elongation,
+   Shore A hardness, written on the QC-07 sheet that travels with the goods.
+7. Packing and marking - sleeve, label, carton, marks; batch code, size and
+   quantity must agree across sleeve, carton and packing list.
+
+One batch code (CM-2603-SPB-01 style: plant, year-month of cure, section, sequence)
+prints on sleeve, carton and record, so a complaint leads back to the compound lot,
+the cord lot, the cure date and the inspector on shift.
+
+## 8. Compound selection
+
+The compound decides where a belt fails first on a given machine.
+
+- CR (chloroprene): medium heat, good oil and abrasion - the price-performance
+  baseline; hardens under sustained heat, then cracks at the flank.
+- EPDM: best heat, steam, ozone and UV; never where mineral oil reaches the belt,
+  which swells it.
+- HNBR: heat and oil at the same time (front-end accessory drives, compressors,
+  heavy duty); the cost is price, and cold-start stiffness if the recipe is cut.
+- NR: best abrasion and impact for frequent starts and cold ambient; weakest against
+  ozone and oil.
+- Cord: polyester is the standard, aramid for high load on small pulleys - less
+  stretch, more cost.
+
+## 9. Questions buyers ask before an order
+
+- Minimum order: 100 belts per size, 500 per size for private label; mixed sizes
+  can be combined inside the 100-belt threshold, rounded to cartons.
+- Lead time: samples 3-5 working days, stock sizes 3-7 days, repeat orders 15-20
+  working days from deposit, stated on the PI.
+- OE matching: 826 numbers carry cross-reference pages; send the number, the model,
+  or the worn belt with top width, thickness and outside length.
+- Payment and shipping: 100% T/T or deposit plus balance before shipment; Qingdao,
+  FOB or CIF; third-party testing quoted before it is booked.
+
+## 10. Where to look next
+
+- https://caumert.com/manufacturing/ - the seven gates, the four-compound table and the QC-07 sheet
+- https://caumert.com/applications/ - which section and compound each duty type runs
 - https://caumert.com/sections/ - section chart and length conversions
 - https://caumert.com/sizes/ - the size index, 655 model pages
 - https://caumert.com/models/ - belt sizes by machine family, 27 families
