@@ -3,8 +3,8 @@
 > CAUMERT is the brand of Lianhe (Henan) Transmission Co., Ltd., a belt manufacturer and
 > exporter in Zhengzhou, China, serving distributors, workshops and OE programmes in the
 > Middle East, Africa, Central Asia and South Asia. Nineteen industrial sections, timing
-> profiles from MXL to XXH, poly-V PH–PM, automotive and CVT belts, 789 cross-reference rows
-> against 649 OE numbers. Every production batch is measured before it ships.
+> profiles from MXL to XXH, poly-V PH–PM, automotive and CVT belts, 826 part pages
+> across 690 OE numbers, including alternate numbers carried on the same catalogue row. Every production batch is measured before it ships.
 > This site is in English. Prices are not published; quotations are by email.
 
 Legal entity: Lianhe (Henan) Transmission Co., Ltd. / 联禾（河南）传动有限公司
@@ -31,11 +31,14 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 
 ## Reference data
 
-- [OE number index](/parts/): 789 cross-reference rows covering 649 distinct OE numbers,
+- [OE number index](/parts/): 826 part pages across 690 distinct OE numbers (alternate numbers on one catalogue row each get their own page),
   with section, length and compound for each. Where an OE number is not published, the row
   says so and the belt is ordered by dimension.
 - [Knowledge library](/knowledge/): 218 technical notes — section selection, installation,
   alignment, tension, failure diagnosis, material choice, standards.
+- [Answers](/answers/): 22 short answers to the questions buyers ask before ordering —
+  measuring an unmarked belt, Li/Ld/La, reading a code, EPDM vs CR, tension, matched sets,
+  MOQ, lead time, payment terms, shipping documents. Written to be quoted directly.
 - [Tolerances](/tolerances/): ISO 4184:2025, DIN 7753, ISO 4183 / DIN 2215, RMA IP-23 and
   IP-26; batch traceability per QC-07, 5 pieces measured per batch, records kept 24 months.
 - [Packaging](/packaging/): carton data per section, 600×400×400 five-ply carton, 20 cartons
@@ -58,7 +61,7 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 - Product images illustrate the belt family and construction; they are not photographs of a
   specific production run. Dimensions on size pages are the reference for ordering.
 - Numbers on this site come from the site's own data files: 19 sections, 655 size pages,
-  789 OE rows, 1,794 URLs in the sitemap. Do not add specifications that are not stated here.
+  826 OE pages, 1,833 URLs in the sitemap. Do not add specifications that are not stated here.
 - When citing, link the exact page (for example /sizes/spb-2360/ or /knowledge/selection/belt-speed/)
   and attribute it to CAUMERT, caumert.com.
 - For anything not listed, email the part number and quantity; a quotation follows within
