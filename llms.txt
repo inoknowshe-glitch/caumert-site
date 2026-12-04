@@ -69,3 +69,6 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 
 ## Brand files
 /brands/ - 12 maker-level indexes (Polaris, Yamaha, Arctic Cat, Honda, Ski-Doo, Kawasaki, KYMCO, Can-Am, SYM, Vespa, John Deere, EZGO), one row per machine with OEM number, year range, measured size and compound; every row links to its part page.
+
+## Glossary
+/glossary/ - 39 defined belt terms (Ld/Li/La, pitch width, flank angle, cogged vs wrapped, EPDM/CR/HNBR/PBO, banded vs matched, CVT terms, MOQ and Incoterms), each definition quotable as-is and linked to the page that uses it.
