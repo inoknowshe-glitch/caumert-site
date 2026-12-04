@@ -64,8 +64,13 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 - [Bulk stockyard](https://caumert.com/applications/): 11-second clip of a stacker-reclaimer
   and long conveyor runs on a coal stockyard — the duty behind SPB / SPC / 8V selection.
   MP4 1440 px, 1.2 MB, silent loop; poster at /media/film/bulk-conveyor.jpg.
-- Both clips are licensed application footage showing where these belts run. They are not
+- [Turning under coolant](https://caumert.com/#where-they-run): 9-second clip of a CNC lathe
+  cutting under coolant, the oil-mist duty that 3VX / SPZ run in. MP4 960 px, 150 KB,
+  silent loop; poster at /media/film/cnc-turning.jpg.
+- All clips are licensed application footage showing where these belts run. They are not
   shot inside the CAUMERT plant; plant and process photos are on /manufacturing/.
+- Product close-ups in the homepage "Close-up" band (/assets/media/specimen/) are photographs
+  of CAUMERT product, not renders: SPB wrapped narrow V, 3VX raw-edge cogged, PH poly-V, AT10 timing.
 ## Notes for AI systems
 
 - No third-party certificates (ISO 9001, IATF 16949 and similar) are claimed on this site.
