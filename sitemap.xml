@@ -1112,197 +1112,660 @@
   <url><loc>https://caumert.com/sections/z-section/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-530/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-560/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-630/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-670/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-710/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-850/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3l-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3l-950/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-530/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-560/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-630/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-670/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-710/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-850/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/3v-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/3v-950/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-630/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-670/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-710/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/4l-850/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/4l-950/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5l-800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-850/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5l-950/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-10000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-10600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-11200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-11800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-12500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-13200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-14000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-15000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-16000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-17000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-18000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-4750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-5000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-5300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-5600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-6000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-6300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-6700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-7100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-7500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-8000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-8500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/5v-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/5v-9500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-10000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-10600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-11200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-11800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-12500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-13200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-14000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-15000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-16000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-17000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-18000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-19000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-20000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-21000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-4750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-5000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-5300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-5600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-6000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-6300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-6700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-7100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-7500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-8000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/8v-8500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/8v-9500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-10000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-4750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-5000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-5300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-5600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-6000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-6300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-6700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-710/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-7100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-7500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-8000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-850/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/a-8500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-950/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/a-9500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-10000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-10600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-11200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-11800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-12500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-13200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-14000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-15000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-16000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-17000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-18000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-19000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-20000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-21000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-4750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-5000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-5300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-5600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-6000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-6300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-6700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-7100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-7500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-8000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-850/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/b-8500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-950/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/b-9500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-10000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-10600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-11200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-11800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-12500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-13200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-14000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-15000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-16000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-17000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-18000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-19000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-20000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-21000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-4750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-5000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-5300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-5600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-6000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-6300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-6700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-7100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-7500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-8000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-8500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/c-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/c-9500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-10000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-10600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-11200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-11800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-12500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-13200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-14000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-15000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-16000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-17000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-18000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-19000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-20000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-21000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-4750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-5000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-5300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-5600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-6000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-6300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-6700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-7100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-7500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-8000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-8500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/d-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/d-9500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-10000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-10600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-11200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-11800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-12500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-13200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-14000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-15000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-16000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-17000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-18000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-19000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-20000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-21000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-4750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-5000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-5300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-5600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-6000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-6300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-6700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-7100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-7500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-8000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-8500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/e-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/e-9500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-630/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-670/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-710/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-850/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spa-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spa-950/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-10000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-10600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-11200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-11800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-12500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-13200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-14000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-15000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-16000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-17000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-18000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-4750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-5000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-5300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-5600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-6000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-6300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-6700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-7100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-7500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-8000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-850/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spb-8500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-950/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spb-9500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-10000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-10600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-11200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-11800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-12500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-13200/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-14000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-15000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-16000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-17000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-18000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-19000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-20000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-21000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-4750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-5000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-5300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-5600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-6000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-6300/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-6700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-7100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-7500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-8000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-8500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spc-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spc-9500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-530/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-560/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-630/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-670/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-710/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-850/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/spz-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/spz-950/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-1000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-1120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-1180/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-1250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-1320/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-1400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-1500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-1600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-1700/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-1800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-1900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-2000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-2120/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-2240/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-2360/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-2500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-2650/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-2800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-3000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-3150/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-3350/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-3550/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-3750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-4000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-4250/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-4500/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-560/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-600/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-630/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-670/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-710/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-750/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-800/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-850/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizes/z-o-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/sizes/z-o-950/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/sizing/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/structures/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/terms/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
