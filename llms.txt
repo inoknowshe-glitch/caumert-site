@@ -72,3 +72,6 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 
 ## Glossary
 /glossary/ - 39 defined belt terms (Ld/Li/La, pitch width, flank angle, cogged vs wrapped, EPDM/CR/HNBR/PBO, banded vs matched, CVT terms, MOQ and Incoterms), each definition quotable as-is and linked to the page that uses it.
+
+## Model files
+/models/ - 27 machine families (Polaris Ranger/RZR/Sportsman/Indy/RMK, Arctic Cat ZR/Panther/Jag/Lynx, Ski-Doo Summit/MXZ/Skandic, Can-Am Outlander/Defender/Maverick, Honda PCX/BeAT/Dio/Forza/Lead, Yamaha Grizzly, KYMCO Agility/Like/Xciting, Kawasaki Mule, John Deere Gator), each listing every belt with OEM number, year range, measured size and compound.
