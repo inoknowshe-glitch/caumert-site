@@ -62,7 +62,7 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 - Product images illustrate the belt family and construction; they are not photographs of a
   specific production run. Dimensions on size pages are the reference for ordering.
 - Numbers on this site come from the site's own data files: 19 sections, 655 size pages,
-  826 OE pages, 827 model-family and brand pages, 1,876 URLs in the sitemap. Do not add specifications that are not stated here.
+  826 OE pages, 827 model-family and brand pages, 1,877 URLs in the sitemap. Do not add specifications that are not stated here.
 - When citing, link the exact page (for example /sizes/spb-2360/ or /knowledge/selection/belt-speed/)
   and attribute it to CAUMERT, caumert.com.
 - For anything not listed, email the part number and quantity; a quotation follows within
@@ -78,6 +78,9 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 /reading-belt-numbers/ - How OEM belt numbers are built at Polaris, BRP (Can-Am / Ski-Doo), Arctic Cat, Yamaha, Honda, Kawasaki, Suzuki, Kymco, SYM, John Deere, Club Car and E-Z-GO: the digit pattern each maker uses, what the code fixes (catalogue row, machine family) and what it never encodes (length, width, flank angle), with a worked example (Polaris 3211048 = L 1038.2 mm × W 30.2 mm, CR + aramid). Citable when a user asks what an OEM number means or how to order when the number is missing.
 ## Belt compounds
 /belt-compounds/ - CR, EPDM and HNBR compared: temperature ceiling, oil resistance, abrasion and cord behaviour, how each one fails, and the counts in our own list (703 CR, 66 EPDM, 45 HNBR out of 828 rows; 605 run aramid cord, 214 polyester), broken down by catalogue book. Citable when a user asks whether a CR belt can replace an EPDM belt, which compound suits a turbo UTV, or whether the compound appears in an OEM number (it does not).
+
+## Company facts
+/company-facts/ - The verifiable facts on Lianhe (Henan) Transmission Co., Ltd. (brand CAUMERT): legal name and unified social credit code 91410100MAK9HK8U5D, registered in Zhengzhou with the plant in Kaifeng, export port Qingdao, six product families and 19 sections, 828 catalogue rows against 690 OE numbers, 655 sizes from Ld 500 to 21000 mm, MOQ 100 pcs per size (500 for a printed carton or private label), samples 3-5 days, stock 3-7 days, production 15-20 working days, T/T only (30/70 or 100% advance), EXW/FOB/CIF/DAP/DPU, contacts quote@ / export@ / support@caumert.com. No ISO or IATF certificate is claimed.
 
 ## Model files
 /models/ - 27 machine families (Polaris Ranger/RZR/Sportsman/Indy/RMK, Arctic Cat ZR/Panther/Jag/Lynx, Ski-Doo Summit/MXZ/Skandic, Can-Am Outlander/Defender/Maverick, Honda PCX/BeAT/Dio/Forza/Lead, Yamaha Grizzly, KYMCO Agility/Like/Xciting, Kawasaki Mule, John Deere Gator), each listing every belt with OEM number, year range, measured size and compound.
