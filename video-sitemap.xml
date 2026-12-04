@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://caumert.com/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://caumert.com/media/film/line-assembly.jpg</video:thumbnail_loc>
+      <video:title>Serpentine and timing belt drives on an automotive assembly line</video:title>
+      <video:description>Application reference for power transmission belts on a bodyshop and final assembly line: serpentine, timing and tensioner working on the same engine.</video:description>
+      <video:content_loc>https://caumert.com/media/film/line-assembly.mp4</video:content_loc>
+      <video:duration>12</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:publication_date>2026-12-04T08:00:00+08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://caumert.com/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://caumert.com/media/film/cnc-turning.jpg</video:thumbnail_loc>
+      <video:title>Turning under coolant: a CNC lathe in a machine shop</video:title>
+      <video:description>Close-up of a turning operation: coolant, chips and cutting edge. One of the duty types V-belts are specified into: oil mist, heat and continuous running.</video:description>
+      <video:content_loc>https://caumert.com/media/film/cnc-turning.mp4</video:content_loc>
+      <video:duration>9</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:publication_date>2026-12-05T08:00:00+08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://caumert.com/applications/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://caumert.com/media/film/bulk-conveyor.jpg</video:thumbnail_loc>
+      <video:title>Stacker-reclaimer and long conveyor runs on a coal stockyard</video:title>
+      <video:description>The duty behind SPB, SPC and 8V selection: long centre distance, continuous running, dust and load variation.</video:description>
+      <video:content_loc>https://caumert.com/media/film/bulk-conveyor.mp4</video:content_loc>
+      <video:duration>11</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:publication_date>2026-12-04T08:00:00+08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://caumert.com/manufacturing/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://caumert.com/media/plant/winding.jpg</video:thumbnail_loc>
+      <video:title>Building: cord wound onto the drum</video:title>
+      <video:description>Step 03 of belt manufacture: polyester cord is wound onto the building drum, setting the length datum of the finished belt.</video:description>
+      <video:content_loc>https://caumert.com/media/plant/winding.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:publication_date>2026-12-05T08:00:00+08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://caumert.com/manufacturing/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://caumert.com/media/plant/grinding.jpg</video:thumbnail_loc>
+      <video:title>Grinding the 40 degree flank on a raw-edge V-belt</video:title>
+      <video:description>Step 05: the sidewall of a raw-edge V-belt is ground flat, exposing base compound and cord in one pass.</video:description>
+      <video:content_loc>https://caumert.com/media/plant/grinding.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:publication_date>2026-12-05T08:00:00+08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://caumert.com/manufacturing/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://caumert.com/media/plant/stock.jpg</video:thumbnail_loc>
+      <video:title>Finished belts racked by section and length</video:title>
+      <video:description>Step 07: finished V-belts racked by section and length, one rack position per catalogue line.</video:description>
+      <video:content_loc>https://caumert.com/media/plant/stock.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:publication_date>2026-12-05T08:00:00+08:00</video:publication_date>
+    </video:video>
+  </url>
+</urlset>

@@ -19,6 +19,7 @@ Allow: /js/
 Allow: /downloads/
 
 Sitemap: https://caumert.com/sitemap.xml
+Sitemap: https://caumert.com/video-sitemap.xml
 
 # Search and answer engines are welcome, including AI crawlers.
 User-agent: Googlebot
