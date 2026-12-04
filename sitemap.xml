@@ -285,6 +285,7 @@
   <url><loc>https://caumert.com/part-finder/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/0180-055000-0001---0180-055000-0002/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/0180-055000-0002/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/0180-055000-0004/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/0227-007/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/0227-008/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -335,6 +336,7 @@
   <url><loc>https://caumert.com/parts/125-clbcu-xs125t-10-23100-fbg-0000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/125-ge6--gy6-125-23100-kbf-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/127-137---127-137hd/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/127-137hd/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/127-159hd/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/150--150x-xs150t-9a-9b-9c-23100-mb1-0100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/150-1p57qmj-oem-not-published-order-by-dimension/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -479,6 +481,7 @@
   <url><loc>https://caumert.com/parts/5gh-17641-00-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/5km-17641-00---5km-17641-01-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/5km-17641-00-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/5km-17641-01-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/600-racer-race-sled-600r-race-sled-3211208/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/650-twin-fis-650-v-twin-fis-3201-242/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/700-diesel-atv-700-diesel-super-duty-diesel-700-1402-564/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -502,8 +505,10 @@
   <url><loc>https://caumert.com/parts/800---800-ex---x8---zforce-1000-0800-055000-0001/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/81819728-sym---peugeot-django---fiddle-23100-ajc-0001/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/827230--828510/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/828510/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/832738---848745/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/832738/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/848745/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/880-1075cc-702696/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/880-115cc-702413/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/89l-17641-00-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -527,6 +532,7 @@
   <url><loc>https://caumert.com/parts/a23100117000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/activa-110--6g--dio-110-23100-kpl-900-23100-kpl-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/activa-125-6g-bs6-23100-k48-a01---23100-kpl-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/activa-125-6g-bs6-23100-kpl-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/activa-s-125--elite-125--rx125--ex125-23100-k69-601/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/address-50---ap50---italjet-50-27601-37b00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/adv150---adv250-23100-k97-t01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -543,11 +549,14 @@
   <url><loc>https://caumert.com/parts/ak550-40530-lgc6-e000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/alternator-kit-select-59011-0053/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/ap0280100---ap0280102/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/ap0280102/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/axys-platform---600-cc-3211165/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/axys-platform---800-cc-3211177/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/az50--address-v50-27601-43e00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/bali-sfx---shadow---sxr-50-23100-gar-000----gag-000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/banded-361-551-741/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/banded-551/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/banded-741/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/be8-e7641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/bearcat-wide-track-bearcat-widetrack-0627-033/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/bearcat-widetrack-0627-026/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -556,6 +565,7 @@
   <url><loc>https://caumert.com/parts/bobcat-ss-405182-bobcat-405182-e251hp/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/bobcat-ss-405182-e252hp/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/bonanza-290-single-twin-340-single-twin-440-050074/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/booster--nitro--aerox-50-4sb-17641-10/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/booster--nitro--aerox-50-5br-17641-00---4sb-17641-10/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/br250g-ec340g-ec540g-et300g-et340g-et340tg-828-17641/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/bravo-bravo-lt-89x-17641-00-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -568,6 +578,7 @@
   <url><loc>https://caumert.com/parts/burgman-400-an400-27601-05d00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/burgman-street-125---sgp-27601-08k10-000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/bws---neos---booster-100-4vp-17641-00---5fa-17641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/bws---neos---booster-100-5fa-17641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/bws-125---zuma-125-5s9-5s9-e7641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/bws-125---zuma-125-5s9-e7641-09/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/bws-125-4cw-4kl-4cw-e7641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -598,12 +609,14 @@
   <url><loc>https://caumert.com/parts/conquest-800---950---1050-outfitter-and-pro-xt-125-56/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/converter-select-atv-59011-1077/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/cruisym-150--180-23100-zbc-0001/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/cruisym-250---gts-250---joymax-250-23100-l3a-0002/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/ct---s---ss-50-23y-17641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/ct50--ss50--125-23y-17641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/cygnus---125-4s5-52p-54s-e7641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/cygnus--xc125-5ml-17641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/cygnus-125-4v-5ty-e7641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/cygnus-gryphus-125-b8r-e7641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/dae-23100-se5-0030-h1/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/dd-50--fiddle-50-23100-a1a-0000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/defender-hd10---hd9-upgrade-422280651/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/defender-hd10-stock-422280652/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -648,7 +661,9 @@
   <url><loc>https://caumert.com/parts/g11---g16---g20---g21---g22---g23---g27-jn6-h1173-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/g2---g2s-450-cc-stock-422280280/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/g2---g2s-500-cc-stock-422280360---422280366/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/g2---g2s-500-cc-stock-422280366/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/g2---g2s-500-cc-upgrade-422280364/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/g2---g3---g5---g8---g9---g11---g14-j55-h1173-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/g29-drive-gas-jw1-g6241-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/g29-drive-gas-jw1-h1173-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/g2l-outlander-450---max-450-stock-422280280/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -661,6 +676,7 @@
   <url><loc>https://caumert.com/parts/gator-hpx615e-m178662/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/gator-th-6x4-diesel-miu800681/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/gator-th-6x4-diesel-tca22740/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/gator-ts-4x2-fj400-engine-canada---usa-auc17126/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/gator-ts-4x2-fj400-engine-canada---usa-lg259---auc17126/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/gator-ts-4x2-m151651/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/gator-tx-turf---th-6x4---ts-4x2-m174026/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -697,6 +713,7 @@
   <url><loc>https://caumert.com/parts/gy6-80-oem-not-published-order-by-dimension/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/hawkeye-300-sportsman-300-sportsman-400-ho-3211131/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/hawkeye-3211108/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/hd125---hd2-125---adiva-ad125---peugeot-lxr125-1b01hhb01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/hero-pleasure-110--pleasure-23100-kpl-900-23100-kpl-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/honda-gy6-23100-gfm-9010-m1/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/hs125t--an125-27601-20e01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -712,6 +729,7 @@
   <url><loc>https://caumert.com/parts/indy-starlite-indy-starlite-gt-euro-lite-3211060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/indy-storm-rmk-3210065/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/intriguer-inviter-50655/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/j38-46241-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/j38-81173-00---j55-h1173-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/j55-g6241-00---j38-46241-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/jag-0227-021/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -719,8 +737,10 @@
   <url><loc>https://caumert.com/parts/jag-340-jag-afs-deluxe-jag-super-jag-jag-440-0227-100/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/jag-440-panther-0227-032/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/jag-trail-cat-1975-jag-f-a-340-0227-014/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/jet-50---red-devil-50---jungle-50---mask-50-1b01jet01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/jet14-125---cruisym-150-23100-zbc-0001/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/jog--vino--axis-50-3kj-17641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/joymax---cruisym---joymax-z-300-1b01l3a01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/joyride-1252005-23100-h9a-0000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/joyride-150-23100-h9a-0000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/kfx-50-59011-y001/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -761,7 +781,9 @@
   <url><loc>https://caumert.com/parts/maverick-x3-stock-422280652/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/max-15138a/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/max-big-max-15252a/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/mechron-2200---2240-k9-2400---2440-g3210-29141/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/mini-bike-15162/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/mio---fino---ego-5tl-5lw-5lw-e7641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/mio---fino---ego-5tl-5lw-5tl-e7641-00---5lw-e7641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/mio---mii---tonik-110-23100-adb-0002----asr-0000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/mio---nouvo---fino---ego-115-5tl-5tl-e7641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -777,6 +799,7 @@
   <url><loc>https://caumert.com/parts/mongoose-70---70s-youth-23100-khc5-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/mongoose-90---90s---110i-youth-23100-khc4-900/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/mountain---performance-sled-417300572/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/movie-xl-125---agility-125---like-125-lcd4-e00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/mule-1000-mule-2010-mule-2020-mule-2030-59011-1053/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/mule-2500-series-59011-1057/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/mule-3000---3010---3020---4000---4010-59011-1077/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -878,7 +901,10 @@
   <url><loc>https://caumert.com/parts/piaggio-50-1998-430728/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/piaggio-hexagon-125---180-lx-431258/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/piaggio-liberty-12598-99-484758/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/piaggio-x9-250---x8-250-23100-ktb-003/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/piaggio-x9-250---x8-250-496304---23100-ktb-003/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/prairie---brute-force-older-variants-59011-1080/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/prairie---brute-force-older-variants-59011-1084/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/prairie-300-59011-1065/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/prairie-400-59011-1060/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/prairie-prairie-400-4x4-59011-1069/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -931,12 +957,15 @@
   <url><loc>https://caumert.com/parts/sepia-50---address-50-az-ad-27601-37b00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sepia-50--address-v50-27601-37b00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sh125---sh150-23100-k01-901---k02-901/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/sh125---sh150-k02-901/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sh125-2001-2010---pantheon-125-23100-kgg-000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sh125-23100-kgf-901/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sh125i-2013-2019kf13-23100-k01-901/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sh150i-kf30-23100-k02-901/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sh300i---forza300-nss300-23100-ktw-901---k04-932/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/sh300i---forza300-nss300-k04-932/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sh300i-2016-23100-k04-932---ktw-901/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/sh300i-2016-ktw-901/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sh50---scv-50-oem-not-published-order-by-dimension/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sh50---x8r-50-23100-gga-000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/shark-125---150---euro-mx-23100-h3a-000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -986,8 +1015,10 @@
   <url><loc>https://caumert.com/parts/super-fever-zx-50---dj50-23100-kcx-9000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/sx-700r---sx-viper-er---mountain-8dn-17641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/symphony---jinfacai-125-23100-hna-0001/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/symphony-125---tweet-125---dink-125-23100-twe-000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/symphony-125--150-23100-ara-000/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/symphony-s125--125-s2506sy01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/symphony-sr-125--150-tweet-1b01ara01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/symphony-sr-125--150-tweet-23100-ara-000---1b01ara01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/t-max-500-5gj-17641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/t-max-500xp500-5vx-w4621-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -998,6 +1029,7 @@
   <url><loc>https://caumert.com/parts/teryx4-750-krt750-59011-0031/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/teryx4-teryx-59011-0039/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/tgb-125--150--blade-oem-part-number-not-published/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/tmax-500---530-59c-46241-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/tmax-500---530-5vu-17641-00---59c-46241-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/tnt-f-a-340-tnt-f-a-440-414-1884/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/trail---mountain-sled---best-seller-belt-417300571/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -1010,6 +1042,7 @@
   <url><loc>https://caumert.com/parts/tundra-tundra-lt-414523400/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/tvs-ntorq-125---race-edition---race-xp-k2080030tvs-bando/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/tvs-wego-110---pep-110-tvs-bando/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/tweet-125-4t---elystar-125-23100-a61-0001/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/tweet-125-4t---elystar-125-802181---23100-a61-0001/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/twin-peak-700-twin-peaks-700-k5901-10003/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/txc-3211044/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -1027,6 +1060,7 @@
   <url><loc>https://caumert.com/parts/utv-1500-2x4-3211093/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/uu125--uy125--ue125-27601-08k00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/uu125--uy125-27601-20e00---27601-20e01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/uu125--uy125-27601-20e01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/uz125--um125--qs125-27601-33g00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/vario-150-esp-k36-j02-23100-k36-j02/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/vario160---pcx160-kf30-k2s-23100-k2s-n010-m1/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -1034,6 +1068,8 @@
   <url><loc>https://caumert.com/parts/vespa-125b017495-1g-b017495-1g/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/vespa-sprint---primavera-125-3v-827555/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/vh125---vs125---address---gsr125-27601-33ga0/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/villain-sx10---fugleman-ut10-1000-e02e10001002/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/villain-sx10---fugleman-ut10-1000-lu99133/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/vintage-golf-cart-gas-36394-67/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/vintage-golf-cart-gas-36398-82/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/vintage-golf-cart-gas-36398-92/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -1066,6 +1102,7 @@
   <url><loc>https://caumert.com/parts/xmax-300czd300-b5x-e7641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/xrt-1200-1022671-01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/xrt-1500---carryall-294-1023749-01/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://caumert.com/parts/yp250--300--400-atv--lu014621/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/yp250--300--400-atv--lu020078---lu014621/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/yp400-5ru-17641-00/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://caumert.com/parts/zr---f---xf---m-800---8000-0627-084/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
