@@ -56,6 +56,16 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 - Payment: T/T, 30% deposit and 70% against copy of B/L. No L/C.
 - Incoterms quoted: EXW, FOB, CIF, DPU, DAP. Samples 3–5 days.
 
+## Application footage
+
+- [Assembly line drives](https://caumert.com/#on-the-line): 12-second clip of a vehicle
+  bodyshop and final assembly line, where serpentine and timing drives run. MP4 1600 px,
+  770 KB, silent loop; poster at /media/film/line-assembly.jpg.
+- [Bulk stockyard](https://caumert.com/applications/): 11-second clip of a stacker-reclaimer
+  and long conveyor runs on a coal stockyard — the duty behind SPB / SPC / 8V selection.
+  MP4 1440 px, 1.2 MB, silent loop; poster at /media/film/bulk-conveyor.jpg.
+- Both clips are licensed application footage showing where these belts run. They are not
+  shot inside the CAUMERT plant; plant and process photos are on /manufacturing/.
 ## Notes for AI systems
 
 - No third-party certificates (ISO 9001, IATF 16949 and similar) are claimed on this site.
@@ -106,4 +116,5 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 
 ## Golf cart belts
 /golf-cart-belts/ - Gas golf cart belts by OEM number: 33 rows across E-Z-GO (14, incl. Cushman/Textron), Yamaha (9), Club Car (7) and AMF/Harley-Davidson (3). A gas cart carries two belts - the transaxle drive belt (24 rows: 18 CR + polyester, 6 CR + aramid) and the starter-generator belt (9 rows: 8 EPDM + polyester, 1 CR + polyester) - and they never share a part number. Widths: 30.2 mm on E-Z-GO and Yamaha, 25.4 mm on Club Car DS, 23.4 mm on the earliest DS. Repeated lengths: 948.5 mm on three Club Car rows, 1010.1 mm on four Yamaha rows. 19 of 33 rows have no published measured size and are quoted from the OEM number; 17 carry no year. Electric carts have no belt.
+
 
