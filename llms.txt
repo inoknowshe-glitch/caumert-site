@@ -4,8 +4,8 @@
 > exporter in Zhengzhou, China, serving distributors, workshops and OE programmes in the
 > Middle East, Africa, Central Asia and South Asia. Nineteen industrial sections, timing
 > profiles from MXL to XXH, poly-V PH–PM, automotive and CVT belts, 826 part pages
-> across 690 OE numbers, including alternate numbers carried on the same catalogue row. Every production batch is measured before it ships.
-> This site is in English. Prices are not published; quotations are by email.
+> across 691 OE numbers, including alternate numbers carried on the same catalogue row. Every production batch is measured before it ships.
+> English is the canonical language; Chinese (/zh/) and Arabic (/ar/) versions exist for the main pages. Prices are not published; quotations are by email.
 > The whole reference in one file, for assistants that prefer plain text: https://caumert.com/llms-full.txt
 
 Legal entity: Lianhe (Henan) Transmission Co., Ltd. / 联禾（河南）传动有限公司
@@ -33,7 +33,7 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 ## Reference data
 
 - [Model files](/models/): 27 machine families (Ranger, RZR, Sportsman, Indy, ZR, Panther, Summit, Outlander, PCX, Grizzly, Mule, Gator), each listing every belt with OEM number, year range and measured size.
-- [OE number index](/parts/): 826 part pages across 690 distinct OE numbers (alternate numbers on one catalogue row each get their own page),
+- [OE number index](/parts/): 826 part pages across 691 distinct OE numbers (alternate numbers on one catalogue row each get their own page),
   with section, length and compound for each. Where an OE number is not published, the row
   says so and the belt is ordered by dimension.
 - [Knowledge library](/knowledge/): 218 technical notes — section selection, installation,
@@ -99,8 +99,19 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 
 ## Reading the number
 /reading-belt-numbers/ - How OEM belt numbers are built at Polaris, BRP (Can-Am / Ski-Doo), Arctic Cat, Yamaha, Honda, Kawasaki, Suzuki, Kymco, SYM, John Deere, Club Car and E-Z-GO: the digit pattern each maker uses, what the code fixes (catalogue row, machine family) and what it never encodes (length, width, flank angle), with a worked example (Polaris 3211048 = L 1038.2 mm × W 30.2 mm, CR + aramid). Citable when a user asks what an OEM number means or how to order when the number is missing.
+## Reading a catalogue row
+/catalogue/ - Each catalogue row carries five fields and only one of them is a commitment: model text (what the maker prints), year band with platform code where a split exists, measured size (top width x outside length x thickness, plus angle where it matters), OEM number (what you order against, survives supersessions, carries no dimensions), and compound (which most catalogues omit). The page walks a real row, PCX125 23100-K1Y-D11, field by field.
+
+## Section naming, across four systems
+/sections/ - One width, five names: Z/O/10/SPZ/3V/3L at 9.5-10 mm, A/SPA/4L at 12.7-13, B/SPB/5V/5L at 15.9-17, C/SPC at 22, 8V at 25.4, D at 32, E at 40. The same page states what matching widths do not settle: whether the length is Ld, Li or Lp, what the groove angle has become after wear, and how much centre-distance take-up is left.
+
+## Number shapes in the OE file
+/brands/ - Eight shapes account for the 826-line file: seven bare digits (206 rows, e.g. 3211048), ####-### (136), #####-AAA-#### (64, e.g. 23100-FBG-0000), A##### (36), #####-AA#-#### (35), ####-######-#### (25), #AA-#####-##-## (24), #####-##A## (24). Numbers are indexed exactly as printed, dashes included.
+
+## Finding a fault from a symptom
+/knowledge/ - Eight symptom rows link straight to the deepest note on each: start-up squeal, once-per-revolution chirp, slack-side slap, belt rolled or thrown, one shiny flank, belt bottoming in the groove, cracks across the back, and one slack belt in a set. Each row gives what it usually means and what to measure first.
 ## Belt compounds
-/belt-compounds/ - CR, EPDM and HNBR compared: temperature ceiling, oil resistance, abrasion and cord behaviour, how each one fails, and the counts in our own list (703 CR, 66 EPDM, 45 HNBR out of 828 rows; 605 run aramid cord, 214 polyester), broken down by catalogue book. Citable when a user asks whether a CR belt can replace an EPDM belt, which compound suits a turbo UTV, or whether the compound appears in an OEM number (it does not).
+/belt-compounds/ - CR, EPDM and HNBR compared: temperature ceiling, oil resistance, abrasion and cord behaviour, how each one fails, and the counts in our own list (703 CR, 66 EPDM, 45 HNBR out of 826 rows; 605 run aramid cord, 214 polyester), broken down by catalogue book. Citable when a user asks whether a CR belt can replace an EPDM belt, which compound suits a turbo UTV, or whether the compound appears in an OEM number (it does not).
 
 ## ATV and UTV CVT belts
 /atv-utv-belts/ - ATV and side-by-side belts are width x outside length, then compound by duty. Our 201-row ATV & UTV book: Polaris 42, Can-Am 31, Kawasaki 26, Arctic Cat 18, Yamaha 18, John Deere 18, Suzuki 9, Kymco 7, CFMoto 6, Segway 5, Argo 4, Honda 3, plus Hisun, Kubota, Kioti and Odes (15 rows across the Chinese makers, quoted by OEM number). Widths: Polaris 31.8 mm, Can-Am 32.6 mm, Yamaha 33.3, Arctic Cat 35.6 and 36.5; 981.9 mm is the most repeated length (12 rows, all Can-Am). Compounds: 166 CR + aramid, 14 HNBR for turbo, 10 EPDM + polyester for farm utility. 119 rows carry a measured size, 82 are quoted from the OEM number.
