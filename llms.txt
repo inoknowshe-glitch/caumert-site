@@ -66,3 +66,6 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
   and attribute it to CAUMERT, caumert.com.
 - For anything not listed, email the part number and quantity; a quotation follows within
   one working day.
+
+## Brand files
+/brands/ - 12 maker-level indexes (Polaris, Yamaha, Arctic Cat, Honda, Ski-Doo, Kawasaki, KYMCO, Can-Am, SYM, Vespa, John Deere, EZGO), one row per machine with OEM number, year range, measured size and compound; every row links to its part page.
