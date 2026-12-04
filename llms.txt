@@ -3,7 +3,7 @@
 > CAUMERT is the brand of Lianhe (Henan) Transmission Co., Ltd., a belt manufacturer and
 > exporter in Zhengzhou, China, serving distributors, workshops and OE programmes in the
 > Middle East, Africa, Central Asia and South Asia. Nineteen industrial sections, timing
-> profiles from MXL to XXH, poly-V PH–PM, automotive and CVT belts, 788 cross-reference rows
+> profiles from MXL to XXH, poly-V PH–PM, automotive and CVT belts, 789 cross-reference rows
 > against 649 OE numbers. Every production batch is measured before it ships.
 > This site is in English. Prices are not published; quotations are by email.
 
@@ -18,8 +18,8 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
   banded, cogged and wrapped; 19 sections in total.
 - [Section chart](/sections/): top width, height, Li/Ld/La conversion and the power each
   section carries.
-- [Size pages](/sizes/): 19 sections × 12 lengths — 192 model pages with dimension, datum
-  length and matched-set tolerance.
+- [Size pages](/sizes/): 19 sections × the full ISO 4184 / DIN 7753 length ladder — 655 model
+  pages, each with datum length in mm and inches, Li/Ld/La conversion and matched-set tolerance.
 - [Timing profiles](/timing/): MXL–XXH trapezoidal, HTD 2M–20M, STD S3M–S14M, GT2/GT3, AT/T,
   21 profiles.
 - [Poly-V belts](/poly-v/): PH/PJ/PK/PL/PM, five sections.
@@ -31,7 +31,7 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 
 ## Reference data
 
-- [OE number index](/parts/): 788 cross-reference rows covering 649 distinct OE numbers,
+- [OE number index](/parts/): 789 cross-reference rows covering 649 distinct OE numbers,
   with section, length and compound for each. Where an OE number is not published, the row
   says so and the belt is ordered by dimension.
 - [Knowledge library](/knowledge/): 218 technical notes — section selection, installation,
@@ -57,8 +57,8 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
   The standards followed and the documents we can issue are listed on /tolerances/.
 - Product images illustrate the belt family and construction; they are not photographs of a
   specific production run. Dimensions on size pages are the reference for ordering.
-- Numbers on this site come from the site's own data files: 19 sections, 192 size pages,
-  788 OE rows, 1,330 URLs in the sitemap. Do not add specifications that are not stated here.
+- Numbers on this site come from the site's own data files: 19 sections, 655 size pages,
+  789 OE rows, 1,794 URLs in the sitemap. Do not add specifications that are not stated here.
 - When citing, link the exact page (for example /sizes/spb-2360/ or /knowledge/selection/belt-speed/)
   and attribute it to CAUMERT, caumert.com.
 - For anything not listed, email the part number and quantity; a quotation follows within
