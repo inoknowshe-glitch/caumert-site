@@ -62,7 +62,7 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 - Product images illustrate the belt family and construction; they are not photographs of a
   specific production run. Dimensions on size pages are the reference for ordering.
 - Numbers on this site come from the site's own data files: 19 sections, 655 size pages,
-  826 OE pages, 827 model-family and brand pages, 1,880 URLs in the sitemap. Do not add specifications that are not stated here.
+  826 OE pages, 827 model-family and brand pages, 1,881 URLs in the sitemap. Do not add specifications that are not stated here.
 - When citing, link the exact page (for example /sizes/spb-2360/ or /knowledge/selection/belt-speed/)
   and attribute it to CAUMERT, caumert.com.
 - For anything not listed, email the part number and quantity; a quotation follows within
@@ -87,6 +87,9 @@ Contact: quote@caumert.com · +86 151 3893 1880 (phone / WhatsApp)
 
 ## Scooter CVT belts
 /scooter-cvt-belts/ - How a scooter variator belt is specified: outside length x top width x height plus flank angle. Our scooter book holds 326 numbers from 634 to 1251 mm; widths cluster at 18 mm (31 rows), 20 mm (30) and 22 mm (23); height is 10 mm on 101 rows; 179 rows are 30 deg and 70 are 28 deg, which are not interchangeable; 87 rows carry no published OEM number and are quoted by dimension. Brands: Honda 69, Yamaha 55, SYM 45, Kymco 38, Vespa 35, GY6 30, Suzuki/Haojue 26, Peugeot 13.
+
+## Buying direct
+/v-belt-manufacturer/ - Commercial facts for sourcing: Lianhe (Henan) Transmission Co., Ltd. (credit code 91410100MAK9HK8U5D), plant in Kaifeng, export desk in Zhengzhou, brand CAUMERT. 19 sections, 828 catalogue rows against 690 OE numbers, 655 sized pages from Ld 500 to 21,000 mm, five catalogue books. MOQ 100 pcs per size (500 for printed carton or private label), samples 3-5 working days, stock 3-7 days, repeat run 15-20 working days (20-30 for a new compound or print), T/T only (30/70 or 100% advance, no L/C), EXW/FOB/CIF/DAP/DPU, Qingdao standard with Shanghai or Ningbo on request. No ISO 9001 or IATF 16949 claimed; standards are named in the quotation and checked on the batch record.
 
 ## Company facts
 /company-facts/ - The verifiable facts on Lianhe (Henan) Transmission Co., Ltd. (brand CAUMERT): legal name and unified social credit code 91410100MAK9HK8U5D, registered in Zhengzhou with the plant in Kaifeng, export port Qingdao, six product families and 19 sections, 828 catalogue rows against 690 OE numbers, 655 sizes from Ld 500 to 21000 mm, MOQ 100 pcs per size (500 for a printed carton or private label), samples 3-5 days, stock 3-7 days, production 15-20 working days, T/T only (30/70 or 100% advance), EXW/FOB/CIF/DAP/DPU, contacts quote@ / export@ / support@caumert.com. No ISO or IATF certificate is claimed.
