@@ -33,7 +33,8 @@
 &lt;li&gt;&lt;strong&gt;Angle and depth.&lt;/strong&gt; Groove standards differ, so flank contact differs.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id="what-to-do"&gt;What to do&lt;/h2&gt;
-&lt;p&gt;If a customer quotes an RMA designation, supply against RMA. If they quote SPB, supply against ISO/DIN. Converting between them &amp;ldquo;by nearest size&amp;rdquo; is how a correct order becomes a warranty claim.&lt;/p&gt;</description></item><item><title>ISO 1813 antistatic belts: what is required</title><link>https://caumert.com/knowledge/standards/iso-1813-antistatic/</link><pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/iso-1813-antistatic/</guid><description>&lt;p&gt;Static electricity accumulating on a belt in a solvent plant or a grain silo is a real ignition source. ISO 1813 exists to bound that risk.&lt;/p&gt;
+&lt;p&gt;If a customer quotes an RMA designation, supply against RMA. If they quote SPB, supply against ISO/DIN. Converting between them &amp;ldquo;by nearest size&amp;rdquo; is how a correct order becomes a warranty claim.&lt;/p&gt;</description></item><item><title>ISO 1813 antistatic belts: the resistance limit and how it is tested</title><link>https://caumert.com/knowledge/standards/iso-1813-antistatic/</link><pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/iso-1813-antistatic/</guid><description>&lt;p&gt;Static electricity accumulating on a belt in a solvent plant or a grain silo is a real ignition source. ISO 1813 exists to bound that risk.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;In short:&lt;/strong&gt; ISO 1813 sets a maximum electrical resistance for belts used where a spark could ignite the atmosphere. Passing the limit needs a tested belt, a test report for the batch, and pulleys that give the charge an earth path. Antistatic is a compound and construction option ordered on a normal section and length — it is not a separate size range, so the size you order does not change.&lt;/p&gt;
 &lt;h2 id="what-the-standard-does"&gt;What the standard does&lt;/h2&gt;
 &lt;p&gt;It defines the electrical resistance limits a belt must meet to be classified as antistatic, and the test method used to verify it. The limit is expressed as resistance per unit length, measured across the belt.&lt;/p&gt;
 &lt;h2 id="what-it-does-not-do"&gt;What it does not do&lt;/h2&gt;
@@ -43,7 +44,12 @@
 &lt;li&gt;It does not survive everything: contamination, oil, and abrasion can raise resistance over time, which is why periodic checks are part of the maintenance plan.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id="at-the-counter"&gt;At the counter&lt;/h2&gt;
-&lt;p&gt;If a customer asks for &amp;ldquo;antistatic&amp;rdquo;, ask for the resistance limit their assessment requires and whether the pulleys are earthed. A belt that meets ISO 1813 on a drive with insulated bearings is still an ignition risk.&lt;/p&gt;</description></item><item><title>Antistatic belts: what ISO 1813 actually asks for</title><link>https://caumert.com/knowledge/standards/antistatic-belts-iso-1813/</link><pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/antistatic-belts-iso-1813/</guid><description>&lt;p&gt;Dust, solvent vapour and gas atmospheres turn a rubber belt into a static generator. The charge has to go somewhere, and the belt is the path.&lt;/p&gt;
+&lt;p&gt;If a customer asks for &amp;ldquo;antistatic&amp;rdquo;, ask for the resistance limit their assessment requires and whether the pulleys are earthed. A belt that meets ISO 1813 on a drive with insulated bearings is still an ignition risk.&lt;/p&gt;
+&lt;h2 id="ordering-an-antistatic-belt"&gt;Ordering an antistatic belt&lt;/h2&gt;
+&lt;p&gt;Three things go on the enquiry, and none of them is a new size code: the section and datum length as usual, the resistance limit the site assessment requires, and whether a batch test report has to travel with the carton. The compound choice follows the duty as it does on any other drive — the
+covers EPDM, HNBR and CR, and
+is what the length tolerance is measured against. If the drive is in a hazardous area, the
+matter as much as the belt: a conductive belt on a drive with a poor earth path still holds a charge.&lt;/p&gt;</description></item><item><title>Antistatic belts: what ISO 1813 actually asks for</title><link>https://caumert.com/knowledge/standards/antistatic-belts-iso-1813/</link><pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/antistatic-belts-iso-1813/</guid><description>&lt;p&gt;Dust, solvent vapour and gas atmospheres turn a rubber belt into a static generator. The charge has to go somewhere, and the belt is the path.&lt;/p&gt;
 &lt;h2 id="what-the-standard-covers"&gt;What the standard covers&lt;/h2&gt;
 &lt;p&gt;ISO 1813 addresses the electrical conductivity of V-belts, joined V-belts and V-ribbed belts. It specifies a resistance range — high enough not to conduct dangerously, low enough to dissipate charge — measured under defined conditions.&lt;/p&gt;
 &lt;h2 id="what-it-does-not-mean"&gt;What it does not mean&lt;/h2&gt;
@@ -170,7 +176,8 @@
 &lt;h2 id="what-a-supplier-must-provide"&gt;What a supplier must provide&lt;/h2&gt;
 &lt;p&gt;Test reports to a recognised standard, a manufacturer&amp;rsquo;s declaration, and often a factory inspection. Several programmes require the exporter to be registered in the destination system before the first shipment.&lt;/p&gt;
 &lt;h2 id="the-distributors-decision"&gt;The distributor&amp;rsquo;s decision&lt;/h2&gt;
-&lt;p&gt;Ask &amp;ldquo;which certificate does customs need for this HS code?&amp;rdquo; before confirming the order. A belt that is correct and cheap but arrives without a certificate is a belt that costs demurrage.&lt;/p&gt;</description></item><item><title>ISO 9001 and IATF 16949</title><link>https://caumert.com/knowledge/standards/iso9001-iatf16949/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/iso9001-iatf16949/</guid><description>&lt;p&gt;A certificate on a website is usually ISO 9001, and buyers often read it as a product guarantee. It is not.&lt;/p&gt;
+&lt;p&gt;Ask &amp;ldquo;which certificate does customs need for this HS code?&amp;rdquo; before confirming the order. A belt that is correct and cheap but arrives without a certificate is a belt that costs demurrage.&lt;/p&gt;</description></item><item><title>ISO 9001 vs IATF 16949: what each certificate actually covers</title><link>https://caumert.com/knowledge/standards/iso9001-iatf16949/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/iso9001-iatf16949/</guid><description>&lt;p&gt;A certificate on a website is usually ISO 9001, and buyers often read it as a product guarantee. It is not.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;In short:&lt;/strong&gt; ISO 9001 certifies how a factory is managed — procedures, traceability, calibration, corrective action. IATF 16949 adds the automotive layer on top of it: APQP, PPAP, control plans, stricter traceability. Neither one certifies a belt&amp;rsquo;s dimensions or its compound, so a certificate and a batch record answer two different questions.&lt;/p&gt;
 &lt;h2 id="what-iso-9001-actually-covers"&gt;What ISO 9001 actually covers&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Documented procedures for design, purchasing, production and inspection.&lt;/li&gt;
@@ -188,6 +195,9 @@
 &lt;h2 id="iatf-16949"&gt;IATF 16949&lt;/h2&gt;
 &lt;p&gt;Adds automotive requirements on top of ISO 9001: APQP, PPAP, MSA, control plans, and stricter traceability. Relevant when belts go into vehicle assembly or OE service.&lt;/p&gt;
 &lt;h2 id="what-to-ask-a-supplier"&gt;What to ask a supplier&lt;/h2&gt;
+&lt;p&gt;The same four questions are answered on the
+, which lists what this factory does and does not hold; the
+covers how a batch record is written and what travels with a carton.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Which standard, which certification body, which scope, and is it current?&lt;/li&gt;
 &lt;li&gt;What is the batch record and can a copy ship with the order?&lt;/li&gt;

@@ -86,7 +86,7 @@
 &lt;h2 id="then-check-the-section"&gt;Then check the section&lt;/h2&gt;
 &lt;p&gt;Length alone is not enough. The section must match the pulley groove: an A-section belt in a B groove sits low, slips and wears fast. Measure the top width of the old belt, or the groove width at the top.&lt;/p&gt;
 &lt;h2 id="crossed-and-quarter-turn-drives"&gt;Crossed and quarter-turn drives&lt;/h2&gt;
-&lt;p&gt;Crossed drives and quarter-turn drives change the wrap geometry. Do not use the open-drive formula; read the length off the machine drawing or send the geometry to the supplier.&lt;/p&gt;</description></item><item><title>Li, Ld and La: the three lengths of one V-belt</title><link>https://caumert.com/knowledge/selection/li-ld-la/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/li-ld-la/</guid><description>&lt;p&gt;Every V-belt has three lengths, and each catalogue picks one.&lt;/p&gt;
+&lt;p&gt;Crossed drives and quarter-turn drives change the wrap geometry. Do not use the open-drive formula; read the length off the machine drawing or send the geometry to the supplier.&lt;/p&gt;</description></item><item><title>Li, Ld and La explained: the three lengths of one V-belt</title><link>https://caumert.com/knowledge/selection/li-ld-la/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/li-ld-la/</guid><description>&lt;p&gt;Every V-belt has three lengths, and each catalogue picks one.&lt;/p&gt;
 &lt;h2 id="the-definitions"&gt;The definitions&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Li (inside length)&lt;/strong&gt; — measured around the inside of the belt. Used in some Asian and older European catalogues.&lt;/li&gt;
@@ -96,6 +96,9 @@
 &lt;h2 id="the-offsets-are-fixed-per-section"&gt;The offsets are fixed per section&lt;/h2&gt;
 &lt;p&gt;The difference between the three is set by the section geometry, not by the individual belt. For SPB: Ld = Li + 60 mm and La = Ld + 22 mm. For A section: Ld = Li + 33 mm and La = Ld + 17 mm.&lt;/p&gt;
 &lt;h2 id="why-it-matters"&gt;Why it matters&lt;/h2&gt;
+&lt;p&gt;If you are converting a measured length, the
+does the Li / Ld / La arithmetic for every section, and the
+lists the offset each section carries.&lt;/p&gt;
 &lt;p&gt;A customer quoting &amp;ldquo;2360 mm&amp;rdquo; may mean Li, Ld or La. If you supply Ld for a request that meant Li, the belt is 60 mm long in SPB and the drive will not tension. Ask which convention, or ask for the existing belt to be measured.&lt;/p&gt;
 &lt;h2 id="the-quick-check"&gt;The quick check&lt;/h2&gt;
 &lt;p&gt;Measure the belt laid flat, inside circumference, with a tape. Convert to Ld using the section offset. That number is what the catalogue is indexed on.&lt;/p&gt;

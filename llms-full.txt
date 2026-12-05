@@ -173,10 +173,10 @@ Z / O (37): 560, 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 
 - How many belts does the drive need: Belts per drive = absorbed power divided by the corrected per-belt rating; the arc-of-contact and length correction factors are where most hand calculations go wrong.
 - How to measure a V-belt that has no marking left: Measure inside circumference with a tape, top width with callipers, and height across the section; the pair of widths identifies the section and the length converts to Ld.
 - How to read a failed V-belt: Edge wear means misalignment, cracked flanks mean age or heat, a glazed underside means slip, and a clean break at one point means a foreign object or a seized pulley.
-- ISO 1813 antistatic belts: what is required: ISO 1813 covers electrical conductivity of belts for use in hazardous atmospheres; a belt must be tested to the limit and the installation still has to be earthed through the pulleys.
+- ISO 1813 antistatic belts: the resistance limit and how it is tested: ISO 1813 covers electrical conductivity of belts for use in hazardous atmospheres; a belt must be tested to the limit and the installation still has to be earthed through the pulleys.
 - ISO 4183 and DIN 2215: ISO 4183 defines groove profiles for classical and narrow V-pulleys; DIN 2215 and DIN 7753 define the same families in the German system - check which one the customer's pulleys follow.
 - ISO 4184: datum length and tolerance: Datum length tolerance is ±1% of Ld in the standard, and matched sets for Ld up to 1,250 mm must sit within a 2 mm band - quote against the edition your customer names.
-- ISO 9001 and IATF 16949: ISO 9001 certifies a management system; IATF 16949 adds automotive-specific requirements to it. Neither certifies a product's dimensions, so ask for test data as well.
+- ISO 9001 vs IATF 16949: what each certificate actually covers: ISO 9001 certifies a management system; IATF 16949 adds automotive-specific requirements to it. Neither certifies a product's dimensions, so ask for test data as well.
 - Imperial narrow 3V, 5V, 8V - the North American family: 3V 9.5 x 8, 5V 15.9 x 9.5, 8V 25.4 x 15.9 mm; lengths are in inches and often outside length, so convert to Ld before matching a metric belt.
 - Incoterms on a belt order: EXW leaves everything to the buyer, FOB hands over at the port, CIF adds freight and insurance, DAP delivers to the door. Pick the term that matches who can actually clear customs.
 - Installing banded (joined) belts: Never cut a band to fit, never mix a banded set with singles, and never run a band on pulleys whose grooves differ in depth.
@@ -185,7 +185,7 @@ Z / O (37): 560, 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 
 - Isuzu D-Max and MU-X: For a D-Max or MU-X, buy the belt by rib count and length for the engine code, and replace the tensioner with the second belt - a worn tensioner makes a new belt squeal within weeks.
 - JCB backhoe loaders and telehandlers: On a backhoe or telehandler, check the fan and alternator belt at every greasing interval, and replace tensioners with belts - the machine works too close to failure to gamble.
 - Length series by section: Match to the standard series, not to the nearest millimetre; a measured 2,355 in SPB is a stretched 2,360, and the customer needs to know that.
-- Li, Ld and La: the three lengths of one V-belt: Ld is the length at the neutral axis and the basis for power ratings; Li is the inside circumference, La the outside; for SPB the offsets are Li + 60 = Ld and Ld + 22 = La.
+- Li, Ld and La explained: the three lengths of one V-belt: Ld is the length at the neutral axis and the basis for power ratings; Li is the inside circumference, La the outside; for SPB the offsets are Li + 60 = Ld and Ld + 22 = La.
 - Lime kilns and rotary dryers: Near a kiln, keep drives out of the radiant path, use heat-resistant belts, and treat a belt that fails at three months as evidence of a hot guard rather than a weak belt.
 - Livestock and feed-line drives: Feed and ventilation drives need CR or EPDM compounds, sealed or well-ventilated housings, and a maintenance interval that matches continuous running rather than kilometres.
 - Load sharing on multi-belt drives: Fit matched sets, measure lengths before fitting, and never mix a new belt into a used set - the shortest belt carries the most load and fails first.
@@ -281,7 +281,7 @@ Z / O (37): 560, 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 
 - Truck air compressor and fan drives: Inspect and replace accessory belts at the maker's interval, check alignment after any pulley work, and carry a spare set - a broken fan belt ends the trip.
 - Two-wheel and walking tractors: On a walking tractor, fit the widest wrapped belt the guard allows, set tension at the upper end of the range, and never run a raw-edge belt on a slipping hand clutch.
 - Tyre shredders and recycling lines: On a shredder or granulator, size the belt for peak torque and keep the slip clutch working; a belt fitted to stop slip will move the shock into the gearbox.
-- V-belt pulley alignment: offset, angle and runout: Check offset with a straight edge and angle with a laser or cord; more than half a degree of angular error costs belt life faster than any other install error.
+- V-belt pulley alignment: how to check offset, angle and runout: Check offset with a straight edge and angle with a laser or cord; more than half a degree of angular error costs belt life faster than any other install error.
 - Variable-speed V-belts: Variable-speed belts are a separate family: wider, with a controlled side angle, and they must match the sheave exactly - a standard V-belt in a variable sheave either slips or sticks.
 - Vibration and shock loads: Before replacing a belt for the third time, measure vibration and check alignment, pulley wear and clutch condition; fix the cause, not the symptom.
 - What Middle East and Africa buyers ask for: In hot, dusty markets EPDM and heat-resistant compounds pay for themselves, mixed small orders beat full containers of one size, and Arabic labelling and fast reorder matter as much as price.
@@ -293,10 +293,10 @@ Z / O (37): 560, 600, 630, 670, 710, 750, 800, 850, 900, 950, 1000, 1060, 1120, 
 - When a pulley groove is worn out: If the belt sits more than about 1.5 mm below the pulley crest, the groove is worn: replace the pulley, not the belt.
 - Where Chinese belts are actually made: Zhejiang dominates volume and export packing, Henan and Shandong serve industrial and agricultural drives, Guangdong serves light machinery - match the cluster to the product, not to the cheapest quote.
 - Which section for a farm machine: Measure top width and height first; 16.3 x 13 mm is SPB, 15.9 x 9.5 mm is 5V, 17 x 11 mm is B - the width decides the family and the length then follows.
+- Why V-belts squeal: four causes, in the order to check them: Check tension, then pulley wear, then alignment, then load - adding tension to a worn groove simply finishes the belt off faster.
 - Why a new automotive belt chirps: Before replacing a chirping belt, check rib seating in every groove, tensioner arm travel and pulley runout; a chirp is friction at the rib roots, not a defective belt.
 - Why agricultural belts fail earlier: Dust, shock load, UV and near-continuous running make farm drives the hardest environment for a V-belt; specify for the season, not for the catalogue.
 - Why banded sets and matched sets: Banded belts stop flip and differential slip mechanically; matched sets only guarantee length, and still need correct tension on every strand.
-- Why belts squeal: the four causes: Check tension, then pulley wear, then alignment, then load - adding tension to a worn groove simply finishes the belt off faster.
 - Why combine header belts fail first at the gearbox end: Check pulley alignment and start-up slip at the gearbox end first - most header belt failures are set up in the first ten seconds of each pass, not by the load itself.
 - Wood chipper and pellet mill drives: Size for stall torque, keep the slip clutch working, and clean sawdust from the guard every shift - a packed guard is the most common cause of a burnt belt.
 - Working out belt length from pulley diameter: Measure pulley outside diameters and centre distance, apply the open-drive formula, then round up to the nearest standard length and re-check the tension range.
