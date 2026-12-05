@@ -84,7 +84,7 @@
     // perspective
     var f = 6.8;
     var s = f / (f + z2 + 0.9);
-    return { X: W / 2 + x * s * (H * 0.35), Y: H / 2 + y2 * s * (H * 0.35), Z: z2, S: s };
+    return { X: W / 2 + x * s * (H * 0.305), Y: H * 0.44 + y2 * s * (H * 0.305), Z: z2, S: s };
   }
 
   function shade(nx, ny) {
@@ -113,7 +113,7 @@
 
   function drawPulley(cx) {
     var c = project({ x: cx, y: 0, z: 0 });
-    var r = (PULLEY_R - BELT_H * 0.52) * (H * 0.35) * c.S;
+    var r = (PULLEY_R - BELT_H * 0.52) * (H * 0.305) * c.S;
     var g = ctx.createLinearGradient(c.X - r, c.Y - r, c.X + r, c.Y + r);
     g.addColorStop(0, '#1b3a41');
     g.addColorStop(0.45, '#0e262c');
