@@ -147,3 +147,22 @@ The compound decides where a belt fails first, on the same machine. CR (chloropr
 /golf-cart-belts/ - Gas golf cart belts by OEM number: 33 rows across E-Z-GO (14, incl. Cushman/Textron), Yamaha (9), Club Car (7) and AMF/Harley-Davidson (3). A gas cart carries two belts - the transaxle drive belt (24 rows: 18 CR + polyester, 6 CR + aramid) and the starter-generator belt (9 rows: 8 EPDM + polyester, 1 CR + polyester) - and they never share a part number. Widths: 30.2 mm on E-Z-GO and Yamaha, 25.4 mm on Club Car DS, 23.4 mm on the earliest DS. Repeated lengths: 948.5 mm on three Club Car rows, 1010.1 mm on four Yamaha rows. 19 of 33 rows have no published measured size and are quoted from the OEM number; 17 carry no year. Electric carts have no belt.
 
 
+
+## Application families — what runs on a CAUMERT belt
+Eight families, one kind of part. CAUMERT makes the belt that turns the machine: V-belts,
+banded narrow V, timing belts, poly-V and CVT drive belts. The conveyor belt itself — the
+belting that carries material — is not a CAUMERT product; wherever this site says conveyor,
+it refers to the duty (a head-pulley drive in a mine, a port stacker, a parcel sorter).
+
+1. Vehicle & transport - /applications/#vehicles - car/SUV accessory drives (AV10, AV13, 4PK-8PK), light to heavy truck fan and cooling drives, bus and coach auxiliaries, reefer compressor drives, sweeper and fire-pump auxiliaries, on-board gensets (SPZ, SPA).
+2. Powersports CVT - /applications/#powersports - ATV and UTV main drives (Polaris, Can-Am, Yamaha, Honda fitments), snowmobile and snow-coach CVT (Ski-Doo, Arctic Cat), go-kart, buggy, golf cart and sightseeing car; cold-set compounds to -30 C, aramid cord for high torque.
+3. Two- and three-wheel - /applications/#two-three-wheel - scooter CVT 669/743/788/835/856 mm (139QMB, GY6, JOG, maxi), motorcycle cam drives in 8M and 14M, e-moto auxiliaries, cargo and passenger trike mains, mobility scooters.
+4. Mobile & construction - /applications/#mobile-construction - IC and electric forklift, excavator/loader/dozer accessory, roller/paver/milling machine, truck and crawler crane, aerial work platform, mixer truck and batching plant; SPZ to 8V, matched sets.
+5. Agriculture - /applications/#agriculture - tractor engine and PTO-side, seeder/planter/ridger, rotary tiller and harrow, combine harvester main and auxiliary (HC, HB, banded SPB/SPC), cotton/peanut/potato/sugarcane harvesters, feed grinder and pellet mill, milking vacuum, manure scraper, layer collection, aerator, greenhouse roll-up, orchard sprayer.
+6. Garden & outdoor power - /applications/#garden-outdoor - ride-on and zero-turn deck belts, walk-behind mower 3L/4L, dethatcher/aerator, snow thrower auger and impeller, chipper and shredder, hedge trimmer and blower auxiliaries, garden tractor PTO.
+7. General industry - /applications/#general-industry - centrifugal and induced-draft fans, pump sets, piston and screw compressors, chillers and cooling towers, lathe/mill/saw/press, textile carding to loom, paper machine and printing, panel saw and edge-bander, extruder and injection moulding, mixer and filling line, reactor and tablet press, cable, furnace, shoe and glass.
+8. Mining, logistics & appliances - /applications/#mining-logistics-appliances - jaw/cone/impact crushers, vibrating screens, ball and Raymond mills, cement kiln and AAC block, ship loader and stacker-reclaimer, quay crane, parcel sorter, AS/RS stacker crane, escalator and elevator door, washer and dryer drum (poly-V 3-6 ribs), AC compressor, printer paper path, shredder, commercial coffee and ice machines.
+
+Buying rules that hold across all eight: specify machine, then section, then length, then
+compound. Matched sets ship from one cure batch with lengths inside 0.3 percent. MOQ 100
+pieces per size, 500 for private label; samples 3-5 days, stock 3-7 days, repeat 15-20 days.
