@@ -32,7 +32,7 @@
     '    float f = fract(x);',
     '    float ty = (st.y - rowY) / 0.088 + 0.5;',
     '    float inside = step(0.0, ty) * step(ty, 1.0);',
-    '    float halfW = mix(0.30, 0.42, clamp(1.0 - ty, 0.0, 1.0));',
+    '    float halfW = mix(0.42, 0.28, clamp(1.0 - ty, 0.0, 1.0));',
     '    float body = smoothstep(halfW, halfW - 0.03, abs(f - 0.5)) * inside;',
     '    float root = step(0.0, ty) * step(ty, 0.18) * step(0.10, abs(f - 0.5));',
     '    float edge = smoothstep(0.035, 0.0, abs(ty - 1.0)) * inside * 0.9;',
