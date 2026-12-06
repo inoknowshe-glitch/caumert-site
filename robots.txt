@@ -18,6 +18,7 @@ Allow: /css/
 Allow: /js/
 Allow: /downloads/
 
+Sitemap: https://caumert.com/sitemap-index.xml
 Sitemap: https://caumert.com/sitemap.xml
 Sitemap: https://caumert.com/video-sitemap.xml
 
@@ -26,6 +27,18 @@ User-agent: Googlebot
 Allow: /
 
 User-agent: Bingbot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: SeznamBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Baiduspider
 Allow: /
 
 User-agent: GPTBot
