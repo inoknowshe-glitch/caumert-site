@@ -43,21 +43,6 @@
 &lt;li&gt;It does not apply to every belt; only those specified as conductive/antistatic are tested.&lt;/li&gt;
 &lt;li&gt;It does not survive everything: contamination, oil, and abrasion can raise resistance over time, which is why periodic checks are part of the maintenance plan.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id="at-the-counter"&gt;At the counter&lt;/h2&gt;
-&lt;p&gt;If a customer asks for &amp;ldquo;antistatic&amp;rdquo;, ask for the resistance limit their assessment requires and whether the pulleys are earthed. A belt that meets ISO 1813 on a drive with insulated bearings is still an ignition risk.&lt;/p&gt;
-&lt;h2 id="ordering-an-antistatic-belt"&gt;Ordering an antistatic belt&lt;/h2&gt;
-&lt;p&gt;Three things go on the enquiry, and none of them is a new size code: the section and datum length as usual, the resistance limit the site assessment requires, and whether a batch test report has to travel with the carton. The compound choice follows the duty as it does on any other drive — the
-covers EPDM, HNBR and CR, and
-is what the length tolerance is measured against. If the drive is in a hazardous area, the
-matter as much as the belt: a conductive belt on a drive with a poor earth path still holds a charge.&lt;/p&gt;</description></item><item><title>Antistatic belts: what ISO 1813 actually asks for</title><link>https://caumert.com/knowledge/standards/antistatic-belts-iso-1813/</link><pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/antistatic-belts-iso-1813/</guid><description>&lt;p&gt;Dust, solvent vapour and gas atmospheres turn a rubber belt into a static generator. The charge has to go somewhere, and the belt is the path.&lt;/p&gt;
-&lt;h2 id="what-the-standard-covers"&gt;What the standard covers&lt;/h2&gt;
-&lt;p&gt;ISO 1813 addresses the electrical conductivity of V-belts, joined V-belts and V-ribbed belts. It specifies a resistance range — high enough not to conduct dangerously, low enough to dissipate charge — measured under defined conditions.&lt;/p&gt;
-&lt;h2 id="what-it-does-not-mean"&gt;What it does not mean&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;It is not a certificate that the whole plant is safe.&lt;/li&gt;
-&lt;li&gt;It does not replace earthing of the machine frame and pulleys.&lt;/li&gt;
-&lt;li&gt;It does not apply to every belt; ordinary industrial drives do not need it.&lt;/li&gt;
-&lt;/ul&gt;
 &lt;h2 id="where-antistatic-belts-are-specified"&gt;Where antistatic belts are specified&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Grain elevators and mills, where dust explosions are a recognised risk.&lt;/li&gt;
@@ -65,27 +50,29 @@ matter as much as the belt: a conductive belt on a drive with a poor earth path 
 &lt;li&gt;Gas and petrochemical installations.&lt;/li&gt;
 &lt;li&gt;Anywhere a risk assessment identifies static discharge as an ignition source.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id="how-to-buy-it-correctly"&gt;How to buy it correctly&lt;/h2&gt;
-&lt;p&gt;Ask for three things in writing: the standard reference, the measured resistance value with the test method, and the batch it applies to. A supplier who says &amp;ldquo;yes, antistatic&amp;rdquo; without a number is selling a word, not a property.&lt;/p&gt;</description></item><item><title>REACH, RoHS and PAH</title><link>https://caumert.com/knowledge/standards/reach-rohs-pah/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/reach-rohs-pah/</guid><description>&lt;h2 id="reach"&gt;REACH&lt;/h2&gt;
+&lt;p&gt;Ordinary industrial drives do not need it. Ordering antistatic where no risk assessment calls for it adds cost and a test obligation for nothing.&lt;/p&gt;
+&lt;h2 id="at-the-counter"&gt;At the counter&lt;/h2&gt;
+&lt;p&gt;If a customer asks for &amp;ldquo;antistatic&amp;rdquo;, ask for the resistance limit their assessment requires and whether the pulleys are earthed. A belt that meets ISO 1813 on a drive with insulated bearings is still an ignition risk.&lt;/p&gt;
+&lt;p&gt;Get three things in writing: the standard reference, the measured resistance value with the test method, and the batch it applies to. A supplier who says &amp;ldquo;yes, antistatic&amp;rdquo; without a number is selling a word, not a property.&lt;/p&gt;
+&lt;h2 id="ordering-an-antistatic-belt"&gt;Ordering an antistatic belt&lt;/h2&gt;
+&lt;p&gt;Three things go on the enquiry, and none of them is a new size code: the section and datum length as usual, the resistance limit the site assessment requires, and whether a batch test report has to travel with the carton. The compound choice follows the duty as it does on any other drive — the
+covers EPDM, HNBR and CR, and
+is what the length tolerance is measured against. If the drive is in a hazardous area, the
+matter as much as the belt: a conductive belt on a drive with a poor earth path still holds a charge.&lt;/p&gt;</description></item><item><title>REACH, RoHS and PAH</title><link>https://caumert.com/knowledge/standards/reach-rohs-pah/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/reach-rohs-pah/</guid><description>&lt;h2 id="reach"&gt;REACH&lt;/h2&gt;
 &lt;p&gt;Rubber compounds contain process oils, accelerators and fillers. Under REACH, an importer of articles must know whether any SVHC above 0.1% by weight is present, and must be able to answer a customer&amp;rsquo;s request within 45 days. In practice a belt supplier issues a declaration listing SVHC status.&lt;/p&gt;
 &lt;h2 id="rohs"&gt;RoHS&lt;/h2&gt;
 &lt;p&gt;Applies to electrical and electronic equipment, not to belts as such — but belts fitted into a machine that must meet RoHS are often asked for a statement anyway. A belt contains no restricted metals, so the declaration is short.&lt;/p&gt;
 &lt;h2 id="pah"&gt;PAH&lt;/h2&gt;
 &lt;p&gt;Polycyclic aromatic hydrocarbons are restricted in rubber articles that come into contact with skin or are used by consumers. Industrial belts generally fall outside the consumer scope; grips, seals and consumer-facing rubber do not. If a belt is packed for retail sale to end users, check the PAH statement.&lt;/p&gt;
-&lt;h2 id="what-a-buyer-should-expect"&gt;What a buyer should expect&lt;/h2&gt;
-&lt;p&gt;A signed declaration of conformity per shipment or per product family, not a laboratory certificate for every batch. Certificates belong to safety-critical properties; declarations belong to chemical compliance.&lt;/p&gt;</description></item><item><title>REACH, RoHS and rubber belts</title><link>https://caumert.com/knowledge/standards/reach-and-rohs-for-rubber-belts/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/reach-and-rohs-for-rubber-belts/</guid><description>&lt;p&gt;A European importer of belts does not need a chemical registration, but does need to know what is in the article and whether restricted substances are present above the threshold.&lt;/p&gt;
-&lt;h2 id="reach-in-one-paragraph"&gt;REACH in one paragraph&lt;/h2&gt;
-&lt;p&gt;Belts are articles. The obligation on the supplier is to know whether any substance on the candidate list of substances of very high concern (SVHC) is present above 0.1% by weight of the article, and to pass that information down the chain.&lt;/p&gt;
-&lt;h2 id="rohs"&gt;RoHS&lt;/h2&gt;
-&lt;p&gt;RoHS applies to electrical and electronic equipment. A bare belt is not in scope, but a belt supplied as part of an assembled kit, or a belt with an embedded sensor, can be. Check what the buyer is actually importing.&lt;/p&gt;
 &lt;h2 id="what-the-declaration-should-contain"&gt;What the declaration should contain&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Product identification and batch range.&lt;/li&gt;
-&lt;li&gt;Statement on SVHC content, above or below the threshold.&lt;/li&gt;
+&lt;li&gt;Statement on SVHC content, above or below the 0.1% threshold.&lt;/li&gt;
 &lt;li&gt;Statement on restricted substances relevant to the market.&lt;/li&gt;
 &lt;li&gt;Date, signatory and the standard the statement is based on.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id="the-practical-point"&gt;The practical point&lt;/h2&gt;
+&lt;h2 id="what-a-buyer-should-expect"&gt;What a buyer should expect&lt;/h2&gt;
+&lt;p&gt;A signed declaration of conformity per shipment or per product family, not a laboratory certificate for every batch. Certificates belong to safety-critical properties; declarations belong to chemical compliance.&lt;/p&gt;
 &lt;p&gt;Most belt disputes about compliance are about missing paperwork, not about chemistry. Keep a template statement ready, update it when the candidate list changes, and never issue a declaration for a product you cannot trace to a batch.&lt;/p&gt;</description></item><item><title>Marking and traceability</title><link>https://caumert.com/knowledge/standards/marking-and-traceability-on-belts/</link><pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/standards/marking-and-traceability-on-belts/</guid><description>&lt;p&gt;A belt in service loses its sleeve within weeks. What remains is what was printed on the belt itself, and that is what any warranty conversation will rely on.&lt;/p&gt;
 &lt;h2 id="what-to-print"&gt;What to print&lt;/h2&gt;
 &lt;ul&gt;
