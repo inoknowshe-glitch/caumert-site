@@ -18,7 +18,7 @@
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   if (THREE.SRGBColorSpace && 'outputColorSpace' in renderer) renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.52;
+  renderer.toneMappingExposure = 1.62;
 
   var scene = new THREE.Scene();
   var camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
@@ -146,9 +146,22 @@
   var yaw = -0.50, pitch = 0.26, dist = 7.0;
   var dragging = false, lastX = 0, lastY = 0, vel = 0, idleSpin = reduce ? 0 : 0.0021;
 
+  /* spec: pointer push 0.35 rad, lerp 0.06, spin weakly coupled to page scroll */
+  var PUSH = 0.35, LERP = 0.06;
+  var mxT = 0, myT = 0, mx = 0, my = 0, spinT = 0, spin = 0;
+  function scrollSync(){
+    var vh = window.innerHeight || 800;
+    spinT = Math.min(1.2, Math.max(0, (window.pageYOffset || 0) / vh)) * 0.85;
+  }
+  if (!reduce) window.addEventListener('scroll', scrollSync, { passive: true });
+  scrollSync();
+
   function place() {
     var cp = Math.cos(pitch), sp = Math.sin(pitch);
-    camera.position.set(Math.sin(yaw) * dist * cp, sp * dist + 0.15, Math.cos(yaw) * dist * cp);
+    var yy = yaw + mx + spin;
+    var pp = pitch + my;
+    cp = Math.cos(pp); sp = Math.sin(pp);
+    camera.position.set(Math.sin(yy) * dist * cp, sp * dist + 0.15, Math.cos(yy) * dist * cp);
     camera.lookAt(0, 0.02, 0);
   }
 
@@ -165,6 +178,9 @@
   function frame() {
     if (!running) return;
     if (!dragging) { yaw += idleSpin + vel; vel *= 0.93; }
+    mx += (mxT - mx) * LERP;
+    my += (myT - my) * LERP;
+    spin += (spinT - spin) * LERP;
     place();
     renderer.render(scene, camera);
     raf = requestAnimationFrame(frame);
@@ -192,6 +208,15 @@
   host.addEventListener('pointercancel', endDrag);
   host.addEventListener('pointerleave', function () { if (dragging) endDrag(); });
 
+  /* pointer pushes the section, it eases back — 0.35 rad, lerp handled per frame */
+  host.addEventListener('pointermove', function (e) {
+    if (dragging) return;
+    var r = host.getBoundingClientRect();
+    if (!r.width) return;
+    mxT = ((e.clientX - r.left) / r.width - 0.5) * 2 * PUSH;
+    myT = ((e.clientY - r.top) / r.height - 0.5) * 2 * 0.13;
+  }, { passive: true });
+  host.addEventListener('pointerleave', function () { mxT = 0; myT = 0; });
   if (window.IntersectionObserver) {
     new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) start(); else stop(); });
