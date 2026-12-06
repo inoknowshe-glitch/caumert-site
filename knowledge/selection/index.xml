@@ -1356,6 +1356,183 @@ M = 3200 \times 0.15 = 480\ \text{N·m}
 &lt;/li&gt;
 &lt;li&gt;
 &lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Low-speed, high-torque belt drives</title><link>https://caumert.com/knowledge/selection/low-speed-high-torque-belt-drives/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/low-speed-high-torque-belt-drives/</guid><description>&lt;p&gt;A ball mill turning at 18 rpm. A rotary kiln at 3 rpm. A paddle mixer at 12 rpm. A chain conveyor head shaft at 8 rpm. These drives all need large torque at low speed, and all of them are cases where a V-belt looks possible on a catalogue page and is a poor engineering choice in reality.&lt;/p&gt;
+&lt;p&gt;The reason is not torque capacity — belts transmit large torque every day. The reason is what happens to belt speed.&lt;/p&gt;
+&lt;h2 id="torque-speed-and-power-are-one-relationship"&gt;Torque, speed and power are one relationship&lt;/h2&gt;
+\[
+P = \frac{T \cdot n}{9550}
+\]&lt;p&gt;with \(P\) in kW, \(T\) in N·m, \(n\) in rpm. Three numbers, any two of which define the third.&lt;/p&gt;
+&lt;p&gt;A mill needing 45 kN·m at 18 rpm is:&lt;/p&gt;
+\[
+P = \frac{45{,}000 \times 18}{9550} = 84.8\ \text{kW}
+\]&lt;p&gt;84.8 kW is ordinary. What makes it hard is that the torque arrives at 18 rpm.&lt;/p&gt;
+&lt;p&gt;The belt does not see torque directly. It sees &lt;strong&gt;tension&lt;/strong&gt;, and tension depends on pulley diameter:&lt;/p&gt;
+\[
+F = \frac{2T}{D}
+\]&lt;p&gt;At 45 kN·m through a 500 mm pulley, the effective tension is 180 kN — over 18 tonnes of pull. Through a 1,000 mm pulley it is 90 kN. Through 2 m, 45 kN.&lt;/p&gt;
+&lt;p&gt;That relationship, not the power, is what decides whether a belt drive is feasible.&lt;/p&gt;
+&lt;h2 id="belt-speed-and-the-5-ms-floor"&gt;Belt speed, and the 5 m/s floor&lt;/h2&gt;
+\[
+v = \frac{\pi D n}{60{,}000}
+\]&lt;p&gt;with \(v\) in m/s, \(D\) in mm, \(n\) in rpm.&lt;/p&gt;
+&lt;p&gt;At 18 rpm:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Pulley diameter&lt;/th&gt;
+&lt;th&gt;Belt speed&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;500 mm&lt;/td&gt;
+&lt;td&gt;0.47 m/s&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1,000 mm&lt;/td&gt;
+&lt;td&gt;0.94 m/s&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2,000 mm&lt;/td&gt;
+&lt;td&gt;1.88 m/s&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;4,000 mm&lt;/td&gt;
+&lt;td&gt;3.77 m/s&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;To get to 5 m/s at 18 rpm you need a 5.3 m pulley, which does not exist on a mill.&lt;/p&gt;
+&lt;p&gt;This is the crux. V-belt drives rely on a wedge action that develops properly at speed; the classical guidance of 5 to 25 m/s (and 35 to 42 m/s for narrow sections) exists because below the lower limit:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The number of flex cycles per unit time falls so far that the belt cannot carry load without excessive tension&lt;/li&gt;
+&lt;li&gt;Required tension rises inversely with the coefficient available, and effective friction drops at very low sliding speed&lt;/li&gt;
+&lt;li&gt;The belt sits in the groove long enough for the oil film behaviour to change, and grip becomes unpredictable&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In practice, a drive below 5 m/s must be tensioned so hard that the bearings, the shaft and the pulley hub become the design limit — not the belt.&lt;/p&gt;
+&lt;h2 id="what-high-tension-costs"&gt;What high tension costs&lt;/h2&gt;
+&lt;p&gt;Bearing life scales with the cube of the load ratio:&lt;/p&gt;
+\[
+L_{10} = \left(\frac{C}{P}\right)^3
+\]&lt;p&gt;Doubling the belt tension doubles \(P\) and cuts \(L_{10}\) by a factor of eight. A bearing with a nominal 40,000-hour life becomes 5,000 hours — under a year of continuous running.&lt;/p&gt;
+&lt;p&gt;That is the arithmetic behind the common experience of low-speed belt drives: the belts last, and the bearings keep failing. The drive is not under-designed in belts; it is over-tensioned because the geometry demanded it.&lt;/p&gt;
+&lt;p&gt;Shaft deflection is the second casualty. A 90 kN pull on a shaft overhanging a bearing by 200 mm produces a bending moment of 18 kN·m, which on a 100 mm shaft is a stress no standard shaft diameter was chosen for.&lt;/p&gt;
+&lt;h2 id="the-four-options-in-order-of-cost"&gt;The four options, in order of cost&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;1. Increase the driven pulley diameter.&lt;/strong&gt; Free if the machine allows it. Every doubling of diameter halves the tension, and it also lengthens the belt life by reducing bending severity. This is always the first thing to check, and it is often blocked only by floor space or a guard.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2. Two-stage belt reduction.&lt;/strong&gt; Two belts in series, each at a comfortable speed. A 6:1 reduction in one stage at 18 rpm becomes two 2.45:1 stages, each running faster. Costs a countershaft, saves the bearings.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3. Gearbox or gear motor.&lt;/strong&gt; The standard answer above roughly 100 kW at low speed. A helical or planetary unit handles the torque with a fraction of the radial load, and the coupling tolerates the misalignment a belt would have absorbed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;4. Chain or direct drive.&lt;/strong&gt; Chain handles low speed and high torque well, at the cost of lubrication and wear. Direct drive with a low-speed permanent-magnet motor eliminates the transmission entirely and is increasingly the answer for new mills.&lt;/p&gt;
+&lt;h2 id="when-a-belt-is-still-the-right-answer"&gt;When a belt is still the right answer&lt;/h2&gt;
+&lt;p&gt;Belts remain correct on low-speed drives in four situations:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Modest torque.&lt;/strong&gt; Below roughly 10 kN·m, the tension is manageable and the bearing penalty is small. A 15 kW mixer at 25 rpm is fine on a belt with a 400 mm pulley.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Shock absorption is the point.&lt;/strong&gt; A crusher or a mill with a jam risk benefits from a drive that can slip. A gearbox transmits the shock into the gears; a belt absorbs it and gives a visible warning.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The ratio must be adjustable.&lt;/strong&gt; A test rig or a machine being commissioned at variable speeds can be re-pulleyed in an hour; a gearbox cannot.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Access and serviceability.&lt;/strong&gt; A belt drive can be maintained with hand tools in a place a gearbox cannot be opened.&lt;/p&gt;
+&lt;h2 id="the-ball-mill-worked-through"&gt;The ball mill, worked through&lt;/h2&gt;
+&lt;p&gt;A 2.4 × 8 m ball mill at 200 kW, 18 rpm, driven through a ring gear with a 6:1 reduction from a 108 rpm pinion shaft.&lt;/p&gt;
+&lt;p&gt;The pinion shaft torque is:&lt;/p&gt;
+\[
+T = 9550 \times \frac{200}{108} = 17{,}700\ \text{N·m}
+\]&lt;p&gt;A belt from a 1,470 rpm motor to the pinion shaft is a 13.6:1 reduction — beyond the practical single-stage limit, so it would need two stages. If it were done in one stage with a 250 mm motor pulley:&lt;/p&gt;
+\[
+D_{driven} = 250 \times 13.6 = 3{,}400\ \text{mm}
+\]&lt;p&gt;A 3.4 m pulley at 108 rpm gives a belt speed of 19.2 m/s, which is fine. But the tension at 17.7 kN·m through 3.4 m is 10.4 kN, and the pulley weighs several tonnes and has enormous inertia.&lt;/p&gt;
+&lt;p&gt;That is why mills of this size use a ring gear and a pinion, with the motor connected through a gearbox or a synchronous motor — and why belt drives on mills are found on the small ones, typically under 100 kW, where the geometry still works.&lt;/p&gt;
+&lt;h2 id="the-number-to-check-first-always"&gt;The number to check first, always&lt;/h2&gt;
+&lt;p&gt;Before belt count, before section, before service factor: &lt;strong&gt;calculate belt speed.&lt;/strong&gt;&lt;/p&gt;
+\[
+v = \frac{\pi D n}{60{,}000}
+\]&lt;p&gt;If the answer is below 5 m/s, stop and change the geometry. If it is between 5 and 15 m/s, the drive is comfortable. Above 25 m/s, check centrifugal effects and pulley balance.&lt;/p&gt;
+&lt;p&gt;A selection that begins with belt count and discovers the speed problem at the end wastes the whole exercise, and it happens because catalogues are organised by power rather than by speed.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://caumert.com/images/kb/ball-mill-drive.jpg" alt="Large ball mill with ring gear drive in a manufacturing hall" width="900" height="900" loading="lazy" decoding="async" data-zoomable&gt;&lt;/p&gt;
+&lt;h2 id="the-low-speed-symptoms-that-look-like-something-else"&gt;The low-speed symptoms that look like something else&lt;/h2&gt;
+&lt;p&gt;Drives that were built at low speed and are marginal show three characteristic problems:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bearing failures with intact belts.&lt;/strong&gt; The classic signature. The belt is fine because it is over-tensioned; the bearing is not.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Belt creep marks.&lt;/strong&gt; At very low speed the belt spends a long time in contact with each groove, and the contact pattern becomes a series of bands rather than an even polish. Harmless in itself, but a sign the drive is operating outside its comfortable range.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Noise at the driver pulley rather than the driven.&lt;/strong&gt; At low driven speed and high tension, the small pulley is the loaded one, and its bearing is the first to complain.&lt;/p&gt;
+&lt;h2 id="a-rule-of-thumb-for-feasibility"&gt;A rule of thumb for feasibility&lt;/h2&gt;
+&lt;p&gt;For a quick judgement on whether a V-belt is worth designing:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Driven speed&lt;/th&gt;
+&lt;th&gt;Torque&lt;/th&gt;
+&lt;th&gt;Verdict&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Above 200 rpm&lt;/td&gt;
+&lt;td&gt;any normal&lt;/td&gt;
+&lt;td&gt;Belt is fine&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;50–200 rpm&lt;/td&gt;
+&lt;td&gt;under 20 kN·m&lt;/td&gt;
+&lt;td&gt;Belt is fine with a large driven pulley&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;20–50 rpm&lt;/td&gt;
+&lt;td&gt;20–60 kN·m&lt;/td&gt;
+&lt;td&gt;Belt possible; check bearing load&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Under 20 rpm&lt;/td&gt;
+&lt;td&gt;over 60 kN·m&lt;/td&gt;
+&lt;td&gt;Gearbox, chain or direct drive&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;The table is a screening tool, not a design. Its purpose is to stop a quotation being built on a geometry that cannot work, which is the most expensive kind of error in this trade — the belts ship, the drive runs, and the bearings fail for two years before anyone works out why.&lt;/p&gt;
+&lt;h2 id="the-torque-arm-problem"&gt;The torque arm problem&lt;/h2&gt;
+&lt;p&gt;A belt drive on a slow, heavy machine does not only load the bearings. It loads the &lt;strong&gt;mounting&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;The motor reacts against the belt tension with a torque equal to the transmitted torque, and that torque has to go somewhere. On a normal drive, the motor feet and the base frame absorb it comfortably. On a drive transmitting 45 kN·m at 18 rpm, the reaction is 45 kN·m trying to rotate the motor about its shaft — and a base frame designed for a 15 kW motor will not hold it.&lt;/p&gt;
+&lt;p&gt;Three consequences, all of which show up as &amp;ldquo;the belt drive keeps loosening&amp;rdquo;:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Motor feet crack or bolts stretch.&lt;/strong&gt; The frame is being worked in fatigue at every start.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Slide rails creep.&lt;/strong&gt; A motor on adjustable rails under high reaction torque slides back over months, tension falls, the belt slips, and the fitter re-tensions it — repeating the cycle.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Base frame welds crack at the corners.&lt;/strong&gt; The stiffest point takes the load, and the weld adjacent to it is where the crack starts.&lt;/p&gt;
+&lt;p&gt;The fixes are structural rather than belt-related: a torque arm bolted to the base, a keyed slide rail rather than a friction-clamped one, or a motor mount designed for the reaction rather than the weight.&lt;/p&gt;
+&lt;h2 id="two-stage-reduction-worked-through"&gt;Two-stage reduction, worked through&lt;/h2&gt;
+&lt;p&gt;Take the earlier case: 200 kW at 18 rpm, needing a 13.6:1 reduction from a 1,470 rpm motor.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Single stage&lt;/strong&gt; requires a 3.4 m driven pulley on a shaft carrying 17.7 kN·m. The pulley alone weighs several tonnes; the shaft would be enormous; the belt tension at 19 m/s would be about 10 kN, which is manageable, but the pulley and shaft are not.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Two stages&lt;/strong&gt; splits it. Stage one: 1,470 → 400 rpm (3.68:1) with a 1,000 mm driven pulley, belt speed 21 m/s, tension 2.1 kN at 4.8 kN·m. Stage two: 400 → 18 rpm (22:1) — too much for one belt stage, so this stage is a gearbox, which is what mills actually do.&lt;/p&gt;
+&lt;p&gt;The lesson generalises: &lt;strong&gt;belt stages work between roughly 1:1 and 7:1.&lt;/strong&gt; Beyond that, the driven pulley grows faster than the space available. Two belt stages are possible but rare; belt-then-gearbox is the normal arrangement on heavy slow machines.&lt;/p&gt;
+&lt;h2 id="the-bearing-selection-that-follows-from-tension"&gt;The bearing selection that follows from tension&lt;/h2&gt;
+&lt;p&gt;Once tension is known, bearing life is a calculation rather than a hope:&lt;/p&gt;
+\[
+L_{10} = \frac{10^6}{60n}\left(\frac{C}{P}\right)^3
+\]&lt;p&gt;with \(P\) including the belt pull as a radial load. For a drive transmitting 30 kN of belt pull on a shaft at 60 rpm, with a bearing of \(C = 180\ \text{kN}\):&lt;/p&gt;
+\[
+L_{10} = \frac{10^6}{60 \times 60}\left(\frac{180}{30}\right)^3 = 278 \times 216 = 60{,}000\ \text{hours}
+\]&lt;p&gt;That is a healthy life — but only because the bearing was chosen for 30 kN, not for the 2 kN the shaft weighs. On low-speed drives the belt pull dominates the bearing load by an order of magnitude, and a bearing selected on shaft weight alone will fail in months.&lt;/p&gt;
+&lt;p&gt;This is the calculation that most often reveals a low-speed belt drive as impractical, and it is worth doing before quoting rather than after the first bearing failure.&lt;/p&gt;
+&lt;h2 id="when-the-answer-is-a-larger-pulley-and-how-large"&gt;When the answer is a larger pulley, and how large&lt;/h2&gt;
+&lt;p&gt;The lever that fixes a low-speed drive is almost always the driven pulley diameter, because tension is inversely proportional to it:&lt;/p&gt;
+\[
+F = \frac{2T}{D}
+\]&lt;p&gt;Doubling \(D\) halves \(F\), which cuts bearing load in half and multiplies \(L_{10}\) by eight. It also reduces bending severity, since the belt wraps a larger arc at lower curvature.&lt;/p&gt;
+&lt;p&gt;The constraints are real but usually surmountable:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Floor space, and the guard around it&lt;/li&gt;
+&lt;li&gt;The driven shaft&amp;rsquo;s ability to carry a larger overhung load — a larger pulley is also heavier&lt;/li&gt;
+&lt;li&gt;The belt length change, which may push the drive to a longer standard length&lt;/li&gt;
+&lt;li&gt;Starting inertia, if the machine is already hard to start&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Where none of these can be met, the honest answer is that this drive should not be a belt drive, and saying so early is better than shipping belts that will be blamed for a bearing problem.&lt;/p&gt;
+&lt;h2 id="related-reading"&gt;Related reading&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Power sharing across several driven machines</title><link>https://caumert.com/knowledge/selection/power-split-across-driven-machines/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/power-split-across-driven-machines/</guid><description>&lt;p&gt;A 45 kW motor drives a line of five stations through a common shaft, or through five separate belt drives from one countershaft. The maintenance engineer wants to know whether the load is balanced.&lt;/p&gt;
 &lt;p&gt;The nameplate says 45 kW. It says nothing about how that 45 kW is divided.&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://caumert.com/images/kb/motor-row-plant.jpg" alt="A row of electric motors mounted on a common frame in a production plant" width="800" height="600" loading="lazy" decoding="async" data-zoomable&gt;&lt;/p&gt;
