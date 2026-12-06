@@ -18,13 +18,13 @@
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   if (THREE.SRGBColorSpace && 'outputColorSpace' in renderer) renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.42;
+  renderer.toneMappingExposure = 1.52;
 
   var scene = new THREE.Scene();
   var camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
 
   /* ---------- lights ---------- */
-  scene.add(new THREE.HemisphereLight(0xbfe6ee, 0x0a2228, 1.5));
+  scene.add(new THREE.HemisphereLight(0xbfe6ee, 0x0a2228, 1.62));
 
   var key = new THREE.DirectionalLight(0xffffff, 3.1);
   key.position.set(3.2, 5.2, 3.6);
@@ -94,7 +94,7 @@
   beltGeo.computeVertexNormals();
 
   var belt = new THREE.Mesh(beltGeo, new THREE.MeshStandardMaterial({
-    color: 0x22505c, roughness: 0.62, metalness: 0.08, side: THREE.DoubleSide
+    color: 0x2c6473, roughness: 0.56, metalness: 0.08, side: THREE.DoubleSide
   }));
   belt.castShadow = true;
   belt.receiveShadow = true;
@@ -103,12 +103,12 @@
   /* red shoulder stripe, riding the outer edge */
   var stripe = new THREE.Mesh(
     new THREE.TubeGeometry(beltCurve(R + GAP + BH + 0.004), 320, 0.017, 8, true),
-    new THREE.MeshStandardMaterial({ color: 0xd8102c, emissive: 0xa3081c, emissiveIntensity: 0.75, roughness: 0.5 })
+    new THREE.MeshStandardMaterial({ color: 0xe61532, emissive: 0xb00a1f, emissiveIntensity: 0.92, roughness: 0.46 })
   );
   scene.add(stripe);
 
   /* ---------- pulleys ---------- */
-  var steel = new THREE.MeshStandardMaterial({ color: 0x8ea3a9, roughness: 0.48, metalness: 0.35, emissive: 0x0b1c21, emissiveIntensity: 0.6 });
+  var steel = new THREE.MeshStandardMaterial({ color: 0x9cb2b8, roughness: 0.44, metalness: 0.40, emissive: 0x0d2228, emissiveIntensity: 0.68 });
   var dark = new THREE.MeshStandardMaterial({ color: 0x142e35, roughness: 0.6, metalness: 0.25, emissive: 0x071418, emissiveIntensity: 0.7 });
 
   function pulley(x) {
