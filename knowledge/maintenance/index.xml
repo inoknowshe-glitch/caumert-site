@@ -2471,6 +2471,30 @@ q = 0.9 \times 5.67\times10^{-8} \times (573^4 - 333^4) \approx 4.9\ \mathrm{kW/
 &lt;p&gt;If a plant records nothing else, record overall velocity at the motor drive-end bearing, monthly, at the same load.&lt;/p&gt;
 &lt;p&gt;A rising trend means something is changing. A step change means something changed suddenly. Either is a reason to look at the belt before the bearing.&lt;/p&gt;
 &lt;p&gt;The spectrum explains what the number means. The number tells you when to look.&lt;/p&gt;
+&lt;h2 id="resonance-and-why-tightening-the-belt-does-not-fix-it"&gt;Resonance, and why tightening the belt does not fix it&lt;/h2&gt;
+&lt;p&gt;A drive that shakes is not always a drive with a problem in it. Sometimes the bracket, base frame or guard has a natural frequency that coincides with an excitation the drive produces anyway — and then the structure amplifies a normal vibration into a destructive one.&lt;/p&gt;
+&lt;p&gt;The forcing frequencies on a belt drive are few and calculable:&lt;/p&gt;
+\[
+f_{bp} = \frac{v}{\pi D} \times z
+\]&lt;p&gt;Belt passing frequency, where \(v\) is belt speed in m/s, \(D\) pulley diameter in metres and \(z\) the number of belts. A 100 mm pulley at 15 m/s with four belts excites at 191 Hz. A 120 mm pulley at the same speed excites at 159 Hz.&lt;/p&gt;
+&lt;p&gt;The others are shaft rotational frequency (24.2 Hz at 1,450 rpm) and its harmonics (48.4, 72.6 Hz), and the belt span&amp;rsquo;s own frequency:&lt;/p&gt;
+\[
+f_n = \frac{1}{2L}\sqrt{\frac{T}{m}}
+\]&lt;p&gt;A 1.2 m span under 600 N with a 0.35 kg/m belt sits near 13 Hz — comfortably below shaft frequency, which is why span resonance usually appears as flapping rather than as a hum.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The diagnostic is the peak, not the amplitude.&lt;/strong&gt; Run the drive up and down through its speed range. A resonance has a sharp maximum at one speed and falls away either side, repeatable to a few rpm, and it appears on coast-down as clearly as on run-up. A forcing problem scales with speed and has no peak.&lt;/p&gt;
+&lt;p&gt;If the machine cannot be speed-varied, remove the belt and tap the bracket with a hammer while recording on a phone. A free spectrum app gives the ringing frequency directly. Within 15 per cent of a calculated forcing frequency means resonance is confirmed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The three fixes, in order of cost:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Change the forcing frequency — a different pulley diameter or belt count, if one is due anyway&lt;/li&gt;
+&lt;li&gt;Change the structural frequency — a gusset or a stiffening plate across an open bracket face can move it by 30 per cent for the price of an hour&lt;/li&gt;
+&lt;li&gt;Isolate — rubber pads under the motor feet change the transmission path; a patch, not a fix, and best on light frames&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Raising tension is the fourth option and the wrong one twice over: it moves the belt&amp;rsquo;s own natural frequency toward the next resonance and adds bearing load without touching the structure.&lt;/p&gt;
+&lt;h2 id="why-vibration-breaks-belts-that-look-correctly-tensioned"&gt;Why vibration breaks belts that look correctly tensioned&lt;/h2&gt;
+&lt;p&gt;Vibration is a fatigue mechanism, not just a symptom.&lt;/p&gt;
+&lt;p&gt;At 48 Hz a belt accumulates 4.1 million flex cycles in a day. Each cycle bends the belt at the point where it leaves the groove, and that point is where the cord is least supported. The result is the failure pattern that reads as a tension problem and is not: cords broken at the groove exit with the broken ends frayed &lt;strong&gt;outward&lt;/strong&gt;, cover intact elsewhere.&lt;/p&gt;
+&lt;p&gt;The same vibration loosens fasteners. A motor foot vibrating at 0.5 mm amplitude loses preload within weeks, and the soft foot that follows produces a 1× vibration which adds to the original. The sequence — vibration, loose foot, misalignment, belt failure — is common enough that a shaking drive should have its foundation bolts checked before the belt is touched.&lt;/p&gt;
+&lt;p&gt;Flapping deserves separate mention because it is often mistaken for imbalance. A slack belt on a long span flaps at a few hertz, with large amplitude and no clear higher harmonics. It is largely harmless to the belt but destroys guards and frets the edges. The cure is a shorter free span — an idler or a tensioner — not more tension.&lt;/p&gt;
 &lt;h2 id="related-reading"&gt;Related reading&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
