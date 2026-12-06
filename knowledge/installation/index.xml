@@ -18,22 +18,7 @@
 &lt;p&gt;Related:
 ,
 ,
-.&lt;/p&gt;</description></item><item><title>Measuring pulley groove wear before fitting a new belt</title><link>https://caumert.com/knowledge/installation/pulley-groove-depth-measurement/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/installation/pulley-groove-depth-measurement/</guid><description>&lt;p&gt;Fitting a new belt onto a worn pulley is the classic way to fail a belt in front of the customer. The belt is blamed; the pulley is the cause.&lt;/p&gt;
-&lt;h2 id="two-measurements"&gt;Two measurements&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Groove width at the top&lt;/strong&gt; with a groove gauge or caliper. Wear widens the groove.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Sit height&lt;/strong&gt; — how far the belt sits below the groove edge. A new belt should sit at or slightly above the groove edge, never sunk.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="limits"&gt;Limits&lt;/h2&gt;
-&lt;p&gt;Use the pulley standard as the reference. ISO 4183 and RMA practice both define groove angle and depth tolerance per section. A groove worn beyond the angle tolerance grabs the belt at the bottom and loses grip at the flanks.&lt;/p&gt;
-&lt;h2 id="quick-field-check"&gt;Quick field check&lt;/h2&gt;
-&lt;p&gt;Lay a straight edge across two adjacent grooves. If the belt sits visibly below the line on a new belt, the pulley is worn. If only one groove is worn, the drive is also misaligned or the set was running with a slack belt.&lt;/p&gt;
-&lt;h2 id="action"&gt;Action&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Light wear: clean the grooves, check alignment, fit a matched set.&lt;/li&gt;
-&lt;li&gt;Heavy wear: replace the pulley. Re-machining is possible on large pulleys but rarely cheaper than replacement.&lt;/li&gt;
-&lt;li&gt;Always note the measurement on the service sheet — it is the evidence that protects the warranty claim.&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Setting V-belt tension by deflection</title><link>https://caumert.com/knowledge/installation/v-belt-tension-by-deflection/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/installation/v-belt-tension-by-deflection/</guid><description>&lt;p&gt;Tension is the single largest cause of premature belt failure in the field, ahead of misalignment. Too loose and the belt slips, glazes, and burns. Too tight and the cord is overloaded, the bearing load climbs, and the belt fails where it bends over the small pulley.&lt;/p&gt;
+.&lt;/p&gt;</description></item><item><title>Setting V-belt tension by deflection</title><link>https://caumert.com/knowledge/installation/v-belt-tension-by-deflection/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/installation/v-belt-tension-by-deflection/</guid><description>&lt;p&gt;Tension is the single largest cause of premature belt failure in the field, ahead of misalignment. Too loose and the belt slips, glazes, and burns. Too tight and the cord is overloaded, the bearing load climbs, and the belt fails where it bends over the small pulley.&lt;/p&gt;
 &lt;h2 id="the-deflection-method-step-by-step"&gt;The deflection method, step by step&lt;/h2&gt;
 &lt;ol&gt;
 &lt;li&gt;Fit the belt, rotate the drive two full turns by hand so the belt seats in the grooves.&lt;/li&gt;
@@ -50,6 +35,13 @@
 &lt;li&gt;&lt;strong&gt;Cogged and banded belts.&lt;/strong&gt; They run at slightly different tension; follow the belt maker&amp;rsquo;s table, not a generic rule.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Multi-belt drives.&lt;/strong&gt; Every belt in the set must read within a few percent of the others; a slack belt carries nothing and the rest carry its share.&lt;/li&gt;
 &lt;/ul&gt;
+&lt;h2 id="the-other-accepted-method-frequency"&gt;The other accepted method: frequency&lt;/h2&gt;
+&lt;p&gt;Tap the belt and measure its vibration frequency; tension follows from frequency, span and mass per unit length.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Good:&lt;/strong&gt; repeatable, works well on long spans and high-power drives, and gives a number to log.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Weakness:&lt;/strong&gt; needs the correct mass per length and span, and a quiet moment to take the reading.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;On a long-centre, high-power drive the frequency meter is the better tool. On a short pump drive the deflection check is enough. What matters more than the method is using the maker&amp;rsquo;s target value for that section and span, reading at operating temperature, and recording the number so the next visit is comparable.&lt;/p&gt;
 &lt;h2 id="after-the-first-24-hours"&gt;After the first 24 hours&lt;/h2&gt;
 &lt;p&gt;New belts stretch as the cord seats and the compound cures under heat. Re-check after the first day, and again after the first week. A drive that was right at installation and is slack a week later is usually a worn groove, not a bad belt.&lt;/p&gt;</description></item><item><title>V-belt pulley alignment: offset, angle, runout</title><link>https://caumert.com/knowledge/installation/aligning-pulleys/</link><pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/installation/aligning-pulleys/</guid><description>&lt;p&gt;Two kinds of misalignment matter, and workshops usually check only the first.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;In short:&lt;/strong&gt; check parallel offset with a straight edge and angular error with a cord or laser; offset must stay under about one-tenth of the belt top width and angular error under half a degree. Correct angle first, then offset, then re-check tension. A chirp once per revolution is the usual symptom of angular error, and it is the same sound discussed in
@@ -132,26 +124,7 @@
 &lt;p&gt;A sheave can be aligned and still throw a belt. Dial-indicate the groove face: runout over 0.1 mm shows as a once-per-revolution pulse in tension. A taper bore that was never seated, a key that sits proud, or a shaft that took a hit will all do it, and none of them appear on a straight-edge check.&lt;/p&gt;
 &lt;p&gt;Once the drive is square, the next thing that decides belt life is section fit — a 13 mm belt in a groove cut for 10 mm will wear its edges whatever the alignment. The
 gives the groove width to check against, and
-covers the bend radius that a small sheave imposes.&lt;/p&gt;</description></item><item><title>Setting tension: deflection gauge or frequency meter?</title><link>https://caumert.com/knowledge/installation/tension-by-frequency-vs-deflection/</link><pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/installation/tension-by-frequency-vs-deflection/</guid><description>&lt;p&gt;Every tension argument ends with &amp;ldquo;it felt tight&amp;rdquo;. Two measurement methods remove the feeling, and each has a place.&lt;/p&gt;
-&lt;h2 id="deflection-method"&gt;Deflection method&lt;/h2&gt;
-&lt;p&gt;Press the belt at mid-span with a known force and measure how far it moves. The target deflection is a fraction of the span, usually quoted with the force.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Good: no instrument beyond a ruler and a spring scale, quick on site.&lt;/li&gt;
-&lt;li&gt;Weakness: depends on how hard the operator presses, and hard to repeat on short spans.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="frequency-method"&gt;Frequency method&lt;/h2&gt;
-&lt;p&gt;Tap the belt and measure its vibration frequency; tension follows from frequency, span and mass per unit length.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Good: repeatable, works well on long spans and high-power drives, and gives a number to log.&lt;/li&gt;
-&lt;li&gt;Weakness: needs the correct mass per length and span, and a quiet moment to take the reading.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="the-rules-that-matter-more-than-the-method"&gt;The rules that matter more than the method&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Use the target value from the belt maker for that section and span.&lt;/li&gt;
-&lt;li&gt;Take the reading at operating temperature after a short run-in, or follow the maker&amp;rsquo;s cold-setting rule.&lt;/li&gt;
-&lt;li&gt;Record it. A number on a service sheet is what makes the next visit comparable.&lt;/li&gt;
-&lt;li&gt;Re-check after the first 24–48 hours of running; new belts settle.&lt;/li&gt;
-&lt;/ol&gt;</description></item><item><title>When a pulley groove is worn out</title><link>https://caumert.com/knowledge/installation/pulley-groove-wear/</link><pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/installation/pulley-groove-wear/</guid><description>&lt;p&gt;V-belts drive on their flanks. The groove is the working surface, and it wears faster than most people expect — especially with dust, high speed, or a slight misalignment running for years.&lt;/p&gt;
+covers the bend radius that a small sheave imposes.&lt;/p&gt;</description></item><item><title>When a pulley groove is worn out</title><link>https://caumert.com/knowledge/installation/pulley-groove-wear/</link><pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/installation/pulley-groove-wear/</guid><description>&lt;p&gt;V-belts drive on their flanks. The groove is the working surface, and it wears faster than most people expect — especially with dust, high speed, or a slight misalignment running for years.&lt;/p&gt;
 &lt;h2 id="the-quick-field-test"&gt;The quick field test&lt;/h2&gt;
 &lt;p&gt;Wrap the belt into the groove by hand and look at the crest. On a new, correct pulley the belt sits flush with, or slightly proud of, the top of the groove. As the groove wears wider and deeper, the belt sinks.&lt;/p&gt;
 &lt;ul&gt;
@@ -161,6 +134,8 @@ covers the bend radius that a small sheave imposes.&lt;/p&gt;</description></ite
 &lt;/ul&gt;
 &lt;h2 id="measure-do-not-guess"&gt;Measure, do not guess&lt;/h2&gt;
 &lt;p&gt;A groove gauge, or callipers across the groove at the pitch line, gives the groove width at a known depth. Compare with the nominal top width: SPB 16.3 mm, SPA 12.7 mm, A 13 mm, B 17 mm. Several tenths over nominal means worn.&lt;/p&gt;
+&lt;h2 id="what-the-standard-says"&gt;What the standard says&lt;/h2&gt;
+&lt;p&gt;ISO 4183 and RMA practice define the groove angle and depth tolerance per section. A groove worn beyond the angle tolerance grabs the belt at the bottom instead of the flanks, and that is a grip failure no belt can compensate for.&lt;/p&gt;
 &lt;h2 id="what-usually-causes-it"&gt;What usually causes it&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Misalignment concentrating load on one flank.&lt;/li&gt;
@@ -168,7 +143,14 @@ covers the bend radius that a small sheave imposes.&lt;/p&gt;</description></ite
 &lt;li&gt;Abrasive dust — in a quarry or a feed mill grooves wear visibly in a season.&lt;/li&gt;
 &lt;li&gt;Wrong section fitted once and run anyway: a B belt in an A groove sits too high, slips, and polishes both surfaces.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Replacing belts on a worn pulley is the most common repeat repair we see. The belt gets the blame, the groove gets the order.&lt;/p&gt;</description></item><item><title>Fitting a banded set without damaging it</title><link>https://caumert.com/knowledge/installation/banded-set-fitting-order/</link><pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/installation/banded-set-fitting-order/</guid><description>&lt;p&gt;Banded construction solves load sharing, but it makes fitting less forgiving. The tie band is not designed to be stretched over a pulley edge.&lt;/p&gt;
+&lt;p&gt;Replacing belts on a worn pulley is the most common repeat repair we see. The belt gets the blame, the groove gets the order.&lt;/p&gt;
+&lt;h2 id="what-to-do-about-it"&gt;What to do about it&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Light wear:&lt;/strong&gt; clean the grooves, check alignment, fit a matched set.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Heavy wear:&lt;/strong&gt; replace the pulley. Re-machining is possible on large pulleys but rarely cheaper than replacement.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;One groove worn on a two-groove drive:&lt;/strong&gt; the drive is also misaligned, or the set has been running slack.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Write the measurement on the service sheet. It is the evidence that protects a warranty claim when the belt is blamed three months later.&lt;/p&gt;</description></item><item><title>Fitting a banded set without damaging it</title><link>https://caumert.com/knowledge/installation/banded-set-fitting-order/</link><pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/installation/banded-set-fitting-order/</guid><description>&lt;p&gt;Banded construction solves load sharing, but it makes fitting less forgiving. The tie band is not designed to be stretched over a pulley edge.&lt;/p&gt;
 &lt;h2 id="prepare"&gt;Prepare&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Release the tensioner or move the motor to the minimum centre distance.&lt;/li&gt;
