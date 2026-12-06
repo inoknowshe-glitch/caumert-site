@@ -1238,6 +1238,152 @@ P_{design} = \sum P_{station} \times k_{sim}
 &lt;/li&gt;
 &lt;li&gt;
 &lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Pretension, tension ratio, and the cost of a tight belt</title><link>https://caumert.com/knowledge/selection/pretension-and-tension-ratio/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/pretension-and-tension-ratio/</guid><description>&lt;p&gt;&amp;ldquo;Tight enough that it does not slip&amp;rdquo; is the most common instruction given to a fitter, and it is not an instruction at all. It describes an outcome, not a setting, and the fitter has no way to know whether he has reached it until the machine runs.&lt;/p&gt;
+&lt;p&gt;There is a calculable answer, and once you have it, the argument about how tight a belt should be goes away.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://caumert.com/images/kb/tension-checker.jpg" alt="A spring-loaded belt tension checker, the tool that turns &amp;amp;ldquo;tight enough&amp;amp;rdquo; into a number" width="900" height="900" loading="lazy" decoding="async" data-zoomable&gt;&lt;/p&gt;
+&lt;h2 id="the-two-tensions-and-the-ratio-between-them"&gt;The two tensions, and the ratio between them&lt;/h2&gt;
+&lt;p&gt;A driving belt has a tight side \(T_1\) and a slack side \(T_2\). The difference is the useful work:&lt;/p&gt;
+\[
+T_1 - T_2 = \frac{1000 P}{v}
+\]&lt;p&gt;with \(P\) in kW and \(v\) in m/s, giving newtons.&lt;/p&gt;
+&lt;p&gt;The ratio \(T_1/T_2\) is limited by friction and geometry:&lt;/p&gt;
+\[
+\frac{T_1}{T_2} \le e^{\mu_{eq}\theta}
+\]&lt;p&gt;where \(\theta\) is the arc of contact in radians and \(\mu_{eq} = \mu/\sin(\beta/2)\) for a V-groove.&lt;/p&gt;
+&lt;p&gt;For a 38° groove and \(\mu = 0.15\), \(\mu_{eq} = 0.46\). With a 160° arc (2.79 rad), the limit is \(e^{1.29} = 3.6\).&lt;/p&gt;
+&lt;p&gt;Now a worked case. 15 kW at 12 m/s:&lt;/p&gt;
+\[
+T_1 - T_2 = \frac{1000 \times 15}{12} = 1250\ \mathrm{N}
+\]&lt;p&gt;At the limit ratio of 3.6: \(T_1 = 1715\) N, \(T_2 = 465\) N.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Static pretension&lt;/strong&gt; for a drive at rest, with both spans at equal tension, is approximately the mean:&lt;/p&gt;
+\[
+T_0 \approx \frac{T_1 + T_2}{2} = 1090\ \mathrm{N}
+\]&lt;p&gt;That is the &lt;strong&gt;theoretical minimum&lt;/strong&gt;. In practice it is multiplied by 1.3 to 1.5 to cover:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Load fluctuations above nominal&lt;/li&gt;
+&lt;li&gt;Belt creep and initial elongation in the first 24 hours&lt;/li&gt;
+&lt;li&gt;Temperature and humidity effects on the cord&lt;/li&gt;
+&lt;li&gt;The fact that measured tension is never exact&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;So the setting is &lt;strong&gt;1420 to 1640 N&lt;/strong&gt;, and 1500 N is a reasonable target.&lt;/p&gt;
+&lt;h2 id="what-changes-the-number"&gt;What changes the number&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Arc of contact.&lt;/strong&gt; A drive at 120° contact has a lower ratio limit — \(e^{0.46 \times 2.09} = 2.6\) — so \(T_1\) and \(T_2\) spread further apart, and the mean rises. Reduced contact does not just reduce capacity; it increases the pretension needed for the same load.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Speed.&lt;/strong&gt; Higher speed means lower force for the same power. A 15 kW drive at 25 m/s needs only 600 N of effective pull, less than half. This is why high-speed drives can run relatively slack.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Belt section.&lt;/strong&gt; Larger sections carry more load per unit of tension, so a single B belt at 1500 N may replace two A belts at 1500 N each. The reason to choose the larger section is often tension, not capacity.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Number of belts.&lt;/strong&gt; Total tension divides across the belts only if they are matched and the grooves are even. Five belts at 1500 N each is 7500 N on the shaft; five belts at 1500 N where one carries 2500 N is a shaft load of 7500 N with one belt failing early.&lt;/p&gt;
+&lt;h2 id="the-cost-of-over-tensioning"&gt;The cost of over-tensioning&lt;/h2&gt;
+&lt;p&gt;Shaft and bearing load from a belt drive:&lt;/p&gt;
+\[
+F_{shaft} \approx 2 T_0 \cos\left(\frac{180° - \theta}{2}\right)
+\]&lt;p&gt;For a two-pulley drive with 160° contact, the factor is about 1.97, so shaft load ≈ \(2 T_0\).&lt;/p&gt;
+&lt;p&gt;Bearing life follows the cube law:&lt;/p&gt;
+\[
+L_{10} = \left(\frac{C}{P}\right)^3
+\]&lt;p&gt;So a 25 per cent increase in belt tension — from 1500 N to 1875 N — increases the bearing load by 25 per cent and reduces \(L_{10}\) to:&lt;/p&gt;
+\[
+\left(\frac{1}{1.25}\right)^3 = 0.51
+\]&lt;p&gt;&lt;strong&gt;Half the bearing life, for a tension increase that gains nothing.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;That is the trade that gets made every time someone tightens a belt &amp;ldquo;to be safe&amp;rdquo;. The belt does not last longer — beyond the point where slip is eliminated, additional tension adds no life at all, and in fact accelerates cord fatigue and pulley wear. The bearing pays for it.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Pretension vs. minimum&lt;/th&gt;
+&lt;th&gt;Slip risk&lt;/th&gt;
+&lt;th&gt;Bearing life&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;0.9×&lt;/td&gt;
+&lt;td&gt;High&lt;/td&gt;
+&lt;td&gt;1.37×&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1.0×&lt;/td&gt;
+&lt;td&gt;Marginal&lt;/td&gt;
+&lt;td&gt;1.00×&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1.3×&lt;/td&gt;
+&lt;td&gt;Low&lt;/td&gt;
+&lt;td&gt;0.46×&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1.5×&lt;/td&gt;
+&lt;td&gt;Very low&lt;/td&gt;
+&lt;td&gt;0.30×&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2.0×&lt;/td&gt;
+&lt;td&gt;None&lt;/td&gt;
+&lt;td&gt;0.13×&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;The 1.3× row is where most drives should sit. The 2.0× row is where many actually sit, because nobody measured.&lt;/p&gt;
+&lt;h2 id="the-first-day-effect-nobody-accounts-for"&gt;The first-day effect nobody accounts for&lt;/h2&gt;
+&lt;p&gt;New V-belts elongate. The cord settles, the compound relaxes, and the belt is measurably longer after 24 hours of running than when fitted.&lt;/p&gt;
+&lt;p&gt;Typical loss: &lt;strong&gt;1 to 2 per cent of belt length&lt;/strong&gt;, which on a 2000 mm belt is 20 to 40 mm — enough to drop tension by 20 to 30 per cent.&lt;/p&gt;
+&lt;p&gt;This is why the rule exists: &lt;strong&gt;set tension, run 24 hours, re-set tension.&lt;/strong&gt; A drive that is set once and never re-checked is running at 70–80 per cent of its intended tension by the second week, which is where the slip complaints come from.&lt;/p&gt;
+&lt;p&gt;The second re-check, at one month, catches the smaller remaining drift. After that, tension is stable until wear intervenes.&lt;/p&gt;
+&lt;h2 id="measuring-it-in-the-field"&gt;Measuring it in the field&lt;/h2&gt;
+&lt;p&gt;Three methods, in increasing order of accuracy and cost:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Deflection.&lt;/strong&gt; Press the belt at mid-span with a known force and measure how far it moves. Target deflection is typically 1.6 per cent of span length per 100 N of applied force for classical sections, with the exact figure from the belt maker&amp;rsquo;s table. Cheap, repeatable to about ±15 per cent, entirely adequate for most plant work.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Spring gauge.&lt;/strong&gt; A calibrated spring tool with a scale reading directly in newtons. Same principle as deflection but removes the force-guessing. The tool in the photograph above is this type.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vibration frequency.&lt;/strong&gt; Pluck the belt and measure its natural frequency:&lt;/p&gt;
+\[
+T = 4 m L^2 f^2
+\]&lt;p&gt;where \(m\) is mass per unit length (kg/m), \(L\) span (m), \(f\) frequency (Hz). Accurate to a few per cent, independent of access, and works on drives where a deflection gauge cannot reach. It is the only method that gives a true tension reading rather than an inferred one.&lt;/p&gt;
+&lt;p&gt;For a 0.17 kg/m belt over a 0.9 m span at 42 Hz: \(T = 4 \times 0.17 \times 0.81 \times 1764 \approx 970\) N.&lt;/p&gt;
+&lt;h2 id="synchronous-belts-are-different"&gt;Synchronous belts are different&lt;/h2&gt;
+&lt;p&gt;A timing belt does not need friction, so it does not need pretension to transmit load. It needs &lt;strong&gt;just enough to keep the teeth engaged&lt;/strong&gt; and to prevent tooth jump under shock.&lt;/p&gt;
+&lt;p&gt;Typical values are 20 to 40 per cent of what a V-belt of the same capacity would need. Over-tensioning a timing belt is worse than under-tensioning it, because the tensile member has no slip relief: excess tension goes straight into cord fatigue and into bearing load.&lt;/p&gt;
+&lt;p&gt;The same vibration method applies, and it is the standard way to set timing belt tension on machines where the maker specifies a frequency.&lt;/p&gt;
+&lt;h2 id="what-to-write-on-the-machine"&gt;What to write on the machine&lt;/h2&gt;
+&lt;p&gt;The useful artefact is a small plate on the guard:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Belt designation&lt;/li&gt;
+&lt;li&gt;Number of belts&lt;/li&gt;
+&lt;li&gt;Target static tension in newtons&lt;/li&gt;
+&lt;li&gt;Deflection target in mm at a stated force&lt;/li&gt;
+&lt;li&gt;Re-check interval&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Whoever changes the belts next has a number instead of an adjective. That single plate prevents most of the over-tensioning that happens in plants, because it removes the judgement call that fitters make conservatively and expensively.&lt;/p&gt;
+&lt;h2 id="what-a-set-of-five-belts-actually-shares"&gt;What a set of five belts actually shares&lt;/h2&gt;
+&lt;p&gt;A five-belt drive is designed on the assumption that each belt carries 20 per cent. It never does.&lt;/p&gt;
+&lt;p&gt;Tension differences within a set come from three sources: belt length tolerance (typically ±0.3 per cent within a matched set, more if unmatched), groove diameter variation, and how the fitter tightened each belt.&lt;/p&gt;
+&lt;p&gt;The load sharing that results is not linear. A belt tensioned 15 per cent above the average carries roughly 25 to 30 per cent of the total load — and because tension is set by the tightest belt when the drive is adjusted as a unit, one over-tight belt can leave the other four under-tensioned and slipping.&lt;/p&gt;
+&lt;p&gt;The practical rules:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Replace as a complete set.&lt;/strong&gt; A new belt beside four used ones carries most of the load and fails in weeks.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Match by length, and verify.&lt;/strong&gt; &amp;ldquo;Matched set&amp;rdquo; on an invoice is a claim; measuring is evidence.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tighten each groove position individually&lt;/strong&gt; where the design allows it, rather than adjusting the motor base once and assuming all five are equal.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A useful field check: run the drive for ten minutes, stop it, and feel all five belts. The hot one is carrying the load. If it is more than 15 °C above the others, the set is not sharing.&lt;/p&gt;
+&lt;h2 id="tension-and-efficiency-there-is-an-optimum-and-it-is-not-tight"&gt;Tension and efficiency: there is an optimum, and it is not tight&lt;/h2&gt;
+&lt;p&gt;Two loss mechanisms pull in opposite directions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Slip loss&lt;/strong&gt; rises as tension falls. A belt slipping at 2 per cent on a 45 kW drive dissipates about 0.9 kW as heat at the contact.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bearing and bending loss&lt;/strong&gt; rises as tension rises. Bearing friction power is roughly proportional to shaft load, and shaft load is roughly proportional to pretension.&lt;/p&gt;
+&lt;p&gt;Plot the sum and there is a minimum, usually somewhere around 1.2 to 1.4 times the minimum tension required to avoid slip — which is a pleasing coincidence with the recommended setting.&lt;/p&gt;
+&lt;p&gt;Over-tensioning by 50 per cent typically costs 0.5 to 1.5 per cent of transmitted power in bearing friction and bending hysteresis, and generates heat in the belt that shortens its life. Under-tensioning by 20 per cent typically costs 2 to 4 per cent in slip. &lt;strong&gt;The penalty for loose is steeper than the penalty for tight — but neither is free, and the optimum is narrow.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="why-just-a-bit-tighter-is-the-most-expensive-sentence-in-maintenance"&gt;Why &amp;ldquo;just a bit tighter&amp;rdquo; is the most expensive sentence in maintenance&lt;/h2&gt;
+&lt;p&gt;The fitter who tightens a belt extra has no way to know he has halved the bearing life. The bearing fails eight months later, in a different component, attributed to bearing quality.&lt;/p&gt;
+&lt;p&gt;The chain is: belt tension → shaft load → bearing load → \(L_{10}\). Every step is calculable, and none of them is measured in the field.&lt;/p&gt;
+&lt;p&gt;A tension gauge costs less than one bearing. The arithmetic in the table earlier in this article is the argument for buying one: a 25 per cent over-tension costs half the bearing life and gains nothing at all, because a belt at 1.3× minimum tension does not slip.&lt;/p&gt;
+&lt;h2 id="related-reading"&gt;Related reading&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Selecting belts for pulsating loads</title><link>https://caumert.com/knowledge/selection/belts-for-pulsating-loads/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate><guid>https://caumert.com/knowledge/selection/belts-for-pulsating-loads/</guid><description>&lt;p&gt;A drive plate says 30 kW. The motor is 30 kW. The belts are selected for 30 kW. The belts fail every four months, and every failure is in the same place — the tight side, at the point where the belt leaves the small pulley.&lt;/p&gt;
 &lt;p&gt;The drive is not transmitting 30 kW. It is transmitting 90 kW for a fifth of every revolution, and nothing in the selection was told about it.&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://caumert.com/images/kb/crusher-pulse-load.jpg" alt="A primary jaw crusher with its heavy flywheel and belt drive, mounted on a structural frame in a quarry" width="900" height="506" loading="lazy" decoding="async" data-zoomable&gt;&lt;/p&gt;
