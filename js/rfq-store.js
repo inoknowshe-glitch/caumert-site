@@ -33,6 +33,8 @@
     if (!a.length) { pill.classList.remove('is-on'); if (drawer) drawer.classList.remove('is-on'); return; }
     pill.classList.add('is-on');
     pill.querySelector('.cm-ql-n').textContent = a.length;
+    var w = pill.querySelector('.cm-ql-word');
+    if (w) w.textContent = a.length === 1 ? 'line' : 'lines';
     pill.querySelector('.cm-ql-sub').textContent = total(a) + ' pcs';
     if (drawer && drawer.classList.contains('is-on')) list(a);
   }
@@ -42,7 +44,7 @@
     pill.type = 'button';
     pill.className = 'cm-ql';
     pill.innerHTML = '<span class="cm-ql-ico">▤</span><span class="cm-ql-txt"><b>Quote list</b>' +
-      '<i><span class="cm-ql-n">0</span> lines · <span class="cm-ql-sub">0 pcs</span></i></span><span class="cm-ql-go">→</span>';
+      '<i><span class="cm-ql-n">0</span> <span class="cm-ql-word">lines</span> · <span class="cm-ql-sub">0 pcs</span></i></span><span class="cm-ql-go">→</span>';
     pill.addEventListener('click', function () { openDrawer(); });
     document.body.appendChild(pill);
   }
