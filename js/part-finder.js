@@ -6,7 +6,11 @@
   var COUNT = document.getElementById('pfCount');
   var INDEX = null, HAY = [];
 
-  function norm(s){ return (s||'').toUpperCase().replace(/[\s\u3000]/g,'').replace(/×/g,'X'); }
+  function norm(s){
+    return String(s||'').toUpperCase()
+      .replace(/×/g,'X')
+      .replace(/[^0-9A-Z\u4e00-\u9fff]+/g,'');
+  }
 
   function clip(s, n){
     s = String(s||'').replace(/\[([^\]]*)\]\([^)]*\)/g,'$1').replace(/[*`]/g,'').replace(/\s+/g,' ').trim();
@@ -205,7 +209,6 @@
     hits.forEach(function(h){ if (h[1].k === 'model' && h[1].c) modelKeys[norm(h[1].c)] = 1; });
     hits = hits.filter(function(h){
       var x = h[1];
-      if (x.k === 'model' && specModel && x.c && norm(x.c) === norm(p.title)) return false;
       if (x.k !== 'product' || !x.t) return true;
       var nt = norm(x.t);
       for (var k in modelKeys) { if (nt.indexOf(k) === 0) return false; }
@@ -252,7 +255,8 @@
 
     var html = '';
     if (noRows && specOn) {
-      html += '<div class="cm-res-none">'+ PF_I18N.noneSpec + ' <a href="'+PF_I18N.resultLink+'">'+PF_I18N.contact+'</a></div>';
+      html += '<div class="cm-res-none">'+ PF_I18N.noneSpec + ' <a href="'+PF_I18N.resultLink+'">'+PF_I18N.contact+'</a>'
+        + '<a class="cm-res-rfq-btn" href="'+PF_I18N.rfq+'">'+PF_I18N.emptyCta+' →</a></div>';
     }
     var SUG = document.getElementById('pfSuggest');
     var HEAD = document.getElementById('pfEmptyHead');
@@ -265,10 +269,10 @@
         if (z.k === 'spec' && z.c && norm(raw).indexOf(norm(z.c)) === 0) { secHint = '<a class="cm-none-a" href="'+z.u+'">'+z.c+' — '+PF_I18N.kSpec+'</a>'; break; }
       }
       HEAD.textContent = PF_I18N.noneHead;
-      SUG.innerHTML = secHint
+      SUG.innerHTML = '<a class="cm-empty-rfq" href="'+PF_I18N.rfq+'">'+PF_I18N.emptyCta+' <span>→</span></a>'
+        + secHint
         + '<a class="cm-none-a" href="'+PF_I18N.sectionsLink+'">'+PF_I18N.sectionsLabel+'</a>'
-        + '<a class="cm-none-a" href="'+PF_I18N.partsLink+'">'+PF_I18N.partsLabel+'</a>'
-        + '<a class="cm-none-a" href="'+PF_I18N.rfq+'">'+PF_I18N.rfqLine+'</a>';
+        + '<a class="cm-none-a" href="'+PF_I18N.partsLink+'">'+PF_I18N.partsLabel+'</a>';
     }
 
     if (hits.length) {
