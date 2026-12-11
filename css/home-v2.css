@@ -132,26 +132,39 @@ body.v2-home{overflow-x:hidden;}
 .v2-pano-lock{overflow:hidden}
 .v2-pano-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(3,14,16,.93);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .v2-pano-modal.is-open{display:flex}
-.v2-pano-dialog{width:min(1180px,94vw);height:min(760px,86vh);display:flex;flex-direction:column;background:#081416;border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden}
+.v2-pano-dialog{position:relative;width:min(1180px,94vw);height:min(760px,86vh);display:flex;flex-direction:column;background:#081416;border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden}
 .v2-pano-bar{flex:0 0 56px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid rgba(255,255,255,.12);color:#fff;background:#0B1B1E}
 .v2-pano-title{display:flex;align-items:baseline;gap:14px;min-width:0}
 .v2-pano-title b{font-size:15px;letter-spacing:.04em}
 .v2-pano-title span{font-size:11px;color:rgba(255,255,255,.55);letter-spacing:.06em}
+.v2-pano-hint-m{display:none}
 .v2-pano-close{width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.26);background:transparent;color:#fff;font-size:24px;line-height:1;cursor:pointer}
 .v2-pano-close:hover{background:rgba(255,255,255,.12)}
 .v2-pano-canvas{position:relative;flex:1;min-height:0;background:#071214 url('/media/home-v2/factory-panorama.jpg') center/cover no-repeat}
 .v2-pano-canvas .pnlm-about-msg{display:none!important}
 .v2-pano-canvas .pnlm-container{background:#071214}
+.v2-pano-fallback{position:absolute;left:0;right:0;top:56px;bottom:30px;z-index:5;overflow:hidden;background:#071214}
+.v2-pano-fallback[hidden]{display:none}
+.v2-pano-flat{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab;background:#071214}
+.v2-pano-flat:active{cursor:grabbing}
+.v2-pano-flat img{position:absolute;left:0;top:0;height:100%;width:auto;max-width:none;pointer-events:none;user-select:none;-webkit-user-drag:none;will-change:transform}
+.v2-pano-flat-tip{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);padding:8px 12px;background:rgba(3,14,16,.78);border:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.78);font-size:11px;letter-spacing:.04em;white-space:nowrap;pointer-events:none}
+.v2-pano-modal.is-flat .v2-pano-hint-d,.v2-pano-modal.is-flat .v2-pano-foot-d{display:none!important}
+.v2-pano-modal.is-flat .v2-pano-hint-m,.v2-pano-modal.is-flat .v2-pano-foot-m{display:inline!important}
 .v2-pano-foot{flex:0 0 30px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;color:rgba(255,255,255,.42);font-size:10px;letter-spacing:.04em;background:#0B1B1E;border-top:1px solid rgba(255,255,255,.08)}
+.v2-pano-foot-m{display:none}
 @media (max-width:640px){
   .v2-pano-modal{padding:0}
   .v2-pano-dialog{width:100vw;height:100vh;height:100dvh;max-height:none;border:0}
   .v2-pano-bar{flex-basis:52px;padding:0 13px}
-  .v2-pano-title{display:flex;align-items:center;gap:8px;min-width:0}
+  .v2-pano-title{display:flex;align-items:center;gap:7px;min-width:0}
   .v2-pano-title b{font-size:13px}
-  .v2-pano-title span{display:none}
+  .v2-pano-title .v2-pano-hint-d{display:none}
+  .v2-pano-title .v2-pano-hint-m{display:inline;font-size:9px;letter-spacing:.03em}
+  .v2-pano-fallback{top:52px}
   .v2-pano-foot{padding:0 13px}
-  .v2-pano-foot span:last-child{display:none}
+  .v2-pano-foot-d{display:none}
+  .v2-pano-foot-m{display:inline}
 }
 
 
