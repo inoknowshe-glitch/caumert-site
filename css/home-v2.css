@@ -85,3 +85,21 @@ body.v2-home{overflow-x:hidden;}
   .v2-section-head>div{padding-right:96px}
   .v2-viewall{position:absolute;right:0;top:1px}
 }
+
+@media (min-width:641px){
+  .v2-arrow{top:-48px;left:auto;right:92px;width:30px;height:30px;transform:none;font-size:18px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 8px rgba(2,58,66,.06)}
+  .v2-left{right:128px}
+}
+@media (max-width:640px){
+  .v2-arrow{display:none}
+}
+
+@media (min-width:641px){
+  .v2-arrow.v2-left{left:auto;right:128px}
+  .v2-arrow.v2-right{right:92px;left:auto}
+}
+
+@media (min-width:641px){
+  .v2-arrow.v2-left{right:168px}
+  .v2-arrow.v2-right{right:132px}
+}
