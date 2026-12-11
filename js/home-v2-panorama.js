@@ -32,7 +32,7 @@
         hfov: 104,
         minHfov: 45,
         maxHfov: 120,
-        pitch: -22,
+        pitch: -8,
         yaw: 90,
         backgroundColor: [8, 18, 20]
       });
@@ -75,6 +75,7 @@
     if (event.key === 'Escape' && !modal.hidden) close();
   });
 })();
+
 
 
 
