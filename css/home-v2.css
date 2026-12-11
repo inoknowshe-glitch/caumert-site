@@ -39,3 +39,49 @@ body.v2-home{overflow-x:hidden;}
 .v2-page a.v2-cta-btn{color:var(--teal);}
 .v2-page a.v2-cta-btn:hover{color:var(--teal2);}
 .v2-contact .v2-ico{font-size:10px;letter-spacing:.08em;}
+/* Compact section rhythm, remove the slash marker, and make carousels usable */
+.v2-hero{margin-top:18px}
+.v2-section{padding:46px 0 0}
+.v2-section-head{margin-bottom:18px}
+.v2-section-title{gap:0}
+.v2-section-title:before{display:none}
+.v2-section-sub{margin:5px 0 0}
+.v2-divider{margin-top:34px}
+.v2-dots{padding-top:14px}
+.v2-factory-section{padding:42px 0 0}
+.v2-pack-section{padding-top:44px}
+.v2-pack-note{margin-left:0}
+.v2-news-section{padding:44px 0 50px}
+.v2-carousel{
+  overflow-x:auto;
+  overflow-y:hidden;
+  scroll-behavior:auto;
+  scrollbar-width:none;
+  -ms-overflow-style:none;
+  touch-action:pan-x;
+  overscroll-behavior-x:contain;
+}
+.v2-carousel::-webkit-scrollbar{display:none}
+@media (min-width:641px){
+  .v2-carousel{
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22px,#000 calc(100% - 22px),transparent 100%);
+    mask-image:linear-gradient(90deg,transparent 0,#000 22px,#000 calc(100% - 22px),transparent 100%);
+  }
+}
+@media (max-width:640px){
+  .v2-hero{margin-top:14px}
+  .v2-section{padding-top:30px}
+  .v2-section-head{margin-bottom:12px}
+  .v2-section-sub{margin-top:3px}
+  .v2-dots{padding-top:10px}
+  .v2-factory-section{padding-top:30px}
+  .v2-pack-section{padding-top:32px}
+  .v2-news-section{padding:32px 0 36px}
+}
+
+
+@media (max-width:640px){
+  .v2-section-head{display:block;position:relative}
+  .v2-section-head>div{padding-right:96px}
+  .v2-viewall{position:absolute;right:0;top:1px}
+}
