@@ -22,7 +22,7 @@
     if (!viewer) {
       viewer = window.pannellum.viewer(canvasId, {
         type: 'equirectangular',
-        panorama: '/media/home-v2/factory-360.jpg?v=2',
+        panorama: '/media/home-v2/factory-360.webp?v=2',
         autoLoad: true,
         autoRotate: -1.2,
         showControls: true,
@@ -75,6 +75,7 @@
     if (event.key === 'Escape' && !modal.hidden) close();
   });
 })();
+
 
 
 
