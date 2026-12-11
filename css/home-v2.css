@@ -108,3 +108,49 @@ body.v2-home{overflow-x:hidden;}
 .v2-panorama img{transition:transform .5s ease}
 .v2-panorama:hover img{transform:scale(1.015)}
 .v2-panorama:hover .v2-panorama-badge{background:var(--teal);border-color:#fff}
+/* Tighter vertical rhythm */
+.v2-hero{margin-top:16px}
+.v2-section{padding:38px 0 0}
+.v2-section-head{margin-bottom:16px}
+.v2-divider{margin-top:28px}
+.v2-dots{padding-top:12px}
+.v2-factory-section{padding:34px 0 0}
+.v2-pack-section{padding-top:36px}
+.v2-news-section{padding:36px 0 42px}
+@media (max-width:640px){
+  .v2-hero{margin-top:12px}
+  .v2-section{padding-top:24px}
+  .v2-section-head{margin-bottom:10px}
+  .v2-divider{margin-top:20px}
+  .v2-dots{padding-top:9px}
+  .v2-factory-section{padding-top:24px}
+  .v2-pack-section{padding-top:26px}
+  .v2-news-section{padding:26px 0 30px}
+}
+
+/* 3D panorama modal */
+.v2-pano-lock{overflow:hidden}
+.v2-pano-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(3,14,16,.93);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.v2-pano-modal.is-open{display:flex}
+.v2-pano-dialog{width:min(1180px,94vw);height:min(760px,86vh);display:flex;flex-direction:column;background:#081416;border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden}
+.v2-pano-bar{flex:0 0 56px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid rgba(255,255,255,.12);color:#fff;background:#0B1B1E}
+.v2-pano-title{display:flex;align-items:baseline;gap:14px;min-width:0}
+.v2-pano-title b{font-size:15px;letter-spacing:.04em}
+.v2-pano-title span{font-size:11px;color:rgba(255,255,255,.55);letter-spacing:.06em}
+.v2-pano-close{width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.26);background:transparent;color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.v2-pano-close:hover{background:rgba(255,255,255,.12)}
+.v2-pano-canvas{position:relative;flex:1;min-height:0;background:#071214 url('/media/home-v2/factory-panorama.jpg') center/cover no-repeat}
+.v2-pano-canvas .pnlm-about-msg{display:none!important}
+.v2-pano-canvas .pnlm-container{background:#071214}
+.v2-pano-foot{flex:0 0 30px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;color:rgba(255,255,255,.42);font-size:10px;letter-spacing:.04em;background:#0B1B1E;border-top:1px solid rgba(255,255,255,.08)}
+@media (max-width:640px){
+  .v2-pano-modal{padding:0}
+  .v2-pano-dialog{width:100vw;height:100vh;height:100dvh;max-height:none;border:0}
+  .v2-pano-bar{flex-basis:52px;padding:0 13px}
+  .v2-pano-title{display:flex;align-items:center;gap:8px;min-width:0}
+  .v2-pano-title b{font-size:13px}
+  .v2-pano-title span{display:none}
+  .v2-pano-foot{padding:0 13px}
+  .v2-pano-foot span:last-child{display:none}
+}
+
