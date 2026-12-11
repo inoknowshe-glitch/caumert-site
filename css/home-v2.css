@@ -103,3 +103,8 @@ body.v2-home{overflow-x:hidden;}
   .v2-arrow.v2-left{right:168px}
   .v2-arrow.v2-right{right:132px}
 }
+
+.v2-panorama{display:block;color:inherit;cursor:pointer}
+.v2-panorama img{transition:transform .5s ease}
+.v2-panorama:hover img{transform:scale(1.015)}
+.v2-panorama:hover .v2-panorama-badge{background:var(--teal);border-color:#fff}
