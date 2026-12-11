@@ -424,6 +424,8 @@ html { scroll-behavior: smooth; }
   line-height: 1.2;
   letter-spacing: .01em;
 }
+
+.hf-cta-br { display: none; }
 .hf-cta-sub {
   margin-top: 8px;
   color: #D5E2E0;
@@ -698,6 +700,7 @@ html { scroll-behavior: smooth; }
   .hf-cta { margin-top: 60px; }
   .hf-cta .hf-wrap { flex-direction: column; align-items: flex-start; gap: 24px; padding: 36px 0; }
   .hf-cta-title { font-size: 22px; }
+  .hf-cta-br { display: block; }
   .hf-cta-sub { font-size: 13px; }
   .hf-cta-actions { width: 100%; }
   .hf-btn { flex: 1; padding: 0 14px; }
