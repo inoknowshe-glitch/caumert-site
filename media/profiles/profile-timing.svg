@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t d">
+  <title id="t">Timing belt cross-section schematic</title>
+  <desc id="d">A timing belt section with a flat back and eight rounded teeth on the inner face. Schematic only, not to scale.</desc>
+  <rect width="400" height="300" fill="#F7F8F7"/>
+  <path d="M106 92 H294 L288 188 H112 Z" fill="#1F2A2E"/>
+  <g fill="#1F2A2E">
+    <path d="M118 184 H136 L134 207 Q127 214 120 207 Z"/>
+    <path d="M140 184 H158 L156 207 Q149 214 142 207 Z"/>
+    <path d="M162 184 H180 L178 207 Q171 214 164 207 Z"/>
+    <path d="M184 184 H202 L200 207 Q193 214 186 207 Z"/>
+    <path d="M206 184 H224 L222 207 Q215 214 208 207 Z"/>
+    <path d="M228 184 H246 L244 207 Q237 214 230 207 Z"/>
+    <path d="M250 184 H268 L266 207 Q259 214 252 207 Z"/>
+    <path d="M272 184 H290 L288 207 Q281 214 274 207 Z"/>
+  </g>
+  <path d="M120 146 H280" stroke="#D66E37" stroke-width="2.4"/>
+  <text x="20" y="284" fill="#66747A" font-family="IBM Plex Mono, monospace" font-size="8" letter-spacing=".12em">SCHEMATIC · NOT TO SCALE</text>
+</svg>

@@ -250,8 +250,10 @@
     var noRows = top.length === 0;
 
     EMPTY.hidden = top.length > 0 || specOn;
-    if (hits.length) COUNT.textContent = (PF_STATE.type === 'all' ? hits.length : visible.length + ' / ' + hits.length) + '';
-    else COUNT.textContent = '';
+    if (hits.length) {
+      var shown = (PF_STATE.type === 'all' ? hits.length : visible.length + ' / ' + hits.length);
+      COUNT.textContent = P_ISZH ? '共 ' + shown : shown + ' results';
+    } else COUNT.textContent = '';
 
     var html = '';
     if (noRows && specOn) {
@@ -270,6 +272,7 @@
       }
       HEAD.textContent = PF_I18N.noneHead;
       SUG.innerHTML = '<a class="cm-empty-rfq" href="'+PF_I18N.rfq+'">'+PF_I18N.emptyCta+' <span>→</span></a>'
+        + '<a class="cm-none-a is-photo" href="'+PF_I18N.resultLink+'">'+PF_I18N.photo+' <span>→</span></a>'
         + secHint
         + '<a class="cm-none-a" href="'+PF_I18N.sectionsLink+'">'+PF_I18N.sectionsLabel+'</a>'
         + '<a class="cm-none-a" href="'+PF_I18N.partsLink+'">'+PF_I18N.partsLabel+'</a>';

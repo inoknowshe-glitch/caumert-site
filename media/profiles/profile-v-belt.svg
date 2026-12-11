@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t d">
+  <title id="t">V-belt cross-section schematic</title>
+  <desc id="d">A trapezoidal V-belt section with a tension-cord line running parallel to the top edge. Schematic only, not to scale.</desc>
+  <rect width="400" height="300" fill="#F7F8F7"/>
+  <path d="M116 86 H284 L252 214 H148 Z" fill="#1F2A2E"/>
+  <path d="M127 118 H273" stroke="#D66E37" stroke-width="2.4"/>
+  <text x="20" y="284" fill="#66747A" font-family="IBM Plex Mono, monospace" font-size="8" letter-spacing=".12em">SCHEMATIC · NOT TO SCALE</text>
+</svg>

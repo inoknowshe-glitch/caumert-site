@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t d">
+  <title id="t">Poly-V belt cross-section schematic</title>
+  <desc id="d">A flat-backed belt with six longitudinal ribs on the working face. Schematic only, not to scale.</desc>
+  <rect width="400" height="300" fill="#F7F8F7"/>
+  <rect x="88" y="96" width="224" height="40" fill="#1F2A2E"/>
+  <g fill="#1F2A2E">
+    <path d="M96 134 H122 L117 176 H101 Z"/>
+    <path d="M130 134 H156 L151 176 H135 Z"/>
+    <path d="M164 134 H190 L185 176 H169 Z"/>
+    <path d="M198 134 H224 L219 176 H203 Z"/>
+    <path d="M232 134 H258 L253 176 H237 Z"/>
+    <path d="M266 134 H292 L287 176 H271 Z"/>
+  </g>
+  <path d="M96 112 H304" stroke="#D66E37" stroke-width="2.4"/>
+  <text x="20" y="284" fill="#66747A" font-family="IBM Plex Mono, monospace" font-size="8" letter-spacing=".12em">SCHEMATIC · NOT TO SCALE</text>
+</svg>

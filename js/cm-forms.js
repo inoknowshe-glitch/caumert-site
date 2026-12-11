@@ -1,7 +1,8 @@
 /* S27 · shared front-end validation for the RFQ and contact forms.
    - blocks empty required fields before the network call
    - focuses the first error and prints one inline message per field
-   - adds a honeypot + fill-time trap (the real backstop remains formsubmit.co)
+   - adds a honeypot + fill-time trap; delivery itself is handled by the
+     page's relay and local mail-client fallback
 */
 (function () {
   'use strict';

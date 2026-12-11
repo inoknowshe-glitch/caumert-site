@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t d">
+  <title id="t">Industrial variable-speed belt cross-section schematic</title>
+  <desc id="d">A wide trapezoidal variable-speed belt section with a tension-cord line. This is the industrial wide-V branch, not a powersports CVT belt. Schematic only, not to scale.</desc>
+  <rect width="400" height="300" fill="#F7F8F7"/>
+  <path d="M96 78 H304 L240 222 H160 Z" fill="#1F2A2E"/>
+  <path d="M106 116 H294" stroke="#D66E37" stroke-width="2.4"/>
+  <text x="20" y="284" fill="#66747A" font-family="IBM Plex Mono, monospace" font-size="8" letter-spacing=".12em">SCHEMATIC · NOT TO SCALE</text>
+</svg>
