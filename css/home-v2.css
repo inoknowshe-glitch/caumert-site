@@ -143,6 +143,8 @@ body.v2-home{overflow-x:hidden;}
 .v2-pano-canvas{position:relative;flex:1;min-height:0;background:#071214 url('/media/home-v2/factory-panorama.jpg') center/cover no-repeat}
 .v2-pano-canvas .pnlm-about-msg{display:none!important}
 .v2-pano-canvas .pnlm-container{background:#071214}
+.v2-pano-canvas.pnlm-container{background:#071214}
+.v2-pano-canvas .pnlm-load-box{background:rgba(7,18,20,.90);border:1px solid rgba(255,255,255,.16);border-radius:0}
 .v2-pano-fallback{position:absolute;left:0;right:0;top:56px;bottom:30px;z-index:5;overflow:hidden;background:#071214}
 .v2-pano-fallback[hidden]{display:none}
 .v2-pano-flat{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab;background:#071214}
