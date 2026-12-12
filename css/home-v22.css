@@ -286,13 +286,24 @@ body.hv-lock { overflow: hidden; }
   background: linear-gradient(90deg, rgba(8, 18, 17, .26) 0%, rgba(8, 18, 17, 0) 42%), linear-gradient(0deg, rgba(8, 18, 17, .28) 0%, rgba(8, 18, 17, 0) 42%);
 }
 
-/* full-bleed single image hero on desktop; mobile keeps its editorial card */
+/* full-width single image hero on desktop; height follows the image */
 @media (min-width: 768px) {
   .hv-hero {
-    grid-template-columns: minmax(0, 1fr);
-    aspect-ratio: 1708 / 921;
+    display: block;
+    width: 100%;
+    max-width: none;
+    aspect-ratio: auto;
   }
   .hv-hero-copy { display: none; }
+  .hv-hero-media { width: 100%; aspect-ratio: auto; }
+  .hv-hero-media picture { height: auto; }
+  .hv-hero-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+  }
   .hv-hero-media::after { display: none; }
 }
 
