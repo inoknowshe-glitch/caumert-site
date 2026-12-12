@@ -975,6 +975,7 @@ body.hv-lock { overflow: hidden; }
   }
   .hv-rail-action { width: 42px; height: 42px; min-height: 42px; }
   .hv-rail-action small { display: none; }
+  .hv-rail.is-dormant { opacity: 0; pointer-events: none; }
   .hv-backtop { right: 16px; bottom: 70px; }
 }
 

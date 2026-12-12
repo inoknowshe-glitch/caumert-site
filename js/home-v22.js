@@ -199,6 +199,18 @@
     }, 180);
   });
 
+  function syncRailDock() {
+    if (!rail) return;
+    if (!isMobile()) {
+      rail.classList.remove("is-dormant");
+      return;
+    }
+    rail.classList.toggle("is-dormant", window.scrollY < 620);
+  }
+  window.addEventListener("scroll", syncRailDock, { passive: true });
+  if (mobileQuery.addEventListener) mobileQuery.addEventListener("change", syncRailDock);
+  syncRailDock();
+
   /* ---------------- drawer + focus ---------------- */
   var drawer = document.getElementById("hv-drawer");
   var overlay = document.getElementById("hv-overlay");
