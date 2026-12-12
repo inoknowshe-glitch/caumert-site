@@ -787,7 +787,7 @@ body.hv-lock { overflow: hidden; }
   .hv-app-all { margin-left: 15px; }
   .hv-app-cats { margin-bottom: 11px; padding: 7px 0; overflow-x: auto; scrollbar-width: none; }
   .hv-app-cats::-webkit-scrollbar { display: none; }
-  .hv-app-cats span { flex: 0 0 auto; padding: 0 14px; font-size: 10.5px; letter-spacing: .12em; }
+  .hv-app-cats span { flex: 1 1 0; min-width: 0; padding: 0 0 0 10px; font-size: 10.5px; letter-spacing: .10em; }
   .hv-app-cats span:first-child { padding-left: 1px; }
   .hv-app-group { gap: 8px; padding-right: 8px; }
   .hv-app { flex-basis: 186px; width: 186px; height: 112px; }
