@@ -25,6 +25,7 @@
 }
 
 :root {
+  color-scheme: only light;
   --hv-bg: #F8F8F6;
   --hv-white: #FFFFFF;
   --hv-soft: #F2F2F0;
@@ -889,7 +890,9 @@ body.hv-lock { overflow: hidden; }
     content: ""; position: absolute; left: 20px; bottom: -1px;
     width: 30px; height: 1px; background: var(--hv-red);
   }
-  .hv-brand img { width: 112px; }
+  .hv-brand img { width: 104px; }
+  .hv-brand-divider { display: block; height: 12px; margin: 0 8px; }
+  .hv-brand-tagline { display: block; color: #6F7671; font-size: 9px; letter-spacing: .02em; }
 
   /* hero */
   .hv-hero-media { aspect-ratio: 4 / 3; }
@@ -1102,3 +1105,8 @@ body.hv-lock { overflow: hidden; }
 
 
 
+
+@media (max-width: 350px) {
+  .hv-brand img { width: 100px; }
+  .hv-brand-divider, .hv-brand-tagline { display: none; }
+}
