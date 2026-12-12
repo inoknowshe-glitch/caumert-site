@@ -406,7 +406,7 @@ body.hv-lock { overflow: hidden; }
   border-radius: 1px;
   overflow: hidden;
 }
-.hv-oem-copy { display: flex; align-items: center; gap: 0; padding: 4px 20px 4px 0; border-right: 1px solid #E0E0DD; }
+.hv-oem-copy { display: flex; align-items: center; gap: 14px; padding: 4px 20px 4px 0; border-right: 1px solid #E0E0DD; }
 .hv-oem-media { flex: 0 0 120px; width: 120px; aspect-ratio: 1.41 / 1; overflow: hidden; border-radius: 1px; background: #18201F; }
 .hv-oem-media img { filter: none; width: 100%; height: 100%; object-fit: cover; }
 .hv-oem-intro h2 { margin: 0 0 5px; color: var(--hv-ink); font-family: var(--hv-display); font-size: 22px; line-height: 1.2; font-weight: 500; }
@@ -422,7 +422,9 @@ body.hv-lock { overflow: hidden; }
 /* ---------- applications ---------- */
 .hv-applications { padding-top: 23px; }
 .hv-app-all { flex: 0 0 auto; white-space: nowrap; }
-.hv-app-marquee { position: relative; overflow: hidden; margin: 0; }
+.hv-app-marquee { position: relative; overflow: hidden; margin: 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 26px, #000 calc(100% - 26px), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 26px, #000 calc(100% - 26px), transparent 100%); }
 .hv-app-marquee-reverse { margin-top: 12px; }
 .hv-app-track { display: flex; width: max-content; animation: hv-app-left 64s linear infinite; will-change: transform; }
 .hv-app-track-reverse { animation-name: hv-app-right; animation-duration: 78s; }
