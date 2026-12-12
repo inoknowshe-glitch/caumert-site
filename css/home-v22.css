@@ -286,6 +286,16 @@ body.hv-lock { overflow: hidden; }
   background: linear-gradient(90deg, rgba(8, 18, 17, .26) 0%, rgba(8, 18, 17, 0) 42%), linear-gradient(0deg, rgba(8, 18, 17, .28) 0%, rgba(8, 18, 17, 0) 42%);
 }
 
+/* full-bleed single image hero on desktop; mobile keeps its editorial card */
+@media (min-width: 768px) {
+  .hv-hero {
+    grid-template-columns: minmax(0, 1fr);
+    aspect-ratio: 1708 / 921;
+  }
+  .hv-hero-copy { display: none; }
+  .hv-hero-media::after { display: none; }
+}
+
 /* ---------- process ---------- */
 .hv-process { border-bottom: 1px solid var(--hv-line); background: var(--hv-bg); }
 .hv-process-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 6px 0; }
