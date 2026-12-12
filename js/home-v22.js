@@ -485,6 +485,62 @@
     });
   }
 
+  /* ---------------- application marquees ---------------- */
+  var appMarquees = Array.prototype.slice.call(page.querySelectorAll(".hv-app-marquee"));
+  if (appMarquees.length) {
+    var appRows = [];
+    var appHover = 0;
+    var appVisible = true;
+    var appLast = 0;
+    var appManualUntil = 0;
+
+    appMarquees.forEach(function (box) {
+      var track = box.querySelector(".hv-app-track");
+      var group = track && track.firstElementChild;
+      if (!track || !group) return;
+      var reverse = track.classList.contains("hv-app-track-reverse");
+      var loop = group.getBoundingClientRect().width;
+      track.style.animation = "none";
+      var row = { track: track, group: group, reverse: reverse, loop: loop, offset: reverse ? -loop : 0 };
+      row.track.style.transform = "translate3d(" + row.offset + "px, 0, 0)";
+      appRows.push(row);
+
+      box.addEventListener("pointerenter", function () { appHover += 1; });
+      box.addEventListener("pointerleave", function () { appHover = Math.max(0, appHover - 1); });
+      box.addEventListener("focusin", function () { appHover += 1; });
+      box.addEventListener("focusout", function () { appHover = Math.max(0, appHover - 1); });
+      box.addEventListener("pointerdown", function () {
+        appManualUntil = performance.now() + 2400;
+      }, { passive: true });
+    });
+
+    var appSection = document.getElementById("applications");
+    if (appSection && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        appVisible = entries[0].isIntersecting;
+      }, { rootMargin: "180px 0px" }).observe(appSection);
+    }
+
+    var appFrame = function (ts) {
+      var dt = appLast ? Math.min(ts - appLast, 64) : 0;
+      appLast = ts;
+      if (appRows.length && !document.hidden && appVisible && appHover === 0 && ts >= appManualUntil && dt > 0) {
+        var base = isMobile() ? 18 : 36;
+        if (reduceMotion) base *= 0.6;
+        appRows.forEach(function (row) {
+          row.loop = row.group.getBoundingClientRect().width || row.loop;
+          var speed = row.reverse ? base * 0.82 : base;
+          row.offset += (row.reverse ? 1 : -1) * speed * dt / 1000;
+          if (row.offset <= -row.loop) row.offset += row.loop;
+          else if (row.offset > 0) row.offset -= row.loop;
+          row.track.style.transform = "translate3d(" + row.offset.toFixed(2) + "px, 0, 0)";
+        });
+      }
+      window.requestAnimationFrame(appFrame);
+    };
+    window.requestAnimationFrame(appFrame);
+  }
+
   /* ---------------- one-time scroll reveal ---------------- */
   var revealItems = Array.prototype.slice.call(page.querySelectorAll("[data-reveal]"));
   if (revealItems.length && !reduceMotion && "IntersectionObserver" in window) {
