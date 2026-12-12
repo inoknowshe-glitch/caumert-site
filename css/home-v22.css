@@ -378,15 +378,15 @@ body.hv-lock { overflow: hidden; }
 /* ---------- OEM ---------- */
 .hv-oem {
   display: grid;
-  grid-template-columns: 35% 65%;
+  grid-template-columns: 46% 54%;
   margin-top: 10px;
   background: var(--hv-soft);
   border: 1px solid #E4E4E1;
   border-radius: 1px;
   overflow: hidden;
 }
-.hv-oem-copy { display: flex; align-items: center; gap: 12px; padding: 4px 20px 4px 0; border-right: 1px solid #E0E0DD; }
-.hv-oem-media { flex: 0 0 60px; width: 60px; aspect-ratio: 60 / 85; overflow: hidden; border-radius: 1px; background: #18201F; }
+.hv-oem-copy { display: flex; align-items: center; gap: 0; padding: 4px 20px 4px 0; border-right: 1px solid #E0E0DD; }
+.hv-oem-media { flex: 0 0 120px; width: 120px; aspect-ratio: 1.41 / 1; overflow: hidden; border-radius: 1px; background: #18201F; }
 .hv-oem-media img { filter: none; width: 100%; height: 100%; object-fit: cover; }
 .hv-oem-intro h2 { margin: 0 0 5px; color: var(--hv-ink); font-family: var(--hv-display); font-size: 22px; line-height: 1.2; font-weight: 500; }
 .hv-oem-intro p { margin: 0; max-width: 240px; color: #646A66; font-size: 11.5px; line-height: 1.55; }
@@ -768,6 +768,7 @@ body.hv-lock { overflow: hidden; }
   .hv-cta-actions .hv-btn { width: 100%; flex: 0 0 100%; }
   .hv-footer-grid { gap: 24px 14px; }
 }
+
 
 
 
