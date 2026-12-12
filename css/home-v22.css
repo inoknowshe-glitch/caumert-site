@@ -425,7 +425,8 @@ body.hv-lock { overflow: hidden; }
 .hv-cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding-top: 18px; padding-bottom: 18px; }
 .hv-cta h2 { margin: 0; color: #FFFFFF; font-family: var(--hv-display); font-size: 22px; line-height: 1.15; font-weight: 500; letter-spacing: -.015em; }
 .hv-cta p { margin: 6px 0 0; color: #C5D4D2; font-size: 12px; line-height: 1.55; }
-.hv-cta-actions { display: flex; align-items: center; gap: 12px; flex: 0 0 auto; }
+.hv-cta-actions { display: flex; align-items: center; gap: 20px; flex: 0 0 auto; }
+.hv-cta-actions .hv-btn { min-height: 43px; min-width: 162px; padding: 0 20px; }
 
 /* ---------- footer ---------- */
 .hv-footer { background: var(--hv-soft); border-top: 1px solid var(--hv-line); padding: 16px 0 10px; }
@@ -767,6 +768,7 @@ body.hv-lock { overflow: hidden; }
   .hv-cta-actions .hv-btn { width: 100%; flex: 0 0 100%; }
   .hv-footer-grid { gap: 24px 14px; }
 }
+
 
 
 
