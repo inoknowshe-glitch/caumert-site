@@ -275,7 +275,7 @@ body.hv-lock { overflow: hidden; }
 .hv-hero-media { position: relative; min-width: 0; overflow: hidden; background: #10201F; }
 .hv-hero-media picture,
 .hv-hero-media img { width: 100%; height: 100%; }
-.hv-hero-media img { object-fit: cover; object-position: 60% 52%; filter: brightness(.77) saturate(.82) contrast(1.1); }
+.hv-hero-media img { object-fit: cover; object-position: center 50%; filter: brightness(.96) saturate(.9) contrast(1.04); }
 .hv-hero-media::after {
   content: "";
   position: absolute;
@@ -661,7 +661,7 @@ body.hv-lock { overflow: hidden; }
   .hv-mobile-nav a { padding: 17px 0; font-size: 19px; }
   .hv-hero { display: flex; flex-direction: column; min-height: 0; aspect-ratio: auto; }
   .hv-hero-media { order: -1; width: 100%; aspect-ratio: 16 / 10; }
-  .hv-hero-media img { object-position: 62% 52%; }
+  .hv-hero-media img { object-position: center 50%; }
   .hv-hero-copy { padding: 26px 20px 30px; }
   .hv-eyebrow { margin-bottom: 14px; font-size: 10px; }
   .hv-hero h1 { font-size: 30px; line-height: 1.22; white-space: normal; }
