@@ -218,10 +218,6 @@ body.hv-lock { overflow: hidden; }
 
 @media (max-width: 767px) {
   .hv-header { border-bottom-color: #E1E3DF; }
-  .hv-header::after {
-    content: ""; position: absolute; left: 20px; bottom: -1px;
-    width: 30px; height: 1px; background: var(--hv-red);
-  }
   .hv-header, .hv-header-inner { height: 56px; }
   .hv-header-inner { width: calc(100% - 40px); }
   .hv-brand img { width: 104px; }

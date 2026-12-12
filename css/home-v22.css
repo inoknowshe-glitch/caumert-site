@@ -890,10 +890,6 @@ body.hv-lock { overflow: hidden; }
    ========================================================= */
 @media (max-width: 767px) {
   .hv-header { border-bottom-color: #E1E3DF; }
-  .hv-header::after {
-    content: ""; position: absolute; left: 20px; bottom: -1px;
-    width: 30px; height: 1px; background: var(--hv-red);
-  }
   .hv-brand img { width: 104px; }
   .hv-brand-divider { display: block; height: 12px; margin: 0 8px; }
   .hv-brand-tagline { display: block; color: #6F7671; font-size: 9px; letter-spacing: .02em; }
