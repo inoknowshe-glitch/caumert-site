@@ -525,7 +525,7 @@
       var dt = appLast ? Math.min(ts - appLast, 64) : 0;
       appLast = ts;
       if (appRows.length && !document.hidden && appVisible && appHover === 0 && ts >= appManualUntil && dt > 0) {
-        var base = isMobile() ? 18 : 36;
+        var base = isMobile() ? 30 : 48;
         if (reduceMotion) base *= 0.6;
         appRows.forEach(function (row) {
           row.loop = row.group.getBoundingClientRect().width || row.loop;
