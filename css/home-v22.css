@@ -900,15 +900,6 @@ body.hv-lock { overflow: hidden; }
   .hv-hero-media::after {
     background: linear-gradient(0deg, rgba(6, 18, 17, .40) 0%, rgba(6, 18, 17, 0) 42%);
   }
-  .hv-hero-media::before {
-    content: "CAUMERT / 从胶料到成品";
-    position: absolute; z-index: 2; left: 16px; top: 16px;
-    padding: 7px 8px 6px; border: 1px solid rgba(255, 255, 255, .24);
-    background: rgba(0, 32, 34, .66);
-    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-    color: rgba(255, 255, 255, .92);
-    font-family: var(--hv-mono); font-size: 8px; line-height: 1; letter-spacing: .12em;
-  }
   .hv-hero-copy {
     display: none;
     position: relative; z-index: 2;
