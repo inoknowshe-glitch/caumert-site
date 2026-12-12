@@ -422,6 +422,12 @@ body.hv-lock { overflow: hidden; }
 /* ---------- applications ---------- */
 .hv-applications { padding-top: 23px; }
 .hv-app-all { flex: 0 0 auto; white-space: nowrap; }
+.hv-app-cats { display: flex; align-items: center; margin: 2px 0 14px; padding: 8px 0; border-top: 1px solid #E3E3DF; border-bottom: 1px solid #E3E3DF; }
+.hv-app-cats span { flex: 1 1 0; min-width: 0; padding: 0 0 0 20px; color: #003B3F; font-size: 12px; line-height: 1.2; font-weight: 600; letter-spacing: .16em; }
+.hv-app-cats span:first-child { padding-left: 0; }
+.hv-app-cats span:last-child { padding-right: 4px; }
+.hv-app-cats span + span { border-left: 1px solid #E3E3DF; }
+
 .hv-app-marquee { position: relative; overflow: hidden; margin: 0;
   -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 26px, #000 calc(100% - 26px), transparent 100%);
   mask-image: linear-gradient(90deg, transparent 0, #000 26px, #000 calc(100% - 26px), transparent 100%); }
@@ -779,6 +785,10 @@ body.hv-lock { overflow: hidden; }
   .hv-oem-item p { font-size: 10px; }
   .hv-applications { padding-top: 46px; }
   .hv-app-all { margin-left: 15px; }
+  .hv-app-cats { margin-bottom: 11px; padding: 7px 0; overflow-x: auto; scrollbar-width: none; }
+  .hv-app-cats::-webkit-scrollbar { display: none; }
+  .hv-app-cats span { flex: 0 0 auto; padding: 0 14px; font-size: 10.5px; letter-spacing: .12em; }
+  .hv-app-cats span:first-child { padding-left: 1px; }
   .hv-app-group { gap: 8px; padding-right: 8px; }
   .hv-app { flex-basis: 186px; width: 186px; height: 112px; }
   .hv-app-marquee-reverse { margin-top: 8px; }
