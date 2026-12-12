@@ -528,7 +528,6 @@
         var base = isMobile() ? 30 : 48;
         if (reduceMotion) base *= 0.6;
         appRows.forEach(function (row) {
-          row.loop = row.group.getBoundingClientRect().width || row.loop;
           var speed = row.reverse ? base * 0.82 : base;
           row.offset += (row.reverse ? 1 : -1) * speed * dt / 1000;
           if (row.offset <= -row.loop) row.offset += row.loop;
@@ -539,6 +538,20 @@
       window.requestAnimationFrame(appFrame);
     };
     window.requestAnimationFrame(appFrame);
+
+    var appResizeTimer = 0;
+    window.addEventListener("resize", function () {
+      window.clearTimeout(appResizeTimer);
+      appResizeTimer = window.setTimeout(function () {
+        appRows.forEach(function (row) {
+          var next = row.group.getBoundingClientRect().width;
+          if (!next || next === row.loop) return;
+          var ratio = row.loop ? row.offset / row.loop : 0;
+          row.loop = next;
+          row.offset = ratio * next;
+        });
+      }, 160);
+    }, { passive: true });
   }
 
   /* ---------------- one-time scroll reveal ---------------- */
