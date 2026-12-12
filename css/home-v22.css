@@ -425,15 +425,15 @@ body.hv-lock { overflow: hidden; }
   display: flex;
   align-items: center;
   gap: 7px;
-  padding: 10px 14px 9px;
+  padding: 12px 14px 10px;
   color: #FFFFFF;
-  font-size: 12px;
-  font-weight: 500;
+  font-size: 17px;
+  font-weight: 600;
   letter-spacing: .02em;
   background: linear-gradient(to top, rgba(9, 20, 19, .92) 0%, rgba(9, 20, 19, .55) 55%, rgba(9, 20, 19, 0) 100%);
 }
-.hv-factory-icon { display: inline-flex; width: 16px; height: 16px; opacity: .82; }
-.hv-factory-icon svg { width: 16px; height: 16px; }
+.hv-factory-icon { display: inline-flex; width: 20px; height: 20px; opacity: .9; }
+.hv-factory-icon svg { width: 20px; height: 20px; }
 
 /* ---------- OEM ---------- */
 .hv-oem {
