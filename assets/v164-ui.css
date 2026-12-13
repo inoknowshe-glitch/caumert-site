@@ -46,3 +46,6 @@ footer.site-footer,body>footer{background:#e8ede7!important;border-top:1px solid
 @media(max-width:780px){.hero:has(>.detail-drawing){grid-template-columns:1fr!important}.hero:has(>.hero-mark){grid-template-columns:1fr!important}.hero:has(>.hero-mark)>.hero-mark{min-height:72px!important;font-size:19px!important}.v164-footer-network{grid-template-columns:1fr;gap:10px;padding:13px}.v164-footer-network nav{justify-content:flex-start}.hero:has(>.detail-drawing) .kpi{min-width:0!important;flex:1 1 42%!important}}
 
 .hero:has(>.detail-drawing) h1{font-size:clamp(28px,3.1vw,40px)!important;hyphens:none!important;overflow-wrap:normal!important;word-break:keep-all!important}
+
+/* V16.4: one shared header across every page; hide legacy header until shell swap completes */
+html:not(.v164-ready) body > header:not(.v164-header){visibility:hidden}
