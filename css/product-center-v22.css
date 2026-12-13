@@ -165,6 +165,9 @@
 }
 .pc-download-btn:hover { background: var(--hv-brand-deep); border-color: var(--hv-brand-deep); }
 
+/* hide rail under the mobile menu */
+.hv-mobile-menu.is-open ~ .pc-rail { opacity: 0; pointer-events: none; }
+
 /* ------------- floating inquiry ------------- */
 .pc-rail {
   position: fixed;
