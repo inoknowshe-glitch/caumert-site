@@ -393,11 +393,11 @@ body.hv-lock { overflow: hidden; }
   overflow: hidden;
   transition: transform .25s ease-out, border-color .25s ease-out, box-shadow .25s ease-out;
 }
-.hv-product:hover { transform: translateY(-6px); border-color: #D4D5D1; box-shadow: 0 16px 38px rgba(17, 35, 33, .10); }
+.hv-product:hover { transform: translateY(-4px); border-color: #D4D5D1; box-shadow: 0 8px 22px rgba(0, 59, 63, .07); }
 .hv-product > a { display: block; height: 100%; }
 .hv-product-media { aspect-ratio: 4 / 3; overflow: hidden; background: #FBFBF9; }
 .hv-product-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 50%; transition: transform .25s ease-out; }
-.hv-product:hover .hv-product-media img { transform: scale(1.05); }
+.hv-product:hover .hv-product-media img { transform: scale(1.03); }
 .hv-product-body { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 4px 14px 6px 22px; }
 .hv-product-body h3 { margin: 0 0 2px; color: var(--hv-ink); font-family: var(--hv-display); font-size: 15.5px; line-height: 1.2; font-weight: 500; transition: color .25s ease-out; }
 .hv-product-body p { margin: 0; color: var(--hv-muted); font-size: 11.5px; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -1109,3 +1109,163 @@ body.hv-lock { overflow: hidden; }
   .hv-brand img { width: 100px; }
   .hv-brand-divider, .hv-brand-tagline { display: none; }
 }
+
+
+/* ================= footer v1.1 — seven columns ================= */
+.hv-footer-grid { grid-template-columns: 1.35fr .9fr .9fr 1.2fr .85fr .95fr 1.05fr; gap: 24px; align-items: start; }
+.hv-footer-brand img { width: 158px; }
+.hv-footer-acc { min-width: 0; }
+.hv-footer-acc summary {
+  list-style: none;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+.hv-footer-acc summary::-webkit-details-marker { display: none; }
+.hv-footer-acc summary h2 { margin: 0 0 14px; }
+.hv-footer-acc summary h2 { pointer-events: none; }
+.hv-acc-icon { display: none; }
+.hv-footer-social-list { margin: 0; padding: 0; list-style: none; }
+.hv-footer-social-list li { margin: 0 0 7px; }
+.hv-footer-social-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #4A4A4A;
+  font-size: 13px;
+  line-height: 1.8;
+  text-decoration: none;
+  transition: color .2s ease-out;
+}
+.hv-footer-social-list a:hover { color: #003B3F; }
+.hv-footer-social-list .hv-social-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  color: #003B3F;
+  font-family: var(--hv-display);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+@media (max-width: 1199px) {
+  .hv-footer-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; }
+  .hv-footer-brand { grid-column: auto; }
+}
+@media (max-width: 1023px) {
+  .hv-footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 22px; }
+  .hv-footer-brand { grid-column: auto; }
+}
+@media (max-width: 767px) {
+  .hv-footer { padding: 28px 0 18px; }
+  .hv-footer-grid { grid-template-columns: 1fr; gap: 0; }
+  .hv-footer-grid > * { min-width: 0; }
+  .hv-footer-brand { grid-column: auto; order: 1; padding-bottom: 22px; }
+  .hv-footer-brand img { width: 124px; }
+  .hv-f-contact { order: 2; border-top: 1px solid #E2E2DF; padding: 20px 0; }
+  .hv-f-social { order: 3; border-top: 1px solid #E2E2DF; padding: 20px 0; }
+  .hv-f-products { order: 4; }
+  .hv-f-industries { order: 5; }
+  .hv-f-resources { order: 6; }
+  .hv-f-links { order: 7; }
+  .hv-footer-acc { border-top: 1px solid #E2E2DF; }
+  .hv-footer-acc summary {
+    pointer-events: auto;
+    cursor: pointer;
+    align-items: center;
+    height: 48px;
+  }
+  .hv-footer-acc summary h2 { margin: 0; font-size: 14.5px; }
+  .hv-footer-acc summary .hv-acc-icon {
+    display: block;
+    position: relative;
+    width: 14px;
+    height: 14px;
+    flex: 0 0 auto;
+  }
+  .hv-footer-acc summary .hv-acc-icon::before,
+  .hv-footer-acc summary .hv-acc-icon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 14px;
+    height: 1.5px;
+    background: #003B3F;
+    transition: transform .2s ease-out;
+  }
+  .hv-footer-acc summary .hv-acc-icon::after { transform: rotate(90deg); }
+  .hv-footer-acc[open] summary .hv-acc-icon::after { transform: rotate(0); }
+  .hv-footer-acc ul { padding: 0 0 16px; }
+  .hv-footer-social-list { display: flex; flex-wrap: wrap; gap: 16px; }
+  .hv-footer-social-list li { margin: 0; }
+  .hv-footer-bar { display: block; margin-top: 18px; padding-top: 14px; }
+  .hv-footer-bar-left { display: block; }
+  .hv-footer-bar-right { margin-top: 9px; gap: 9px; }
+}
+
+/* footer v1.1 final — social returns under brand logo */
+.hv-footer-grid { grid-template-columns: 1.62fr .82fr .82fr 1.08fr .86fr 1.08fr; gap: 24px; align-items: start; }
+.hv-footer-brand { min-width: 0; }
+.hv-social-inline {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 17px;
+  font-family: var(--hv-text);
+  font-size: 12px;
+  line-height: 1;
+}
+.hv-social-inline .hv-social-label { color: #1A1A1A; white-space: nowrap; }
+.hv-social-inline a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #4A4A4A;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .2s ease-out;
+}
+.hv-social-inline a:hover { color: #003B3F; }
+.hv-social-inline .hv-social-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  color: #003B3F;
+  font-family: var(--hv-display);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+}
+@media (max-width: 1199px) {
+  .hv-footer-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; }
+}
+@media (max-width: 1023px) {
+  .hv-footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 22px; }
+}
+@media (max-width: 767px) {
+  .hv-footer-grid { grid-template-columns: 1fr; gap: 0; }
+  .hv-footer-brand { order: 1; padding-bottom: 22px; }
+  .hv-f-contact { order: 2; }
+  .hv-f-products { order: 3; }
+  .hv-f-industries { order: 4; }
+  .hv-f-resources { order: 5; }
+  .hv-f-links { order: 6; }
+  .hv-social-inline { gap: 12px; margin-top: 15px; font-size: 12px; }
+}
+
+
+
+.hv-footer-brand .hv-social-inline .hv-social-label { flex: 0 1 auto; display: inline; font-size: 12.5px; }
+
+
+.hv-footer::before { display: none; }
+
