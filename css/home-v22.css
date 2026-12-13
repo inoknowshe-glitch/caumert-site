@@ -391,15 +391,15 @@ body.hv-lock { overflow: hidden; }
   border: 1px solid var(--hv-line);
   border-radius: 2px;
   overflow: hidden;
-  transition: transform .28s var(--hv-ease), border-color .28s ease, box-shadow .28s ease;
+  transition: transform .25s ease-out, border-color .25s ease-out, box-shadow .25s ease-out;
 }
-.hv-product:hover { transform: translateY(-3px); border-color: #D4D5D1; box-shadow: 0 10px 24px rgba(17, 35, 33, .055); }
+.hv-product:hover { transform: translateY(-6px); border-color: #D4D5D1; box-shadow: 0 16px 38px rgba(17, 35, 33, .10); }
 .hv-product > a { display: block; height: 100%; }
-.hv-product-media { aspect-ratio: 3 / 1; overflow: hidden; background: #FBFBF9; }
-.hv-product-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 50%; transition: transform .35s var(--hv-ease); }
-.hv-product:hover .hv-product-media img { transform: scale(1.025); }
+.hv-product-media { aspect-ratio: 4 / 3; overflow: hidden; background: #FBFBF9; }
+.hv-product-media img { width: 100%; height: 100%; object-fit: cover; object-position: center 50%; transition: transform .25s ease-out; }
+.hv-product:hover .hv-product-media img { transform: scale(1.05); }
 .hv-product-body { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 4px 14px 6px 22px; }
-.hv-product-body h3 { margin: 0 0 2px; color: var(--hv-ink); font-family: var(--hv-display); font-size: 15.5px; line-height: 1.2; font-weight: 500; transition: color .22s ease; }
+.hv-product-body h3 { margin: 0 0 2px; color: var(--hv-ink); font-family: var(--hv-display); font-size: 15.5px; line-height: 1.2; font-weight: 500; transition: color .25s ease-out; }
 .hv-product-body p { margin: 0; color: var(--hv-muted); font-size: 11.5px; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hv-product:hover .hv-product-body h3 { color: var(--hv-brand); }
 .hv-arrow { color: var(--hv-brand); font-size: 18px; line-height: 1; transform: translateX(0); transition: transform .24s var(--hv-ease); }
@@ -418,7 +418,7 @@ body.hv-lock { overflow: hidden; }
 .hv-stat > div > span { display: block; margin-top: 4px; color: var(--hv-muted); font-size: 10.5px; line-height: 1.45; }
 .hv-factory-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 0; }
 .hv-factory { position: relative; margin: 0; aspect-ratio: 2.37 / 1; overflow: hidden; background: #DCDEDC; border-radius: 1px; }
-.hv-factory img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform .35s var(--hv-ease); }
+.hv-factory img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform .25s ease-out; }
 .hv-factory:hover img { transform: scale(1.02); }
 .hv-factory figcaption {
   position: absolute;
@@ -967,7 +967,7 @@ body.hv-lock { overflow: hidden; }
   /* product catalogue */
   .hv-product-grid { counter-reset: prod; gap: 12px; }
   .hv-product { counter-increment: prod; border-radius: 0; border-color: #E1E2DF; }
-  .hv-product-media { position: relative; aspect-ratio: 2.7 / 1; }
+  .hv-product-media { position: relative; aspect-ratio: 4 / 3; }
   .hv-product-media::after {
     content: "P.0" counter(prod);
     position: absolute; left: 10px; top: 10px; z-index: 2;

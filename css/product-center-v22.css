@@ -1,0 +1,219 @@
+/* CAUMERT product centre — V2.2 layout
+   Shares the homepage card, grid, type and footer system. */
+
+.pc-page { padding-bottom: 0; }
+
+/* ---------- inner hero ---------- */
+.pc-hero {
+  position: relative;
+  max-width: 1600px;
+  height: 360px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #10282A;
+}
+.pc-hero img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: center 45%;
+}
+.pc-hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(7, 26, 27, .84) 0%, rgba(7, 26, 27, .56) 38%, rgba(7, 26, 27, .16) 72%, rgba(7, 26, 27, .06) 100%);
+}
+.pc-hero-inner {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 4px;
+}
+.pc-hero-kicker {
+  margin: 0 0 14px;
+  color: rgba(255, 255, 255, .7) !important;
+  font-family: var(--hv-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+.pc-hero h1 {
+  margin: 0;
+  color: #FFFFFF !important;
+  font-family: var(--hv-display);
+  font-size: 46px !important;
+  font-weight: 500 !important;
+  line-height: 1.04 !important;
+  letter-spacing: -.02em !important;
+}
+.pc-hero p {
+  margin: 13px 0 0;
+  max-width: 460px;
+  color: rgba(255, 255, 255, .78) !important;
+  font-size: 14.5px !important;
+  line-height: 1.65 !important;
+}
+
+/* ---------- breadcrumb ---------- */
+.pc-crumbs {
+  border-bottom: 1px solid #E5E4DF;
+  background: #FAFAF8;
+}
+.pc-crumbs-inner {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 54px;
+  color: #8A8A83;
+  font-size: 13.5px;
+}
+.pc-crumbs a { color: #8A8A83; transition: color .2s ease-out; }
+.pc-crumbs a:hover { color: var(--hv-brand); }
+.pc-crumbs .sep { color: #C3C2BC; font-family: var(--hv-mono); font-size: 11px; }
+.pc-crumbs .is-current { color: var(--hv-ink); }
+
+/* ---------- product grid ---------- */
+.pc-range { padding: 60px 0 76px; }
+.pc-range-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.pc-range-eyebrow {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--hv-brand);
+  font-family: var(--hv-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .16em;
+}
+.pc-range-title {
+  margin: 0;
+  color: var(--hv-ink) !important;
+  font-family: var(--hv-display);
+  font-size: 27px !important;
+  font-weight: 500 !important;
+  line-height: 1.1 !important;
+  letter-spacing: -.015em !important;
+}
+.pc-range-note {
+  margin: 0 0 2px;
+  color: var(--hv-muted);
+  font-size: 12.5px;
+  line-height: 1.6;
+  text-align: right;
+}
+.pc-product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+/* ------------- download strip ------------- */
+.pc-download {
+  border-top: 1px solid #E6E5E0;
+  border-bottom: 1px solid #E6E5E0;
+  background: #F2F1ED;
+}
+.pc-download-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 94px;
+  padding: 18px 0;
+}
+.pc-download-copy { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
+.pc-download-tag {
+  color: var(--hv-brand);
+  font-family: var(--hv-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .14em;
+}
+.pc-download-title {
+  margin: 0;
+  color: var(--hv-ink) !important;
+  font-family: var(--hv-display);
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  line-height: 1.35 !important;
+}
+.pc-download p {
+  margin: 0;
+  color: var(--hv-muted);
+  font-size: 12.5px;
+}
+.pc-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-height: 42px;
+  padding: 0 22px;
+  border: 1px solid var(--hv-brand);
+  background: var(--hv-brand);
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: .01em;
+  transition: background .2s ease-out, border-color .2s ease-out;
+}
+.pc-download-btn:hover { background: var(--hv-brand-deep); border-color: var(--hv-brand-deep); }
+
+/* ------------- floating inquiry ------------- */
+.pc-rail {
+  position: fixed;
+  right: 0;
+  top: 52%;
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  width: 58px;
+  padding: 8px 5px 9px;
+  border-radius: 2px 0 0 2px;
+  background: rgba(0, 43, 46, .95);
+  box-shadow: 0 10px 30px rgba(8, 28, 27, .18);
+}
+.pc-rail a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: 48px;
+  min-height: 52px;
+  color: #FFFFFF;
+  transition: background .2s ease-out;
+}
+.pc-rail a:hover { background: rgba(255, 255, 255, .12); }
+.pc-rail svg { width: 18px; height: 18px; }
+.pc-rail small { color: rgba(255, 255, 255, .88); font-size: 9px; line-height: 1; font-weight: 500; }
+
+/* ------------- responsive ------------- */
+@media (max-width: 1180px) {
+  .pc-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pc-hero h1 { font-size: 42px; }
+}
+@media (max-width: 767px) {
+  .pc-hero { width: 100%; height: 300px; }
+  .pc-hero-inner { padding-bottom: 0; }
+  .pc-hero h1 { font-size: 34px !important; }
+  .pc-hero p { font-size: 13px !important; max-width: 280px; }
+  .pc-crumbs-inner { height: 48px; font-size: 12.5px; }
+  .pc-range { padding: 40px 0 52px; }
+  .pc-range-head { display: block; margin-bottom: 20px; }
+  .pc-range-note { margin-top: 10px; text-align: left; }
+  .pc-range-title { font-size: 24px !important; }
+  .pc-product-grid { grid-template-columns: 1fr; gap: 14px; }
+  .pc-download-inner { display: block; padding: 20px 0 22px; }
+  .pc-download-copy { display: block; }
+  .pc-download-title { margin-top: 7px; font-size: 17px !important; }
+  .pc-download p { margin-top: 6px; }
+  .pc-download-btn { width: 100%; margin-top: 16px; }
+  .pc-rail { top: auto; bottom: 22px; right: 14px; border-radius: 2px; }
+}
