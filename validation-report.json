@@ -1,0 +1,18 @@
+{
+  "version": "V16.3",
+  "html_files": 30875,
+  "product_detail_pages_with_inline_technical_svg": 29659,
+  "exact_catalog_sku_pages": 2689,
+  "catalog_interval_reference_pages": 26970,
+  "indexable_sku_pages_preserved": 2622,
+  "grid_reference_pages_remain_noindex": true,
+  "family_pages_with_profile_drawing": 23,
+  "series_pages_with_profile_drawing": 243,
+  "application_pages_with_external_scene_photo": 173,
+  "product_detail_pages_with_external_scene_reference": 29659,
+  "ai_generated_images_in_product_detail_hero": 0,
+  "canonical_urls_and_original_page_urls_changed": false,
+  "source_dimension_policy": "Only source-record dimensions are labeled; absent dimensions are not inferred. Schematics are marked NTS.",
+  "browser_smoke_test": "Chromium set_content with site.css + v163-ui.css; desktop SKU and mobile interval-reference pages rendered with zero JS errors and zero horizontal overflow. Remote Pexels images were not confirmed loaded in the sandbox browser; image URLs and source links remain in the deployed pages.",
+  "static_validation": "All 29,659 manifest detail pages have one SVG drawing, one scene reference, and a v163-ui.css link. All 23 family and 243 series pages have a profile drawing."
+}

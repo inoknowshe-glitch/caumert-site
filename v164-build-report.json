@@ -1,0 +1,19 @@
+{
+  "version": "V16.4",
+  "source_version": "V16.3",
+  "html_files_updated": 30876,
+  "product_records": 29659,
+  "reference_records": 774,
+  "family_navigation_groups": 23,
+  "series_navigation_links": 243,
+  "application_hubs": 8,
+  "original_logo_file": "assets/caumert-logo-original.svg",
+  "catalog_sku_count": 2689,
+  "interval_reference_count": 26970,
+  "preserved_original_routes": true,
+  "preserved_canonical_and_noindex": true,
+  "sitemap_urls_old_plus_reference_hub": true,
+  "model_index_storage": "compact array index; 29,659 records; lazy-loaded only when search is focused",
+  "global_footer_network_links": 8,
+  "site_wide_oe_cross_search": true
+}

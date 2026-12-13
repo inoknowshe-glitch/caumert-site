@@ -1,0 +1,9 @@
+V16.4
+- Introduced original CAUMERT SVG wordmark without modifications.
+- Unified shared header, navigation and responsive multi-level mega menu.
+- Added global lazy-loaded model autocomplete across the full site.
+- Upgraded catalogue filters with product family, series, record type and ranked results.
+- Added contextual cross-navigation between product, series, size, application and OE reference pages.
+- Added searchable OE/interchange reference hub.
+- Added brand-led warm-gray/deep-teal/silver industrial UI theme.
+- Preserved pre-existing product URLs, canonical and noindex states.

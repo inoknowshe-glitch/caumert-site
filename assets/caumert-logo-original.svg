@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2106" height="372" viewBox="0 0 2106 372">
+  <title>CAUMERT — corrected vector logo</title>
+  <desc>Geometric vector wordmark with white margins. The silver-gray insert inside A is a true parallelogram with a vertical metallic gradient, placed behind the teal A so the green strokes mask the overlap.</desc>
+  <defs>
+    <linearGradient id="a-silver-gradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D7D7D7"/>
+      <stop offset="0.14" stop-color="#C6C6C7"/>
+      <stop offset="0.34" stop-color="#A9AAAB"/>
+      <stop offset="0.54" stop-color="#929596"/>
+      <stop offset="0.73" stop-color="#7E8385"/>
+      <stop offset="0.9" stop-color="#707779"/>
+      <stop offset="1" stop-color="#6B7375"/>
+    </linearGradient>
+  </defs>
+  <rect width="2106" height="372" fill="#FFFFFF"/>
+  <g id="CAUMERT-wordmark" transform="translate(25,-159)">
+    <!-- True parallelogram: opposite edges remain parallel and equal. Placed below the teal A. -->
+    <path id="A-silver-parallelogram"
+          d="M500 340 L541 340 L474 448 L433 448 Z"
+          fill="url(#a-silver-gradient)"/>
+    <g id="teal-letterforms" fill="#023A42">
+      <path id="letter-C"
+            d="M385 239 L181 239 C119 239 75 280 75 340 C75 403 117 448 176 448 L306 448 L341 394 L203 394 C172 394 154 371 154 340 C154 310 173 288 204 288 L353 288 Z"/>
+      <path id="letter-A"
+            d="M336 447 L469 239 L546 239 L671 447 L601 447 L505 292 L407 447 Z"/>
+      <path id="letter-U"
+            d="M646 239 L714 239 L714 357 C714 384 730 398 760 398 L781 398 C808 398 823 382 823 356 L823 239 L889 239 L889 363 C889 421 848 451 781 451 C713 451 646 421 646 358 Z"/>
+      <path id="letter-M"
+            d="M915 239 L982 239 L1071 346 L1157 239 L1224 239 L1224 447 L1156 447 L1156 327 L1070 430 L982 327 L982 447 L915 447 Z"/>
+      <path id="letter-E"
+            d="M1249 239 L1476 239 L1445 287 L1317 287 L1317 318 L1462 318 L1436 364 L1317 364 L1317 394 L1475 394 L1445 447 L1249 447 Z"/>
+      <path id="letter-R"
+            d="M1504 240 L1477 286 L1645 286 C1658 286 1667 295 1667 310 C1667 326 1656 335 1640 335 L1499 335 L1496 339 L1496 447 L1561 447 L1561 372 L1586 370 L1666 447 L1756 447 L1667 368 C1707 361 1728 341 1728 307 C1728 262 1694 239 1657 239 Z"/>
+      <path id="letter-T"
+            d="M1746 239 L1980 239 L1950 288 L1883 288 L1883 447 L1817 447 L1817 289 L1748 289 L1736 261 Z"/>
+    </g>
+  </g>
+</svg>
