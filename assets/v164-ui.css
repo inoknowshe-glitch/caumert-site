@@ -49,3 +49,6 @@ footer.site-footer,body>footer{background:#e8ede7!important;border-top:1px solid
 
 /* V16.4: one shared header across every page; hide legacy header until shell swap completes */
 html:not(.v164-ready) body > header:not(.v164-header){visibility:hidden}
+
+@media(min-width:1021px){.v164-products-panel{position:fixed;top:86px;left:0;right:0;margin-inline:auto;width:min(1130px,calc(100vw - 40px));max-width:none}}
+
