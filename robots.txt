@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 
 # Low-value duplicate listings
+Disallow: /zh/catalog/references/
 Disallow: /page/
 Disallow: /zh/page/
 Disallow: /tags/

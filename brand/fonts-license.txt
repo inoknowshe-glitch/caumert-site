@@ -1,0 +1,43 @@
+CAUMERT 网站字体授权与回退说明（V10 STEP 01 §8.1-05）
+更新日期：2026-12-10
+
+一、自托管字体清单（static/fonts，共 21 个 woff2）
+1. Barlow Semi Condensed 600 / 700（v7-barlow-600/700-latin + -latin-ext）
+   用途：H1–H3 英文标题
+   授权：SIL Open Font License 1.1（允许网页嵌入、自托管、商用、再分发，唯一限制是不得单独售卖字体文件）
+   来源：Google Fonts（Barlow Semi Condensed, Jeremy Tribby）
+2. IBM Plex Sans 400 / 500 / 600（v7-plexsans-400/500/600-latin + -latin-ext）
+   用途：正文、导航、UI
+   授权：SIL OFL 1.1（IBM 官方发布，允许自托管与商用）
+   来源：Google Fonts / IBM Plex 官方仓库
+3. IBM Plex Mono 400 / 500（v7-plexmono-400/500-latin + -latin-ext）
+   用途：规格数字、型号、技术参数（等宽数字）
+   授权：SIL OFL 1.1
+   来源：Google Fonts / IBM Plex 官方仓库
+4. Archivo 400 / 500 / 600（archivo-1/2/3.woff2）
+   用途：Barlow 缺失字重时的第一回退
+   授权：SIL OFL 1.1（Omnibus-Type）
+5. Inter 400 / 500（inter-latin + -latin-ext）
+   用途：系统字体缺席时的西文回退
+   授权：SIL OFL 1.1（Rasmus Andersson）
+6. Source Sans / sg-latin（sg-latin + -latin-ext）
+   用途：旧版遗留回退字体，未在主字体栈首位使用
+   授权：SIL OFL 1.1（Adobe）
+
+二、未嵌入字体
+- Noto Sans SC（中文）：本阶段未自托管，原因是全量中文字重体积过大（单字重 ~1.2MB，四字重超 4MB），会直接击穿首屏预算。
+  回退链：system-ui → "PingFang SC" → "Microsoft YaHei" → "Noto Sans SC" → sans-serif
+  风险：Windows / macOS / Android 的中文字形不一致，中文页面的字重与行高需按系统实测。
+  后续处理：STEP 18 若中文站正式上线，再按子集化（常用 3500 字 + 产品词表）引入 400/500 两档 woff2。
+
+三、合规结论
+- 站内所有自托管西文字体均为 SIL OFL 1.1，可商用、可自托管、可随站点分发，无需付费授权。
+- 不随站点分发任何无授权字体；不打包出售字体文件。
+- 字体文件与本站同源托管，未使用第三方 CDN，无跨域与隐私外泄风险。
+
+四、回退策略
+- 字体栈写法：var(--caumert-font-display) = "Barlow Semi Condensed","Archivo","Inter",system-ui,sans-serif
+                 var(--caumert-font-body)    = "IBM Plex Sans","Inter",system-ui,-apple-system,"Segoe UI",sans-serif
+                 var(--caumert-font-mono)    = "IBM Plex Mono",ui-monospace,monospace
+- 断网 / 字体加载失败时落到 system-ui，标题层级与字号不变，仅字形变化，不产生布局塌陷（所有字号为 px，不依赖字体度量）。
+- font-display: swap，避免 FOIT 白字。

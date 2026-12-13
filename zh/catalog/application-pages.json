@@ -1,0 +1,2698 @@
+{
+  "hubs": {
+    "agricultural-machinery": {
+      "title": "农业机械皮带应用",
+      "description": "农业设备皮带的选型需要同时确认机器品牌、型号、年份/序列号和具体驱动位置。下方列出从公开制造商应用目录整理的具体机型参考；它们不是 CAUMERT 尺寸的直接适配承诺。",
+      "guides": [
+        "combine-harvester-belts",
+        "tractor-drive-belts",
+        "lawn-mower-belts"
+      ]
+    },
+    "powersports-cvt": {
+      "title": "ATV / UTV / 雪地车 / 踏板车皮带应用",
+      "description": "Powersports CVT 带必须按品牌、车型、年份、排量和 OE 零件号查找。以下机器参考来自公开制造商应用目录；不能仅凭型号相似推定互换。",
+      "guides": [
+        "atv-utv-cvt-belts",
+        "snowmobile-drive-belts",
+        "scooter-cvt-belts"
+      ]
+    },
+    "industrial-machinery": {
+      "title": "工业机械传动带应用",
+      "description": "工业风机、空压机、泵、机床和重载设备可能使用不同结构的 V 带、同步带或多楔带。选择时应以传动设计、功率、速度、轮槽和长度基准为依据。",
+      "guides": [
+        "air-compressor-belts",
+        "industrial-fan-belts",
+        "industrial-pump-belts",
+        "machine-tool-drive-belts"
+      ]
+    },
+    "automotive-belt-drives": {
+      "title": "汽车发动机附件带与正时带应用",
+      "description": "汽车皮带分为附件驱动、多楔/蛇形带和发动机正时带等不同系统。请按 VIN、发动机代码、年款和 OEM 编号匹配；相同长度不代表适配。",
+      "guides": [
+        "automotive-serpentine-belts",
+        "automotive-timing-belts"
+      ]
+    },
+    "packaging-and-automation": {
+      "title": "包装机械与自动化传动带应用",
+      "description": "包装、装配和自动化设备可能同时使用同步传动、定位带、PU 输送带和平带。带型取决于定位精度、负载、环境、食品/卫生要求和设备结构。",
+      "guides": [
+        "packaging-machine-belts",
+        "linear-automation-timing-belts"
+      ]
+    },
+    "conveying-and-logistics": {
+      "title": "输送与物流设备皮带应用",
+      "description": "仓储、包裹分拣、食品加工和一般制造现场需要不同输送结构。确认承载物、速度、滚筒、带宽、接头、导条、挡板及食品接触要求后再匹配。",
+      "guides": [
+        "warehouse-conveyor-belts",
+        "food-processing-conveyor-belts"
+      ]
+    },
+    "textile-printing-and-woodworking": {
+      "title": "纺织 / 印刷 / 木工机械皮带应用",
+      "description": "这些行业包含高转速动力传递、同步定位、送料和材料输送等不同任务。需根据设备工位区分 V 带、同步带、PU 带和平带，而不是仅按行业或长度选型。",
+      "guides": [
+        "textile-machine-belts",
+        "printing-paper-machine-belts",
+        "woodworking-machine-belts"
+      ]
+    }
+  },
+  "equipment_guides": {
+    "combine-harvester-belts": {
+      "title": "联合收割机传动带",
+      "en": "Combine Harvester Drive Belts",
+      "family_ids": [
+        "agri",
+        "classical",
+        "narrow",
+        "rawedge",
+        "banded",
+        "variable-speed",
+        "double-v"
+      ],
+      "terms": [
+        "联合收割机",
+        "谷物收割机",
+        "割台驱动",
+        "喂入装置",
+        "脱粒滚筒",
+        "清选风机",
+        "粮仓卸粮搅龙",
+        "切碎器",
+        "秸秆抛撒器"
+      ],
+      "overview": "联合收割机通常包含多个独立皮带驱动位置，可能涉及割台/切割器、喂入链或 feederhouse、脱粒滚筒、清选风机、粮仓卸粮搅龙、切碎器、秸秆抛撒器及附件驱动。不同驱动位置的转速、负载、弯曲路径、张紧方式和带体结构不同，因此不能只按机器品牌或外观选择一条通用 V 带。",
+      "guidance": "优先记录收割机品牌、完整型号、年份/序列号、割台宽度和驱动位置；再核对原厂皮带编号、旧带截面、长度基准、带组根数及带轮槽型。对于多根联组或变速驱动，必须特别核实带组结构与工作区间。",
+      "equipment": [
+        "Combine harvester",
+        "Header / cutterbar drive",
+        "Feederhouse drive",
+        "Threshing cylinder",
+        "Cleaning fan",
+        "Grain unloading auger",
+        "Chopper / straw spreader"
+      ],
+      "faqs": [
+        [
+          "联合收割机一台机器是否只用一种皮带？",
+          "不是。割台、喂入、脱粒、清选、卸粮和切碎等位置可能使用不同型号、结构和长度。"
+        ],
+        [
+          "只知道收割机品牌能否确定皮带？",
+          "不能。还需要完整机型、年份/序列号、驱动位置和原厂编号或旧带尺寸。"
+        ]
+      ],
+      "related": [
+        "agricultural-machinery",
+        "tractor-drive-belts",
+        "lawn-mower-belts"
+      ]
+    },
+    "tractor-drive-belts": {
+      "title": "拖拉机传动带",
+      "en": "Tractor Drive Belts",
+      "family_ids": [
+        "agri",
+        "classical",
+        "narrow",
+        "rawedge",
+        "banded",
+        "variable-speed"
+      ],
+      "terms": [
+        "拖拉机传动带",
+        "tractor fan belt",
+        "tractor alternator belt",
+        "tractor auxiliary drive belt"
+      ],
+      "overview": "拖拉机上的皮带可能用于发动机附件、风扇/发电机、空调、液压泵或专用工作装置，具体取决于品牌、发动机和配置。不同传动位置可能采用多楔带、经典 V 带、窄 V 带或专用农业带。",
+      "guidance": "请提供拖拉机品牌、型号、发动机型号、生产年份、皮带驱动位置、OE 编号和旧带标记。发动机附件带和 PTO/农具传动带必须分别识别。",
+      "equipment": [
+        "轮式拖拉机",
+        "农业拖拉机发动机附件驱动",
+        "风扇 / 发电机附件驱动",
+        "液压泵和专用工作装置（按原机设计）"
+      ],
+      "faqs": [
+        [
+          "拖拉机皮带是否可以只按长度购买？",
+          "不能只看长度，还需核对截面、长度基准、带轮槽型、根数和具体驱动位置。"
+        ],
+        [
+          "拖拉机风扇带和农具传动带是否相同？",
+          "不一定。它们可能是不同结构、不同长度基准和不同负载等级。"
+        ]
+      ],
+      "related": [
+        "agricultural-machinery",
+        "combine-harvester-belts"
+      ],
+      "seo_intro": "拖拉机上的皮带可能用于发动机附件、风扇/发电机、空调、液压泵或专用工作装置，具体取决于品牌、发动机和配置。不同传动位置可能采用多楔带、经典 V 带、窄 V 带或专用农业带。"
+    },
+    "lawn-mower-belts": {
+      "title": "割草机 / 乘坐式割草机传动带",
+      "en": "Lawn Mower & Ride-On Mower Belts",
+      "family_ids": [
+        "agri",
+        "classical",
+        "narrow",
+        "rawedge",
+        "ribbed",
+        "motorcycle-drive"
+      ],
+      "terms": [
+        "割草机皮带",
+        "lawn mower belt",
+        "ride-on mower deck belt",
+        "mower blade drive belt",
+        "zero turn mower belt"
+      ],
+      "overview": "割草机和乘坐式割草机的皮带可能用于刀盘/刀片驱动、行走传动、发动机附件和 PTO。刀盘驱动常有多带轮、张紧轮和反向弯曲路径，必须确认具体 deck 宽度、机型和皮带路径。",
+      "guidance": "核对品牌、机型、刀盘宽度、序列号、驱动位置、OE 零件号、带体截面和旧带长度；多槽轮或扭转路径应按原厂结构选择对应带型。",
+      "equipment": [
+        "乘坐式割草机",
+        "零转向割草机",
+        "割草机刀盘",
+        "刀片驱动系统",
+        "园林草坪设备"
+      ],
+      "faqs": [
+        [
+          "刀盘皮带和行走皮带能否互换？",
+          "通常不能，驱动位置和长度、截面及结构可能完全不同。"
+        ],
+        [
+          "割草机皮带只按 deck 宽度选择吗？",
+          "不够。还需机型、序列号、带路由、OE 编号和旧带测量。"
+        ]
+      ],
+      "related": [
+        "agricultural-machinery",
+        "combine-harvester-belts"
+      ],
+      "seo_intro": "割草机和乘坐式割草机的皮带可能用于刀盘/刀片驱动、行走传动、发动机附件和 PTO。刀盘驱动常有多带轮、张紧轮和反向弯曲路径，必须确认具体 deck 宽度、机型和皮带路径。"
+    },
+    "air-compressor-belts": {
+      "title": "空压机传动带",
+      "en": "Air Compressor V-Belts & Drive Belts",
+      "family_ids": [
+        "classical",
+        "narrow",
+        "rawedge",
+        "banded",
+        "link-v",
+        "ribbed"
+      ],
+      "terms": [
+        "空压机皮带",
+        "air compressor V belt",
+        "compressor drive belt",
+        "industrial compressor belt"
+      ],
+      "overview": "带传动空压机常见于活塞式及部分工业压缩机系统，驱动皮带将电机动力传递至压缩机曲轴或驱动轴。设备可能采用经典 V 带、窄 V 带、切边齿形带或联组带，取决于功率、转速、带轮尺寸和传动布局。",
+      "guidance": "核对空压机品牌/型号、电机功率、转速、皮带根数、截面标记、长度基准、带轮直径和槽型。多根带应按成组配套要求选用。",
+      "equipment": [
+        "活塞式空压机",
+        "工业空压机",
+        "带传动压缩机",
+        "制冷/工艺压缩机（按原机结构）"
+      ],
+      "faqs": [
+        [
+          "空压机皮带可以用普通 V 带替换窄 V 带吗？",
+          "不能仅凭外观看似接近就替换，必须匹配截面和带轮槽型。"
+        ],
+        [
+          "多根空压机皮带是否需要同组？",
+          "多数多根并联传动需要按同一制造商的配组/匹配规则安装。"
+        ]
+      ],
+      "related": [
+        "industrial-machinery",
+        "industrial-fan-belts",
+        "industrial-pump-belts"
+      ],
+      "seo_intro": "带传动空压机常见于活塞式及部分工业压缩机系统，驱动皮带将电机动力传递至压缩机曲轴或驱动轴。设备可能采用经典 V 带、窄 V 带、切边齿形带或联组带，取决于功率、转速、带轮尺寸和传动布局。"
+    },
+    "industrial-fan-belts": {
+      "title": "工业风机 / 鼓风机皮带",
+      "en": "Industrial Fan & Blower Belts",
+      "family_ids": [
+        "classical",
+        "narrow",
+        "rawedge",
+        "banded",
+        "link-v",
+        "ribbed"
+      ],
+      "terms": [
+        "工业风机皮带",
+        "industrial fan belt",
+        "centrifugal fan V belt",
+        "HVAC blower belt",
+        "ventilation fan drive belt"
+      ],
+      "overview": "工业风机、离心风机、通风鼓风机和空气处理设备可使用 V 带或多楔带驱动。皮带选择取决于电机功率、风机转速、带轮直径、中心距、启动负载和环境温度。大型风机多槽传动还可能需要联组带。",
+      "guidance": "提供风机/风机箱型号、驱动功率、转速、带轮槽型、根数、中心距和旧带标记。若是联组带，应提供联组根数和原始总宽度或图纸。",
+      "equipment": [
+        "离心风机",
+        "工业排风机",
+        "通风鼓风机",
+        "HVAC 空气处理机组",
+        "冷却塔风机"
+      ],
+      "faqs": [
+        [
+          "风机皮带如何判断是否需要联组带？",
+          "需看原设备带轮和原带结构，不能单凭根数决定。"
+        ],
+        [
+          "风机皮带选择需要哪些数据？",
+          "功率、转速、带轮尺寸、中心距、截面、长度基准和工作环境。"
+        ]
+      ],
+      "related": [
+        "industrial-machinery",
+        "air-compressor-belts",
+        "industrial-pump-belts"
+      ],
+      "seo_intro": "工业风机、离心风机、通风鼓风机和空气处理设备可使用 V 带或多楔带驱动。皮带选择取决于电机功率、风机转速、带轮直径、中心距、启动负载和环境温度。大型风机多槽传动还可能需要联组带。"
+    },
+    "industrial-pump-belts": {
+      "title": "工业水泵 / 工艺泵传动带",
+      "en": "Industrial Pump Drive Belts",
+      "family_ids": [
+        "classical",
+        "narrow",
+        "rawedge",
+        "link-v",
+        "ribbed"
+      ],
+      "terms": [
+        "水泵皮带",
+        "industrial water pump belt",
+        "process pump drive belt",
+        "pump V belt"
+      ],
+      "overview": "带传动水泵和工艺泵可采用 V 带、多楔带或专用传动结构。常见应用包括循环水泵、工艺泵和部分工业设备泵组。需要结合泵轴转速、负载、环境、带轮槽型与张紧方式选型。",
+      "guidance": "核对泵和电机型号、泵轴转速、传动功率、带轮直径、带根数、长度基准及介质环境。不要把发动机水泵附件带与工业水泵驱动带混为一类。",
+      "equipment": [
+        "工业循环水泵",
+        "工艺泵",
+        "冷却系统泵组",
+        "带传动泵站"
+      ],
+      "faqs": [
+        [
+          "工业水泵与汽车水泵皮带一样吗？",
+          "不是同一查询类型。汽车水泵若由附件带驱动，需按车辆发动机结构选；工业泵按泵组传动设计选。"
+        ],
+        [
+          "泵带只按截面型号选择可以吗？",
+          "不够，还需长度基准、带轮槽型、功率和转速。"
+        ]
+      ],
+      "related": [
+        "industrial-machinery",
+        "air-compressor-belts",
+        "industrial-fan-belts"
+      ],
+      "seo_intro": "带传动水泵和工艺泵可采用 V 带、多楔带或专用传动结构。常见应用包括循环水泵、工艺泵和部分工业设备泵组。需要结合泵轴转速、负载、环境、带轮槽型与张紧方式选型。"
+    },
+    "machine-tool-drive-belts": {
+      "title": "机床 / 车床 / 钻床传动带",
+      "en": "Machine Tool Drive Belts",
+      "family_ids": [
+        "classical",
+        "narrow",
+        "rawedge",
+        "metric-timing",
+        "imperial-timing",
+        "curvilinear",
+        "variable-speed"
+      ],
+      "terms": [
+        "机床皮带",
+        "lathe drive belt",
+        "drilling machine belt",
+        "milling machine belt",
+        "CNC machine timing belt"
+      ],
+      "overview": "机床、车床、钻床、铣床和木工设备可在主轴、进给、附件或定位机构中使用 V 带或同步带。具体结构取决于主轴功率、转速范围、定位精度和制造商设计，不能把同步带与摩擦传动 V 带互换。",
+      "guidance": "请提供机床品牌、型号、主轴/进给驱动位置、转速范围、旧带型号、截面/齿形、长度基准和带轮/同步轮尺寸。",
+      "equipment": [
+        "车床",
+        "钻床",
+        "铣床",
+        "木工刨床 / 锯床",
+        "数控机床辅助驱动"
+      ],
+      "faqs": [
+        [
+          "车床主轴适合用哪种皮带？",
+          "取决于原设计，可能是 V 带、窄 V 带或同步带，需要先识别结构。"
+        ],
+        [
+          "同步带和 V 带能否替换？",
+          "不能。两者传力方式和带轮结构不同。"
+        ]
+      ],
+      "related": [
+        "industrial-machinery",
+        "textile-machine-belts",
+        "woodworking-machine-belts"
+      ],
+      "seo_intro": "机床、车床、钻床、铣床和木工设备可在主轴、进给、附件或定位机构中使用 V 带或同步带。具体结构取决于主轴功率、转速范围、定位精度和制造商设计，不能把同步带与摩擦传动 V 带互换。"
+    },
+    "textile-machine-belts": {
+      "title": "纺织机械传动带",
+      "en": "Textile Machinery Drive Belts",
+      "family_ids": [
+        "metric-timing",
+        "imperial-timing",
+        "curvilinear",
+        "pu-timing",
+        "round",
+        "classical",
+        "narrow"
+      ],
+      "terms": [
+        "纺织机械皮带",
+        "textile machine timing belt",
+        "spinning machine drive belt",
+        "weaving machine belt"
+      ],
+      "overview": "纺织行业设备可能采用同步带、V 带、圆带或其他专用传动带，应用位置包括主传动、喂纱/输送、定长和定位机构。高转速、低振动及同步精度要求会影响带型选择。",
+      "guidance": "确认纺纱、织造、针织、染整或后整理设备的具体机型和驱动位置，并核对节距/齿数/带宽或 V 带截面和长度基准。",
+      "equipment": [
+        "纺纱机",
+        "织机",
+        "针织机",
+        "纺织后整理设备",
+        "纤维处理和输送设备"
+      ],
+      "faqs": [
+        [
+          "纺织机都使用同步带吗？",
+          "不是。设备位置不同，可能使用 V 带、同步带或圆带。"
+        ],
+        [
+          "同步带需要哪些尺寸？",
+          "齿形、节距、齿数、带宽、芯线结构和带轮齿形。"
+        ]
+      ],
+      "related": [
+        "textile-printing-and-woodworking",
+        "packaging-and-automation"
+      ],
+      "seo_intro": "纺织行业设备可能采用同步带、V 带、圆带或其他专用传动带，应用位置包括主传动、喂纱/输送、定长和定位机构。高转速、低振动及同步精度要求会影响带型选择。"
+    },
+    "packaging-machine-belts": {
+      "title": "包装机械传动带",
+      "en": "Packaging Machinery Belts",
+      "family_ids": [
+        "pu-timing",
+        "metric-timing",
+        "imperial-timing",
+        "curvilinear",
+        "open-timing",
+        "flat",
+        "round",
+        "conveyor",
+        "elastic"
+      ],
+      "terms": [
+        "包装机皮带",
+        "packaging machine timing belt",
+        "packaging conveyor belt",
+        "labeling machine belt",
+        "carton packaging drive belt"
+      ],
+      "overview": "包装机械包含送料、定长、封切、贴标、输送、分拣和同步定位等多个驱动位置。同步带、PU 带、平带、圆带和输送带可能共同出现在同一条包装线上，选型必须按照具体驱动任务区分。",
+      "guidance": "提供包装机品牌/型号、工位名称、带型、节距、齿数、带宽、材料、背胶/挡块或导条要求。食品或医药包装需确认接触材料及适用法规。",
+      "equipment": [
+        "立式包装机",
+        "枕式包装机",
+        "装盒 / 装箱机",
+        "贴标机",
+        "灌装与封口线",
+        "自动送料和分拣设备"
+      ],
+      "faqs": [
+        [
+          "包装机可以统一使用一种皮带吗？",
+          "不能。定位、输送和同步传动位置可能需要不同类型的带。"
+        ],
+        [
+          "食品包装线是否一定要食品级皮带？",
+          "与食品直接接触的部位需按法规和材料认证确认，不能默认普通皮带符合。"
+        ]
+      ],
+      "related": [
+        "packaging-and-automation",
+        "conveying-and-logistics",
+        "food-processing-conveyor-belts"
+      ],
+      "seo_intro": "包装机械包含送料、定长、封切、贴标、输送、分拣和同步定位等多个驱动位置。同步带、PU 带、平带、圆带和输送带可能共同出现在同一条包装线上，选型必须按照具体驱动任务区分。"
+    },
+    "printing-paper-machine-belts": {
+      "title": "印刷 / 造纸设备传动带",
+      "en": "Printing & Paper Machinery Belts",
+      "family_ids": [
+        "metric-timing",
+        "imperial-timing",
+        "curvilinear",
+        "pu-timing",
+        "flat",
+        "round",
+        "classical",
+        "narrow"
+      ],
+      "terms": [
+        "印刷机皮带",
+        "printing press timing belt",
+        "paper converting machine belt",
+        "paper processing drive belt"
+      ],
+      "overview": "印刷和纸加工设备可能使用同步带、平带、V 带及专用输送带，服务于送纸、定位、滚筒同步和纸张输送。同步精度、运行平稳性、抗静电或表面摩擦要求应按设备和纸材决定。",
+      "guidance": "核对印刷机/纸加工设备品牌、型号、送纸/滚筒/输送位置、同步带齿形和节距，或摩擦带的厚度、表面和接头要求。",
+      "equipment": [
+        "胶印机",
+        "数字印刷机",
+        "纸箱 / 瓦楞纸加工设备",
+        "纸张分切机",
+        "折页 / 裁切设备"
+      ],
+      "faqs": [
+        [
+          "印刷机皮带更换只要长度相同吗？",
+          "不够，需核对齿形、节距、宽度、导向与表面性能。"
+        ],
+        [
+          "纸张输送带需要哪些信息？",
+          "带体材料、表面摩擦、厚度、接头、导条和输送路径。"
+        ]
+      ],
+      "related": [
+        "textile-printing-and-woodworking",
+        "packaging-and-automation"
+      ],
+      "seo_intro": "印刷和纸加工设备可能使用同步带、平带、V 带及专用输送带，服务于送纸、定位、滚筒同步和纸张输送。同步精度、运行平稳性、抗静电或表面摩擦要求应按设备和纸材决定。"
+    },
+    "woodworking-machine-belts": {
+      "title": "木工机械传动带",
+      "en": "Woodworking Machinery Belts",
+      "family_ids": [
+        "classical",
+        "narrow",
+        "rawedge",
+        "metric-timing",
+        "imperial-timing",
+        "curvilinear",
+        "flat"
+      ],
+      "terms": [
+        "木工机械皮带",
+        "woodworking machine V belt",
+        "planer drive belt",
+        "saw machine timing belt",
+        "wood processing conveyor belt"
+      ],
+      "overview": "木工机械包括锯切、刨削、铣削、砂光和板材输送设备。主轴动力传递可能采用 V 带，定位与同步机构可能采用同步带，板材搬运和送料机构可能使用平带或输送带。",
+      "guidance": "提供设备型号、锯轴/刨轴/送料驱动位置、功率和转速，以及原带截面、长度基准或同步带节距/齿数。木屑粉尘和温度也会影响材料选择。",
+      "equipment": [
+        "圆锯机",
+        "带锯机",
+        "刨床 / 压刨机",
+        "砂光机",
+        "木工 CNC 与送料线"
+      ],
+      "faqs": [
+        [
+          "木工机皮带可直接按 A/B 型号替换吗？",
+          "必须核对带轮槽型、长度基准和工作速度；不能仅凭 A/B 标记判断。"
+        ],
+        [
+          "木工送料机构用什么带？",
+          "依设备设计，可能使用同步带、平带或输送带。"
+        ]
+      ],
+      "related": [
+        "textile-printing-and-woodworking",
+        "machine-tool-drive-belts",
+        "conveying-and-logistics"
+      ],
+      "seo_intro": "木工机械包括锯切、刨削、铣削、砂光和板材输送设备。主轴动力传递可能采用 V 带，定位与同步机构可能采用同步带，板材搬运和送料机构可能使用平带或输送带。"
+    },
+    "warehouse-conveyor-belts": {
+      "title": "仓储物流 / 包裹分拣输送带",
+      "en": "Warehouse & Intralogistics Conveyor Belts",
+      "family_ids": [
+        "conveyor",
+        "pu-timing",
+        "flat",
+        "round",
+        "elastic",
+        "open-timing"
+      ],
+      "terms": [
+        "仓储输送带",
+        "warehouse conveyor belt",
+        "parcel sorting belt",
+        "intralogistics conveyor belt",
+        "live roller drive belt"
+      ],
+      "overview": "仓储物流系统包括滚筒输送、皮带输送、合流/分流、包裹分拣、提升和自动化仓储设备。不同工位可能采用 PU 输送带、同步带、平带、圆带或滚筒驱动带，选型要看负载、速度、滚筒结构和定位要求。",
+      "guidance": "提供输送机类型、输送物、负载、速度、滚筒直径、带宽、带长、驱动形式、导条/挡板和接头要求。若是 live roller 系统，必须按滚筒系统具体规格匹配。",
+      "equipment": [
+        "滚筒输送机",
+        "皮带输送机",
+        "包裹分拣线",
+        "自动仓储 / 提升机",
+        "交叉带分拣系统"
+      ],
+      "faqs": [
+        [
+          "物流输送线都能用普通平皮带吗？",
+          "不能。滚筒驱动、同步输送、分拣和提升系统的结构要求不同。"
+        ],
+        [
+          "如何确认仓储输送带材料？",
+          "依据输送物、摩擦、磨耗、清洁、温度和设备结构确定。"
+        ]
+      ],
+      "related": [
+        "conveying-and-logistics",
+        "packaging-and-automation"
+      ],
+      "seo_intro": "仓储物流系统包括滚筒输送、皮带输送、合流/分流、包裹分拣、提升和自动化仓储设备。不同工位可能采用 PU 输送带、同步带、平带、圆带或滚筒驱动带，选型要看负载、速度、滚筒结构和定位要求。"
+    },
+    "food-processing-conveyor-belts": {
+      "title": "食品加工 / 食品包装输送带",
+      "en": "Food Processing & Food Packaging Belts",
+      "family_ids": [
+        "conveyor",
+        "pu-timing",
+        "flat",
+        "round"
+      ],
+      "terms": [
+        "食品输送带",
+        "food processing conveyor belt",
+        "food grade PU belt",
+        "food packaging conveyor belt",
+        "food conveyor belt"
+      ],
+      "overview": "食品加工和包装线可能采用 PU 输送带、同步带、平带或专用输送带。食品接触部位必须根据目标市场法规、清洗方式、温度、油脂和产品类型选择相应材料与认证，不应将一般工业皮带称为食品级。",
+      "guidance": "请确认食品接触区域、干湿清洗方式、温度、油脂/化学品、带体材料、颜色、表面、接头、导条和所需认证。",
+      "equipment": [
+        "食品分拣线",
+        "烘焙与面包输送线",
+        "肉类 / 水产加工线",
+        "饮料灌装和包装线",
+        "食品包装和装箱线"
+      ],
+      "faqs": [
+        [
+          "所有 PU 皮带都是食品级吗？",
+          "不是。必须核对具体材料、背胶、加工和目标市场合规文件。"
+        ],
+        [
+          "食品线皮带如何选型？",
+          "需同时核对食品接触要求、清洗环境、温度、带宽和输送结构。"
+        ]
+      ],
+      "related": [
+        "conveying-and-logistics",
+        "packaging-and-automation"
+      ],
+      "seo_intro": "食品加工和包装线可能采用 PU 输送带、同步带、平带或专用输送带。食品接触部位必须根据目标市场法规、清洗方式、温度、油脂和产品类型选择相应材料与认证，不应将一般工业皮带称为食品级。"
+    },
+    "atv-utv-cvt-belts": {
+      "title": "ATV / UTV / Side-by-Side CVT 变速带",
+      "en": "ATV & UTV CVT Drive Belts",
+      "family_ids": [
+        "powersports-cvt",
+        "motorcycle-drive"
+      ],
+      "terms": [
+        "ATV CVT belt",
+        "UTV drive belt",
+        "side by side CVT belt",
+        "all terrain vehicle belt"
+      ],
+      "overview": "ATV、UTV 和 Side-by-Side 车辆常使用 CVT 变速带。品牌和车型之间的皮带长度、顶宽、角度、齿形、材料和 OE 编号可能不同；同一车系也可能因年份、排量和配置变化。",
+      "guidance": "务必提供品牌、完整车型、年份、排量、发动机/配置、OEM 零件号。仅凭“ATV belt”或外观相似不能确认适配。",
+      "equipment": [
+        "Can-Am ATV / UTV",
+        "Polaris Sportsman / Ranger / RZR",
+        "Arctic Cat ATV / Wildcat",
+        "Yamaha Rhino / Grizzly / UTV",
+        "Kawasaki Prairie / ATV"
+      ],
+      "faqs": [
+        [
+          "不同品牌 ATV 的 CVT 带可以互换吗？",
+          "不能仅凭外观或长度判断，必须按对应车型和 OE 编号核对。"
+        ],
+        [
+          "ATV CVT 带需要确认哪些信息？",
+          "车型年份、发动机排量、OEM 编号、皮带规格和驱动配置。"
+        ]
+      ],
+      "related": [
+        "powersports-cvt",
+        "snowmobile-drive-belts",
+        "scooter-cvt-belts"
+      ],
+      "seo_intro": "ATV、UTV 和 Side-by-Side 车辆常使用 CVT 变速带。品牌和车型之间的皮带长度、顶宽、角度、齿形、材料和 OE 编号可能不同；同一车系也可能因年份、排量和配置变化。"
+    },
+    "snowmobile-drive-belts": {
+      "title": "雪地车 CVT 传动带",
+      "en": "Snowmobile CVT Drive Belts",
+      "family_ids": [
+        "powersports-cvt"
+      ],
+      "terms": [
+        "雪地车皮带",
+        "snowmobile drive belt",
+        "snowmobile CVT belt",
+        "snowmobile transmission belt"
+      ],
+      "overview": "雪地车 CVT 传动带需要应对低温、高扭矩、加速冲击和变速盘夹持等工况。不同品牌、车型、年份及发动机配置可能采用不同长度和结构；特定雪地车系列的原厂编号是优先识别依据。",
+      "guidance": "提供雪地车品牌、型号、年份、发动机排量/型号、OEM 编号、旧带标记和使用环境。高性能或改装车辆还需说明动力升级和传动盘配置。",
+      "equipment": [
+        "Ski-Doo / BRP 雪地车",
+        "Lynx 雪地车",
+        "Polaris Snowmobile",
+        "Arctic Cat Snowmobile"
+      ],
+      "faqs": [
+        [
+          "雪地车皮带能否按排量选择？",
+          "不够，同一排量不同车型/年份也可能使用不同 CVT 带。"
+        ],
+        [
+          "改装雪地车如何选带？",
+          "需核对动力输出、CVT 盘和制造商对改装配置的建议。"
+        ]
+      ],
+      "related": [
+        "powersports-cvt",
+        "atv-utv-cvt-belts"
+      ],
+      "seo_intro": "雪地车 CVT 传动带需要应对低温、高扭矩、加速冲击和变速盘夹持等工况。不同品牌、车型、年份及发动机配置可能采用不同长度和结构；特定雪地车系列的原厂编号是优先识别依据。"
+    },
+    "scooter-cvt-belts": {
+      "title": "踏板车 / Scooter CVT 传动带",
+      "en": "Scooter CVT Transmission Belts",
+      "family_ids": [
+        "motorcycle-drive",
+        "powersports-cvt"
+      ],
+      "terms": [
+        "踏板车皮带",
+        "scooter CVT belt",
+        "scooter transmission belt",
+        "moped drive belt"
+      ],
+      "overview": "踏板车和部分小型摩托车使用 CVT 传动带连接前后变速盘。带体宽度、角度、长度、齿形和材料都会影响传动比、夹持和寿命，不能将外观相似的皮带直接互换。",
+      "guidance": "提供品牌、车型、年份、排量、发动机代码、OEM 零件号、旧带宽度和长度。请区分 CVT 传动带与摩托车后轮同步带/最终传动带。",
+      "equipment": [
+        "踏板摩托车",
+        "Moped / 小型机车",
+        "城市通勤 Scooter",
+        "部分 CVT 结构摩托车"
+      ],
+      "faqs": [
+        [
+          "踏板车 CVT 带和摩托车最终传动带一样吗？",
+          "不是。CVT 带用于变速盘之间，最终传动带用于后轮驱动结构，设计不同。"
+        ],
+        [
+          "如何找正确的 Scooter 皮带？",
+          "优先按原厂编号、车型/年份/排量及旧带尺寸核对。"
+        ]
+      ],
+      "related": [
+        "powersports-cvt",
+        "atv-utv-cvt-belts"
+      ],
+      "seo_intro": "踏板车和部分小型摩托车使用 CVT 传动带连接前后变速盘。带体宽度、角度、长度、齿形和材料都会影响传动比、夹持和寿命，不能将外观相似的皮带直接互换。"
+    },
+    "automotive-serpentine-belts": {
+      "title": "汽车多楔带 / 蛇形附件带",
+      "en": "Automotive Serpentine & Micro-V Belts",
+      "family_ids": [
+        "accessory",
+        "ribbed"
+      ],
+      "terms": [
+        "汽车多楔带",
+        "serpentine belt",
+        "automotive Micro-V belt",
+        "alternator belt",
+        "AC compressor belt"
+      ],
+      "overview": "汽车多楔带/蛇形带用于发动机附件驱动系统，常见负载包括交流发电机和空调压缩机；部分车辆设计还由附件带驱动水泵或其他部件。车型、发动机、张紧器和附件布局决定带长、楔数及结构。",
+      "guidance": "提供 VIN 或品牌/车型/年份/发动机型号、附件配置、旧带零件号、楔数和有效长度。更换时还应检查张紧器、惰轮和带轮状态。",
+      "equipment": [
+        "乘用车发动机附件驱动",
+        "轻型商用车附件驱动",
+        "重型车辆附件系统（按具体产品线）",
+        "交流发电机和空调压缩机驱动"
+      ],
+      "faqs": [
+        [
+          "汽车多楔带只按 PK 长度购买吗？",
+          "还需核对楔数、长度基准、发动机代码和具体附件布局。"
+        ],
+        [
+          "多楔带会驱动水泵吗？",
+          "部分车型会，是否由附件带驱动取决于发动机设计。"
+        ]
+      ],
+      "related": [
+        "automotive-belt-drives"
+      ],
+      "seo_intro": "汽车多楔带/蛇形带用于发动机附件驱动系统，常见负载包括交流发电机和空调压缩机；部分车辆设计还由附件带驱动水泵或其他部件。车型、发动机、张紧器和附件布局决定带长、楔数及结构。"
+    },
+    "automotive-timing-belts": {
+      "title": "汽车发动机正时带",
+      "en": "Automotive Engine Timing Belts",
+      "family_ids": [
+        "auto-timing"
+      ],
+      "terms": [
+        "汽车正时带",
+        "engine timing belt",
+        "camshaft timing belt",
+        "timing belt kit",
+        "汽车发动机正时皮带"
+      ],
+      "overview": "汽车发动机正时带用于同步曲轴和凸轮轴，确保气门与活塞运动时序符合发动机设计。不同发动机可能使用不同齿形、齿数、宽度、长度和材料；部分车型将水泵包含在正时带套件中，需按发动机代码确认。",
+      "guidance": "提供 VIN、品牌、车型、年份、发动机代码、原厂编号和当前正时套件信息。不要使用仅凭长度相似的通用同步带替代发动机正时带。",
+      "equipment": [
+        "乘用车汽油发动机",
+        "轻型商用车发动机",
+        "采用正时皮带结构的柴油发动机",
+        "正时带套件 / 张紧轮 / 水泵组合（按发动机设计）"
+      ],
+      "faqs": [
+        [
+          "正时带和工业同步带一样吗？",
+          "不能按同一产品处理，发动机正时带有特定齿形、耐久和车辆应用要求。"
+        ],
+        [
+          "换正时带是否要同时换水泵？",
+          "取决于发动机结构和制造商维修要求。"
+        ]
+      ],
+      "related": [
+        "automotive-belt-drives"
+      ],
+      "seo_intro": "汽车发动机正时带用于同步曲轴和凸轮轴，确保气门与活塞运动时序符合发动机设计。不同发动机可能使用不同齿形、齿数、宽度、长度和材料；部分车型将水泵包含在正时带套件中，需按发动机代码确认。"
+    },
+    "linear-automation-timing-belts": {
+      "title": "自动化 / 直线定位同步带",
+      "en": "Automation & Linear Positioning Timing Belts",
+      "family_ids": [
+        "open-timing",
+        "pu-timing",
+        "metric-timing",
+        "imperial-timing",
+        "curvilinear"
+      ],
+      "terms": [
+        "自动化同步带",
+        "linear actuator timing belt",
+        "open ended timing belt",
+        "robot belt drive",
+        "automated positioning belt"
+      ],
+      "overview": "自动化设备中的同步带可承担传动、直线移动、定位或工件输送任务。开口同步带、PU 同步带和橡胶同步带在芯线、伸长、齿形、背面结构和加工能力方面有差异，应根据负载、速度、定位精度和运动方式选型。",
+      "guidance": "提供设备运动方式、行程、载荷、速度/加速度、节距、齿数、带宽、芯线材料、夹持方式和带轮规格。",
+      "equipment": [
+        "直线模组",
+        "机器人 / 自动装配单元",
+        "自动仓储升降机构",
+        "XY 定位平台",
+        "自动门与开合机构"
+      ],
+      "faqs": [
+        [
+          "线性模组都使用开口同步带吗？",
+          "不是，闭环同步带、开口带或其他传动结构取决于行程和布局。"
+        ],
+        [
+          "定位精度由皮带节距决定吗？",
+          "节距是关键参数之一，芯线伸长、张紧、带轮和机构刚性也会影响定位。"
+        ]
+      ],
+      "related": [
+        "packaging-and-automation",
+        "conveying-and-logistics"
+      ],
+      "seo_intro": "自动化设备中的同步带可承担传动、直线移动、定位或工件输送任务。开口同步带、PU 同步带和橡胶同步带在芯线、伸长、齿形、背面结构和加工能力方面有差异，应根据负载、速度、定位精度和运动方式选型。"
+    }
+  },
+  "machine_pages": [
+    {
+      "category": "agricultural",
+      "brand": "CLAAS",
+      "model": "CONSUL",
+      "rows": 17,
+      "oe_count": 15,
+      "url": "/applications/machines/agricultural/claas-consul/",
+      "title": "CLAAS CONSUL 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "COUNTERSHAFT DRIVE; CUTTING TABLE DRIVE; CYLINDER DRIVE; FAN MILL VARIABLE SPEED; HYDRAULIC PUMP DRIVE; KNIFE DRIVE; RADIATOR FAN DRIVE; REEL DRIVE VARIABLE SPEED; SHAKER SHOE DRIVE; STRAW SPREADER DRIVE; STRAW WALKER DRIVE; TRACTION DRIVE; TRACTION VARIATOR DRIVE; TURNING DRUM DRIVE; UNLOADING GRAIN TANK",
+      "source_domains": "gates-aem-prod.adobecqms.net",
+      "oem_numbers": "610830.1; 702509.0; 702536.0; 703314.0; 706087.0; 706829.0; 713506.2; 720695.0; 720696.1; 720866.0; 721306.0; 721307.0; 774099.0; 778561.1; 778717.1",
+      "source_model_original": "CLAAS CONSUL"
+    },
+    {
+      "category": "agricultural",
+      "brand": "CLAAS",
+      "model": "Columbus",
+      "rows": 19,
+      "oe_count": 19,
+      "url": "/applications/machines/agricultural/claas-columbus/",
+      "title": "CLAAS Columbus 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "ALTERNATOR DRIVE; BALER; CUTTING TABLE DRIVE; KNIFE DRIVE; PICK UP DRIVE; SHAKER SHOE FANNING MILL; SPREADER GRAIN IN TANK; STRAW WALKER ELEVATOR; TANK UNLOADER DRIVE; THRESHING MACHINE; TRACTION DRIVE",
+      "source_domains": "gates-aem-prod.adobecqms.net",
+      "oem_numbers": "506023.0; 506880.0; 506940.0; 624131.0; 750294.0; 750296.0; 750624.0; 751112.0; 756051.0; 756059.0; 772657.1; 772658.0; 772660.0; 773313.0; 774100.0; 775698.0; 800309.0; 801221.0; 801222.0",
+      "source_model_original": "CLAAS Columbus"
+    },
+    {
+      "category": "agricultural",
+      "brand": "CLAAS",
+      "model": "Dominator 80–85",
+      "rows": 29,
+      "oe_count": 28,
+      "url": "/applications/machines/agricultural/claas-dominator-80-85/",
+      "title": "CLAAS Dominator 80–85 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "AIR INTAKE DRIVE; AUGER (GRAIN); COUNTERSHAFT DRIVE; CUTTING TABLE DRIVE; CUTTING TABLE DRIVE CLUTCH; CYLINDER VARIATOR DRIVE; DISCHARGE DRIVE GRAIN TANK; FAN MILL VARIABLE SPEED; FEEDER AUGER; HYDRAULIC PUMP DRIVE; HYDRAULIC PUMP TRACTION DRIVE; KNIFE DRIVE; MAIN DRIVE; REEL DRIVE VARIABLE SPEED; SHAKER SHOE FANNING MILL; SHAKER SHOE RETURN AUGER; STRAW CHOPPER DRIVE; STRAW WALKER DRIVE; THRESHING MACHINE; TRACTION DRIVE; TRACTION VARIATOR DRIVE",
+      "source_domains": "gates-aem-prod.adobecqms.net",
+      "oem_numbers": "060306.4; 060949.1; 501925.0; 532011.1; 560562.0; 629035.0; 629036.0; 629214.1; 629510.1; 633030.2; 656028.0; 670224.1; 671012.2; 671015.0; 671083.0; 671209.0; 672358.0; 672359.1; 673601.0; 673614.1; 673625.0; 673639.1; 673690.1; 720866.0; 767057.1; 769202.1; 778717.1; 802931.0",
+      "source_model_original": "CLAAS Dominator 80–85"
+    },
+    {
+      "category": "agricultural",
+      "brand": "CLAAS",
+      "model": "Europa",
+      "rows": 6,
+      "oe_count": 6,
+      "url": "/applications/machines/agricultural/claas-europa/",
+      "title": "CLAAS Europa 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Baler; Countershaft - straw chopper; Knife drive; Radiator fan drive; Radiator fan drive (alternate configuration); Tank unloader drive",
+      "source_domains": "gates-aem-prod.adobecqms.net",
+      "oem_numbers": "506880.0; 756051.0; 756059.0; 758662.1; 758719.0; 801221.0",
+      "source_model_original": "CLAAS Europa"
+    },
+    {
+      "category": "agricultural",
+      "brand": "CLAAS",
+      "model": "Jaguar 670",
+      "rows": 5,
+      "oe_count": 5,
+      "url": "/applications/machines/agricultural/claas-jaguar-670/",
+      "title": "CLAAS Jaguar 670 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Alternator drive; Cleaning fan drive; Compressor drive; Fan drive; Main drive",
+      "source_domains": "gates-aem-prod.adobecqms.net",
+      "oem_numbers": "052393.1; 077276.0; 077400.0; 077796.0; 512087.0",
+      "source_model_original": "CLAAS Jaguar 670"
+    },
+    {
+      "category": "agricultural",
+      "brand": "CLAAS",
+      "model": "COMMANDOR 115 CS",
+      "rows": 30,
+      "oe_count": 30,
+      "url": "/applications/machines/agricultural/claas-commandor-115-cs/",
+      "title": "CLAAS COMMANDOR 115 CS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "AIR CONDITIONER; BLOWER VARIABLE SPEED DRIVE; CORN CHOPPER; CORN PICKER; CUTTERBAR DRIVE FROM 6.0 M; CUTTERBAR DRIVE TO 5.1 M; CYLINDER 500–1400 RPM; CYLINDER 650–1500 RPM; FEEDER HOUSING CUTTERBAR; GRAIN CHOPPER; GRAIN TANK UNLOADING; GROUND DRIVE; HPH-G PICKER; HYDRAULIC PUMP; INTERMEDIATE DRIVE BLOWER; INTERMEDIATE DRIVE CHOPPER; INTERMEDIATE DRIVE DRUM VARIABLE SPEED; INTERMEDIATE DRIVE SEPARATOR DRUM; INTERMEDIATE DRIVE SIEVE PAN; INTERMEDIATE DRIVE STRAW DISTRIBUTOR; INTERMEDIATE DRIVE THRESHING MECHANISM; ROTOR DRIVE; SEPARATOR DRUM; SIEVE BOX; STRAW SPREADER",
+      "source_domains": "gates-aem-prod.adobecqms.net",
+      "oem_numbers": "061700.1; 061701.2; 061872.0; 064168.2; 506671.2; 603017.3; 603247.1; 603337.0; 603380.1; 609762.0; 628630.0; 629002.1; 629763.0; 629908.0; 640653.1; 644014.1; 644015.1; 644016.1; 644017.1; 644018.1; 644141.1; 644177.0; 670224.1; 671013.1; 680334.1; 692149.0; 692150.0; 695610.1; 713506.2; 783430.1"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Case IH",
+      "model": "8-71-431",
+      "rows": 13,
+      "oe_count": 13,
+      "url": "/applications/machines/agricultural/case-ih-8-71-431/",
+      "title": "Case IH 8-71-431 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "FEEDER AUGER - REEL VARIATOR DRIVE; HYDRAULIC PUMP DRIVE; JACKSHAFT - PLATFORM DRIVE; JACKSHAFT - TRACTION DRIVE; MAIN DRIVE; PLATFORM DRIVE; RETURN AUGER - FAN DRIVE; RETURN AUGER DRIVE; RETURN ELEVATOR DRIVE; TANK UNLOADER DRIVE; THRESHING DRUM VARIATOR DRIVE",
+      "source_domains": "gates-aem-prod.adobecqms.net",
+      "oem_numbers": "1407035R1; 1407123R1; 1407324R1; 1408840R1; 1408855R1; 1410106R1; 1410279R1; 1410462R1; 3156221R92; 3158811R1; 726278R1; 769482R1; 790522R1",
+      "source_model_original": "Case IH 8-71-431"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Case IH",
+      "model": "8-91-531",
+      "rows": 11,
+      "oe_count": 11,
+      "url": "/applications/machines/agricultural/case-ih-8-91-531/",
+      "title": "Case IH 8-91-531 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "FEEDER AUGER - REEL VARIATOR DRIVE; HYDRAULIC PUMP DRIVE; JACKSHAFT - PLATFORM DRIVE; JACKSHAFT - TRACTION DRIVE; MAIN DRIVE; PLATFORM DRIVE; RETURN AUGER - FAN DRIVE; RETURN AUGER DRIVE; RETURN ELEVATOR DRIVE; TANK UNLOADER DRIVE; THRESHING DRUM VARIATOR DRIVE",
+      "source_domains": "gates-aem-prod.adobecqms.net",
+      "oem_numbers": "1407035R1; 1407123R1; 1410462R1; 3156221R92; 3157094R1; 3157600R1; 3157994R1; 3158455R1; 3159827R1; 726278R1; 790522R1",
+      "source_model_original": "Case IH 8-91-531"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Case IH",
+      "model": "9230",
+      "rows": 17,
+      "oe_count": 16,
+      "url": "/applications/machines/agricultural/case-ih-9230/",
+      "title": "Case IH 9230 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "A/C DRIVE; ALTERNATOR DRIVE; ENGINE DRIVE; FAN DRIVE; GRAIN ELEVATOR DRIVE; ROTARY AIR SCREEN; ROTARY AIR SCREEN DRIVE; SHOE DRIVE; STRAW CHOPPER / BEATER DRIVE; STRAW CHOPPER DRIVE; TAILINGS DRIVE; UNLOADING DRIVE, STANDARD; UNLOADING, DUAL DRIVE",
+      "source_domains": "gates-aem-prod.adobecqms.net",
+      "oem_numbers": "47490848; 84223612; 84247607; 84292639; 84345673; 84345674; 84376860; 86514512; 86517680; 86975809; 87283139; 87317063; 87526140; 87607871; 87733431; 9842161",
+      "source_model_original": "Case IH 9230"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Case IH",
+      "model": "9240",
+      "rows": 13,
+      "oe_count": 13,
+      "url": "/applications/machines/agricultural/case-ih-9240/",
+      "title": "Case IH 9240 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "A/C COMPRESSOR; ALTERNATOR (configuration A); ALTERNATOR (configuration B); ALTERNATOR (configuration C); CHOPPER DRIVE; CLEAN GRAIN ELEVATOR DRIVE, SINGLE / 2 SPEED; CLEANING SYSTEM DRIVE; DUAL DRIVE, UNLOAD, 4.0/4.5 BU/SEC CLUTCH; DUAL DRIVE, UNLOAD, 4.0/4.5 BU/SEC DRIVE; FAN DRIVE (configuration A); FAN DRIVE (configuration B); SINGLE DRIVE, UNLOAD, 4.0 BU/SEC; TAILINGS PROCESSOR",
+      "source_domains": "gates-aem-prod.adobecqms.net",
+      "oem_numbers": "47411931; 47463606; 47506727; 47513876; 47569912; 84238514; 84345673; 84345674; 84376860; 86517680; 86975809; 87283139; 87317063",
+      "source_model_original": "Case IH 9240"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Columbia Products",
+      "model": "132-360",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/columbia-products-132-360/",
+      "title": "Columbia Products 132-360 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Transmission",
+      "source_domains": "gates.com",
+      "oem_numbers": "754101",
+      "source_model_original": "Columbia Products 132-360"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Columbia Products",
+      "model": "132-390",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/agricultural/columbia-products-132-390/",
+      "title": "Columbia Products 132-390 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive; Variable speed",
+      "source_domains": "gates.com",
+      "oem_numbers": "754135; 754136",
+      "source_model_original": "Columbia Products 132-390"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Columbia Products",
+      "model": "436-2",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/agricultural/columbia-products-436-2/",
+      "title": "Columbia Products 436-2 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Deck; Drive",
+      "source_domains": "gates.com",
+      "oem_numbers": "7540167; 7540198",
+      "source_model_original": "Columbia Products 436-2"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "1002",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/cub-cadet-1002/",
+      "title": "Cub Cadet 1002 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive",
+      "source_domains": "gates.com",
+      "oem_numbers": "7540640",
+      "source_model_original": "Cub Cadet 1002"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "1440",
+      "rows": 3,
+      "oe_count": 3,
+      "url": "/applications/machines/agricultural/cub-cadet-1440/",
+      "title": "Cub Cadet 1440 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Deck; Transmission lower; with 38-inch belt O.C.; Transmission upper; with 35-inch belt O.C.",
+      "source_domains": "gates.com",
+      "oem_numbers": "7540240; 7540241; 7540264",
+      "source_model_original": "Cub Cadet 1440"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "1529",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/cub-cadet-1529/",
+      "title": "Cub Cadet 1529 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive",
+      "source_domains": "gates.com",
+      "oem_numbers": "7540640",
+      "source_model_original": "Cub Cadet 1529"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "1535 / 1541",
+      "rows": 4,
+      "oe_count": 4,
+      "url": "/applications/machines/agricultural/cub-cadet-1535-1541/",
+      "title": "Cub Cadet 1535 / 1541 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Belt; with 32-inch deck; Engine to J.S.; Engine to deck; Engine to transmission",
+      "source_domains": "gates.com",
+      "oem_numbers": "7540240; 7540241; 7540290; 7540347",
+      "source_model_original": "Cub Cadet 1535 / 1541"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "44-inch deck",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/agricultural/cub-cadet-44-inch-deck/",
+      "title": "Cub Cadet 44-inch deck 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Deck; Drive",
+      "source_domains": "gates.com",
+      "oem_numbers": "7543003; 7543004",
+      "source_model_original": "Cub Cadet 44-inch deck"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "583",
+      "rows": 3,
+      "oe_count": 3,
+      "url": "/applications/machines/agricultural/cub-cadet-583/",
+      "title": "Cub Cadet 583 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Deck; Spindle; Transmission",
+      "source_domains": "gates.com",
+      "oem_numbers": "7543001; 7543002; 7543003",
+      "source_model_original": "Cub Cadet 583"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "830",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/cub-cadet-830/",
+      "title": "Cub Cadet 830 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Deck",
+      "source_domains": "gates.com",
+      "oem_numbers": "7543050",
+      "source_model_original": "Cub Cadet 830"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "M48-KWS",
+      "rows": 3,
+      "oe_count": 3,
+      "url": "/applications/machines/agricultural/cub-cadet-m48-kws/",
+      "title": "Cub Cadet M48-KWS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Deck drive; PTO; Transmission",
+      "source_domains": "gates.com",
+      "oem_numbers": "01000399; 01005011; 02000068",
+      "source_model_original": "Cub Cadet M48-KWS"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "M50-KHS",
+      "rows": 3,
+      "oe_count": 3,
+      "url": "/applications/machines/agricultural/cub-cadet-m50-khs/",
+      "title": "Cub Cadet M50-KHS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Deck drive; PTO; Transmission",
+      "source_domains": "gates.com",
+      "oem_numbers": "00023887; 01005011; 02000653",
+      "source_model_original": "Cub Cadet M50-KHS"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "SC 500 EQ",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/cub-cadet-sc-500-eq/",
+      "title": "Cub Cadet SC 500 EQ 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive",
+      "source_domains": "gates.com",
+      "oem_numbers": "95404282",
+      "source_model_original": "Cub Cadet SC 500 EQ"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "SC 700 E / SC 700 H",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/agricultural/cub-cadet-sc-700-e-sc-700-h/",
+      "title": "Cub Cadet SC 700 E / SC 700 H 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Front drive; Rear drive",
+      "source_domains": "gates.com",
+      "oem_numbers": "954-04259A; 95404282",
+      "source_model_original": "Cub Cadet SC 700 E / SC 700 H"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Cub Cadet",
+      "model": "SC300 HW",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/cub-cadet-sc300-hw/",
+      "title": "Cub Cadet SC300 HW 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive",
+      "source_domains": "gates.com",
+      "oem_numbers": "954-04260",
+      "source_model_original": "Cub Cadet SC300 HW"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "200 Series Log Splitter",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/john-deere-200-series-log-splitter/",
+      "title": "John Deere 200 Series Log Splitter 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive",
+      "source_domains": "gates.com",
+      "oem_numbers": "PT5300",
+      "source_model_original": "John Deere 200 Series Log Splitter"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "3 H.P. Edger",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/john-deere-3-h-p-edger/",
+      "title": "John Deere 3 H.P. Edger 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Blade",
+      "source_domains": "gates.com",
+      "oem_numbers": "M47150",
+      "source_model_original": "John Deere 3 H.P. Edger"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "31S Sweeper",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/john-deere-31s-sweeper/",
+      "title": "John Deere 31S Sweeper 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "M45815",
+      "source_model_original": "John Deere 31S Sweeper"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "3K Edger",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/john-deere-3k-edger/",
+      "title": "John Deere 3K Edger 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Blade",
+      "source_domains": "gates.com",
+      "oem_numbers": "M47159",
+      "source_model_original": "John Deere 3K Edger"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "4 H.P. Edger",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/john-deere-4-h-p-edger/",
+      "title": "John Deere 4 H.P. Edger 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Blade",
+      "source_domains": "gates.com",
+      "oem_numbers": "M47150",
+      "source_model_original": "John Deere 4 H.P. Edger"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "450C",
+      "rows": 3,
+      "oe_count": 3,
+      "url": "/applications/machines/agricultural/john-deere-450c/",
+      "title": "John Deere 450C 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Fan belt; serial number 13560 and before; Fan belt; serial number 13561–15484; Fan belt; serial number 15485 and after",
+      "source_domains": "gates.com",
+      "oem_numbers": "T20161; T24473; T24757",
+      "source_model_original": "John Deere 450C"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "5 / 5A / 5B Sprayer",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/agricultural/john-deere-5-5a-5b-sprayer/",
+      "title": "John Deere 5 / 5A / 5B Sprayer 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Gear pump; Piston pump",
+      "source_domains": "gates.com",
+      "oem_numbers": "M41335; M44178",
+      "source_model_original": "John Deere 5 / 5A / 5B Sprayer"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "500 Industrial",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/john-deere-500-industrial/",
+      "title": "John Deere 500 Industrial 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Fan and generator",
+      "source_domains": "gates.com",
+      "oem_numbers": "AR32659R",
+      "source_model_original": "John Deere 500 Industrial"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "5101E",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/agricultural/john-deere-5101e/",
+      "title": "John Deere 5101E 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Serpentine belt; cab; serial no. 340000 and before; Serpentine belt; cab; serial no. 340001 and after",
+      "source_domains": "gates.com",
+      "oem_numbers": "R133703; SU303445",
+      "source_model_original": "John Deere 5101E"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "6130D",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/john-deere-6130d/",
+      "title": "John Deere 6130D 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Serpentine belt; with cab",
+      "source_domains": "gates.com",
+      "oem_numbers": "SU23542",
+      "source_model_original": "John Deere 6130D"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "6220",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/agricultural/john-deere-6220/",
+      "title": "John Deere 6220 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Fan and alternator belt; Fan, alternator and A/C belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "L111601; L114489",
+      "source_model_original": "John Deere 6220"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "6230",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/agricultural/john-deere-6230/",
+      "title": "John Deere 6230 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Serpentine belt; with A/C; Serpentine belt; without A/C",
+      "source_domains": "gates.com",
+      "oem_numbers": "L111600; L114488",
+      "source_model_original": "John Deere 6230"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "7 Sprayer",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/john-deere-7-sprayer/",
+      "title": "John Deere 7 Sprayer 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Pump",
+      "source_domains": "gates.com",
+      "oem_numbers": "R1561R",
+      "source_model_original": "John Deere 7 Sprayer"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "A25 Pressure Washer",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/john-deere-a25-pressure-washer/",
+      "title": "John Deere A25 Pressure Washer 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive; serial no. 26000 and after",
+      "source_domains": "gates.com",
+      "oem_numbers": "PT5762",
+      "source_model_original": "John Deere A25 Pressure Washer"
+    },
+    {
+      "category": "agricultural",
+      "brand": "John Deere",
+      "model": "A40 Pressure Washer",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/john-deere-a40-pressure-washer/",
+      "title": "John Deere A40 Pressure Washer 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive; serial no. 26001 and after",
+      "source_domains": "gates.com",
+      "oem_numbers": "TY7745",
+      "source_model_original": "John Deere A40 Pressure Washer"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Kees F.D.",
+      "model": "100528 Power Rake / Overseeder",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/agricultural/kees-f-d-100528-power-rake-overseeder/",
+      "title": "Kees F.D. 100528 Power Rake / Overseeder 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive; with 36-inch belt O.C.; Drive; with 39-inch belt O.C.",
+      "source_domains": "gates.com",
+      "oem_numbers": "103032; VB62F",
+      "source_model_original": "Kees F.D. 100528 Power Rake / Overseeder"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Kees F.D.",
+      "model": "FN-100",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/kees-f-d-fn-100/",
+      "title": "Kees F.D. FN-100 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "VB62F",
+      "source_model_original": "Kees F.D. FN-100"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Kees F.D.",
+      "model": "HM61 / HM61B Moto-Rake",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/kees-f-d-hm61-hm61b-moto-rake/",
+      "title": "Kees F.D. HM61 / HM61B Moto-Rake 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "VB62F",
+      "source_model_original": "Kees F.D. HM61 / HM61B Moto-Rake"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Lambert",
+      "model": "SG-5311WB Sweeper",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/lambert-sg-5311wb-sweeper/",
+      "title": "Lambert SG-5311WB Sweeper 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Belt; with 29-inch belt O.C.",
+      "source_domains": "gates.com",
+      "oem_numbers": "11575",
+      "source_model_original": "Lambert SG-5311WB Sweeper"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Lawn-Boy",
+      "model": "1010 / 1011 / 1012 / 1013 / 1014 Edger",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/lawn-boy-1010-1011-1012-1013-1014-edger/",
+      "title": "Lawn-Boy 1010 / 1011 / 1012 / 1013 / 1014 Edger 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Blade",
+      "source_domains": "gates.com",
+      "oem_numbers": "603682",
+      "source_model_original": "Lawn-Boy 1010 / 1011 / 1012 / 1013 / 1014 Edger"
+    },
+    {
+      "category": "agricultural",
+      "brand": "Lawn-Boy",
+      "model": "1015 / 1016 Edger",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/agricultural/lawn-boy-1015-1016-edger/",
+      "title": "Lawn-Boy 1015 / 1016 Edger 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "607198",
+      "source_model_original": "Lawn-Boy 1015 / 1016 Edger"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "EXT Special",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-ext-special/",
+      "title": "Arctic Cat EXT Special 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0227-103"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "F1000 EFI Sno Pro",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-f1000-efi-sno-pro/",
+      "title": "Arctic Cat F1000 EFI Sno Pro 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0627-060"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "F5 EFI",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-f5-efi/",
+      "title": "Arctic Cat F5 EFI 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0627-046"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "F6 EFI",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-f6-efi/",
+      "title": "Arctic Cat F6 EFI 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0627-046"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "F8 EFI",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-f8-efi/",
+      "title": "Arctic Cat F8 EFI 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0627-046"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "Jag 340",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-jag-340/",
+      "title": "Arctic Cat Jag 340 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0227-100"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "Jag AFS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-jag-afs/",
+      "title": "Arctic Cat Jag AFS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0227-103"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "Jaguar Z1 1100 EFI",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-jaguar-z1-1100-efi/",
+      "title": "Arctic Cat Jaguar Z1 1100 EFI 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0627-047"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "Lynx",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-lynx/",
+      "title": "Arctic Cat Lynx 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0227-030"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "Panther 660 Touring",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-panther-660-touring/",
+      "title": "Arctic Cat Panther 660 Touring 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0627-013"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "Wildcat 1000 / Limited / Wildcat 4 / 4X / EPS / X / X Limited",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-wildcat-1000-limited-wildcat-4-4x-eps-x-x-limited/",
+      "title": "Arctic Cat Wildcat 1000 / Limited / Wildcat 4 / 4X / EPS / X / X Limited 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "0823-496"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "Wildcat Sport / Wildcat Trail",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-wildcat-sport-wildcat-trail/",
+      "title": "Arctic Cat Wildcat Sport / Wildcat Trail 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "0823-497"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "Z 370",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-z-370/",
+      "title": "Arctic Cat Z 370 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0627-021"
+    },
+    {
+      "category": "powersports",
+      "brand": "Arctic Cat",
+      "model": "Z 570",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/arctic-cat-z-570/",
+      "title": "Arctic Cat Z 570 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "0627-021"
+    },
+    {
+      "category": "powersports",
+      "brand": "Bombardier",
+      "model": "Backcountry / Freeride / MX Z / Renegade / Summit family (listed variants)",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/bombardier-backcountry-freeride-mx-z-renegade-summit-family-listed-variants/",
+      "title": "Bombardier Backcountry / Freeride / MX Z / Renegade / Summit family (listed variants) 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "417300531"
+    },
+    {
+      "category": "powersports",
+      "brand": "Bombardier",
+      "model": "Expedition",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/powersports/bombardier-expedition/",
+      "title": "Bombardier Expedition 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "417300377; 417300391"
+    },
+    {
+      "category": "powersports",
+      "brand": "Bombardier",
+      "model": "Expedition Xtreme / Freeride / GSX / MX Z / Renegade / Summit (listed variants)",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/bombardier-expedition-xtreme-freeride-gsx-mx-z-renegade-summit-listed-variants/",
+      "title": "Bombardier Expedition Xtreme / Freeride / GSX / MX Z / Renegade / Summit (listed variants) 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "417300391"
+    },
+    {
+      "category": "powersports",
+      "brand": "Bombardier",
+      "model": "Outlander 800 HO EFI / XT / Outlander MAX",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/bombardier-outlander-800-ho-efi-xt-outlander-max/",
+      "title": "Bombardier Outlander 800 HO EFI / XT / Outlander MAX 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "420280360"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Defender Max HD8 DPS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-defender-max-hd8-dps/",
+      "title": "Can-Am Defender Max HD8 DPS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-654",
+      "source_model_original": "Can-Am Defender Max HD8 DPS"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Defender Max HD8 XT",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-defender-max-hd8-xt/",
+      "title": "Can-Am Defender Max HD8 XT 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-654",
+      "source_model_original": "Can-Am Defender Max HD8 XT"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Defender XT Cab HD10",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-defender-xt-cab-hd10/",
+      "title": "Can-Am Defender XT Cab HD10 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-654",
+      "source_model_original": "Can-Am Defender XT Cab HD10"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Defender XT Cab HD8",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-defender-xt-cab-hd8/",
+      "title": "Can-Am Defender XT Cab HD8 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-654",
+      "source_model_original": "Can-Am Defender XT Cab HD8"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Defender XT HD10",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-defender-xt-hd10/",
+      "title": "Can-Am Defender XT HD10 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-654",
+      "source_model_original": "Can-Am Defender XT HD10"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Defender XT HD8",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-defender-xt-hd8/",
+      "title": "Can-Am Defender XT HD8 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-654",
+      "source_model_original": "Can-Am Defender XT HD8"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Maverick 1000R DPS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-maverick-1000r-dps/",
+      "title": "Can-Am Maverick 1000R DPS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "715-900-212",
+      "source_model_original": "Can-Am Maverick 1000R DPS"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Maverick 1000R X MR",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-maverick-1000r-x-mr/",
+      "title": "Can-Am Maverick 1000R X MR 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "715-900-212",
+      "source_model_original": "Can-Am Maverick 1000R X MR"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Maverick 1000R X XC",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-maverick-1000r-x-xc/",
+      "title": "Can-Am Maverick 1000R X XC 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "715-900-212",
+      "source_model_original": "Can-Am Maverick 1000R X XC"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Maverick 1000R XC",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-maverick-1000r-xc/",
+      "title": "Can-Am Maverick 1000R XC 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "715-900-212",
+      "source_model_original": "Can-Am Maverick 1000R XC"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Maverick 1000R XC DPS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-maverick-1000r-xc-dps/",
+      "title": "Can-Am Maverick 1000R XC DPS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "715-900-212",
+      "source_model_original": "Can-Am Maverick 1000R XC DPS"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Maverick Max 1000R DPS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-maverick-max-1000r-dps/",
+      "title": "Can-Am Maverick Max 1000R DPS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "715-900-212",
+      "source_model_original": "Can-Am Maverick Max 1000R DPS"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Outlander Max 570 DPS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-outlander-max-570-dps/",
+      "title": "Can-Am Outlander Max 570 DPS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "715-000-302",
+      "source_model_original": "Can-Am Outlander Max 570 DPS"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Outlander Max 570 XT",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-outlander-max-570-xt/",
+      "title": "Can-Am Outlander Max 570 XT 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-360",
+      "source_model_original": "Can-Am Outlander Max 570 XT"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Outlander Max 650 EFI XT",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-outlander-max-650-efi-xt/",
+      "title": "Can-Am Outlander Max 650 EFI XT 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-360",
+      "source_model_original": "Can-Am Outlander Max 650 EFI XT"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Outlander Max 800R EFI DPS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-outlander-max-800r-efi-dps/",
+      "title": "Can-Am Outlander Max 800R EFI DPS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-360",
+      "source_model_original": "Can-Am Outlander Max 800R EFI DPS"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Outlander Max 800R EFI XT",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-outlander-max-800r-efi-xt/",
+      "title": "Can-Am Outlander Max 800R EFI XT 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-360",
+      "source_model_original": "Can-Am Outlander Max 800R EFI XT"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Outlander Max 800R EFI XT-P",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-outlander-max-800r-efi-xt-p/",
+      "title": "Can-Am Outlander Max 800R EFI XT-P 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-360",
+      "source_model_original": "Can-Am Outlander Max 800R EFI XT-P"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Renegade 1000",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-renegade-1000/",
+      "title": "Can-Am Renegade 1000 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-360",
+      "source_model_original": "Can-Am Renegade 1000"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Renegade 1000 X XC",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-renegade-1000-x-xc/",
+      "title": "Can-Am Renegade 1000 X XC 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-360",
+      "source_model_original": "Can-Am Renegade 1000 X XC"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Renegade 500",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-renegade-500/",
+      "title": "Can-Am Renegade 500 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-360",
+      "source_model_original": "Can-Am Renegade 500"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Renegade 800R",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-renegade-800r/",
+      "title": "Can-Am Renegade 800R 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-360",
+      "source_model_original": "Can-Am Renegade 800R"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Renegade 800R X XC",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-renegade-800r-x-xc/",
+      "title": "Can-Am Renegade 800R X XC 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "422-280-360",
+      "source_model_original": "Can-Am Renegade 800R X XC"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Commander",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-commander/",
+      "title": "Can-Am Commander 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "420280362"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Commander / Commander MAX / Commander XT",
+      "rows": 2,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-commander-commander-max-commander-xt/",
+      "title": "Can-Am Commander / Commander MAX / Commander XT 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "715000302"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Commander / Commander MAX / Commander XT / Maverick / Maverick MAX",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-commander-commander-max-commander-xt-maverick-maverick-max/",
+      "title": "Can-Am Commander / Commander MAX / Commander XT / Maverick / Maverick MAX 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "715900212"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Maverick Sport 1000R X MR",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-maverick-sport-1000r-x-mr/",
+      "title": "Can-Am Maverick Sport 1000R X MR 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "417-300-383"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Maverick Sport 1000R X RC",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-maverick-sport-1000r-x-rc/",
+      "title": "Can-Am Maverick Sport 1000R X RC 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "417-300-383"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Maverick Sport 1000R X XC",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-maverick-sport-1000r-x-xc/",
+      "title": "Can-Am Maverick Sport 1000R X XC 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "417-300-383"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Maverick X3 Turbo",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/powersports/can-am-maverick-x3-turbo/",
+      "title": "Can-Am Maverick X3 Turbo 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "422280651; 422280652"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Outlander / Outlander MAX",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-outlander-outlander-max/",
+      "title": "Can-Am Outlander / Outlander MAX 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "715900030"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Outlander / Outlander MAX / Outlander XT",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-outlander-outlander-max-outlander-xt/",
+      "title": "Can-Am Outlander / Outlander MAX / Outlander XT 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "715000302"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Outlander / Outlander MAX / Outlander XT / Renegade",
+      "rows": 5,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/can-am-outlander-outlander-max-outlander-xt-renegade/",
+      "title": "Can-Am Outlander / Outlander MAX / Outlander XT / Renegade 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "715000302"
+    },
+    {
+      "category": "powersports",
+      "brand": "Can-Am",
+      "model": "Ryker",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/powersports/can-am-ryker/",
+      "title": "Can-Am Ryker 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "417300571; 422280654"
+    },
+    {
+      "category": "powersports",
+      "brand": "Garelli",
+      "model": "GFM 50 QT 2.R Tiesse R 2T",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/garelli-gfm-50-qt-2-r-tiesse-r-2t/",
+      "title": "Garelli GFM 50 QT 2.R Tiesse R 2T 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "GA06570"
+    },
+    {
+      "category": "powersports",
+      "brand": "Garelli",
+      "model": "GFM 50 QT-3 Tiesse 4T",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/garelli-gfm-50-qt-3-tiesse-4t/",
+      "title": "Garelli GFM 50 QT-3 Tiesse 4T 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "GA06714"
+    },
+    {
+      "category": "powersports",
+      "brand": "Kawasaki",
+      "model": "KFX700",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/kawasaki-kfx700/",
+      "title": "Kawasaki KFX700 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "59011-0003"
+    },
+    {
+      "category": "powersports",
+      "brand": "Kawasaki",
+      "model": "KRF750 Teryx 4x4",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/kawasaki-krf750-teryx-4x4/",
+      "title": "Kawasaki KRF750 Teryx 4x4 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "59011-0019"
+    },
+    {
+      "category": "powersports",
+      "brand": "Kawasaki",
+      "model": "KVF360 Prairie 2x4",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/kawasaki-kvf360-prairie-2x4/",
+      "title": "Kawasaki KVF360 Prairie 2x4 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "59011-0003"
+    },
+    {
+      "category": "powersports",
+      "brand": "Kawasaki",
+      "model": "KVF650 Brute Force 4x4",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/kawasaki-kvf650-brute-force-4x4/",
+      "title": "Kawasaki KVF650 Brute Force 4x4 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "59011-0003"
+    },
+    {
+      "category": "powersports",
+      "brand": "Lynx",
+      "model": "Adventure GT 1200 4-TEC",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/lynx-adventure-gt-1200-4-tec/",
+      "title": "Lynx Adventure GT 1200 4-TEC 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "417300377"
+    },
+    {
+      "category": "powersports",
+      "brand": "Lynx",
+      "model": "Adventure GT 1200 4-TEC / Ranger 1200 4-TEC",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/lynx-adventure-gt-1200-4-tec-ranger-1200-4-tec/",
+      "title": "Lynx Adventure GT 1200 4-TEC / Ranger 1200 4-TEC 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "417300391"
+    },
+    {
+      "category": "powersports",
+      "brand": "Lynx",
+      "model": "Boondocker / Rave / Xtrim / Yeti 800 E-TEC variants",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/lynx-boondocker-rave-xtrim-yeti-800-e-tec-variants/",
+      "title": "Lynx Boondocker / Rave / Xtrim / Yeti 800 E-TEC variants 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "417300391"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "ACE / RZR / RZR S",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-ace-rzr-rzr-s/",
+      "title": "Polaris ACE / RZR / RZR S 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "3211172"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "ACE 570 SP",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-ace-570-sp/",
+      "title": "Polaris ACE 570 SP 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211149"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "General 1000 EPS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-general-1000-eps/",
+      "title": "Polaris General 1000 EPS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211196"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "MRZR / Ranger RZR XP / RZR / RZR XP",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-mrzr-ranger-rzr-xp-rzr-rzr-xp/",
+      "title": "Polaris MRZR / Ranger RZR XP / RZR / RZR XP 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "3211148"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "550 Indy",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-550-indy/",
+      "title": "Polaris 550 Indy 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211154",
+      "source_model_original": "Polaris 550 Indy"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "550 Indy Adventure 155",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-550-indy-adventure-155/",
+      "title": "Polaris 550 Indy Adventure 155 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211174",
+      "source_model_original": "Polaris 550 Indy Adventure 155"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "600 Indy Adventure 137",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-600-indy-adventure-137/",
+      "title": "Polaris 600 Indy Adventure 137 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211165",
+      "source_model_original": "Polaris 600 Indy Adventure 137"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "600 Indy SP 129",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-600-indy-sp-129/",
+      "title": "Polaris 600 Indy SP 129 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211165",
+      "source_model_original": "Polaris 600 Indy SP 129"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "600 PRO-RMK 155",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-600-pro-rmk-155/",
+      "title": "Polaris 600 PRO-RMK 155 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211115",
+      "source_model_original": "Polaris 600 PRO-RMK 155"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "800 IQ",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-800-iq/",
+      "title": "Polaris 800 IQ 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211115",
+      "source_model_original": "Polaris 800 IQ"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "800 RMK 144",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/powersports/polaris-800-rmk-144/",
+      "title": "Polaris 800 RMK 144 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211115; 3211183",
+      "source_model_original": "Polaris 800 RMK 144"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "800 RMK 155",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/powersports/polaris-800-rmk-155/",
+      "title": "Polaris 800 RMK 155 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211115; 3211183",
+      "source_model_original": "Polaris 800 RMK 155"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "800 Switchback",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-800-switchback/",
+      "title": "Polaris 800 Switchback 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211115",
+      "source_model_original": "Polaris 800 Switchback"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "FST IQ Touring",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-fst-iq-touring/",
+      "title": "Polaris FST IQ Touring 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211121",
+      "source_model_original": "Polaris FST IQ Touring"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "IQ Turbo Dragon",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-iq-turbo-dragon/",
+      "title": "Polaris IQ Turbo Dragon 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211121",
+      "source_model_original": "Polaris IQ Turbo Dragon"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "Trail RMK",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-trail-rmk/",
+      "title": "Polaris Trail RMK 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Snowmobile drive belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211078",
+      "source_model_original": "Polaris Trail RMK"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "RZR S / RZR XP",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-rzr-s-rzr-xp/",
+      "title": "Polaris RZR S / RZR XP 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "3211180"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "RZR XP",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-rzr-xp/",
+      "title": "Polaris RZR XP 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "3211148"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "RZR XP Turbo",
+      "rows": 2,
+      "oe_count": 2,
+      "url": "/applications/machines/powersports/polaris-rzr-xp-turbo/",
+      "title": "Polaris RZR XP Turbo 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "3211186; 3211202"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "Ranger 570 EPS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-ranger-570-eps/",
+      "title": "Polaris Ranger 570 EPS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211149"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "Ranger Crew / Ranger XP / RZR RS1",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-ranger-crew-ranger-xp-rzr-rs1/",
+      "title": "Polaris Ranger Crew / Ranger XP / RZR RS1 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "3211186"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "Ranger RZR XP 900",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-ranger-rzr-xp-900/",
+      "title": "Polaris Ranger RZR XP 900 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211148"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "Scrambler 500 4x4",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-scrambler-500-4x4/",
+      "title": "Polaris Scrambler 500 4x4 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211077"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "Sportsman 500 HO",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-sportsman-500-ho/",
+      "title": "Polaris Sportsman 500 HO 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211113"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "Sportsman 550 EPS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-sportsman-550-eps/",
+      "title": "Polaris Sportsman 550 EPS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211123"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "Sportsman 570 EPS",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-sportsman-570-eps/",
+      "title": "Polaris Sportsman 570 EPS 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211113"
+    },
+    {
+      "category": "powersports",
+      "brand": "Polaris",
+      "model": "Sportsman 850",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/polaris-sportsman-850/",
+      "title": "Polaris Sportsman 850 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "3211160"
+    },
+    {
+      "category": "powersports",
+      "brand": "Suzuki",
+      "model": "LT-A400F KingQuad ASi",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/suzuki-lt-a400f-kingquad-asi/",
+      "title": "Suzuki LT-A400F KingQuad ASi 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "27601-38F00"
+    },
+    {
+      "category": "powersports",
+      "brand": "Suzuki",
+      "model": "LT-A500 KingQuad AXi",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/suzuki-lt-a500-kingquad-axi/",
+      "title": "Suzuki LT-A500 KingQuad AXi 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "27601-11H00"
+    },
+    {
+      "category": "powersports",
+      "brand": "Suzuki",
+      "model": "LT-A750 KingQuad AXi Power Steering",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/suzuki-lt-a750-kingquad-axi-power-steering/",
+      "title": "Suzuki LT-A750 KingQuad AXi Power Steering 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "27601-31G00"
+    },
+    {
+      "category": "powersports",
+      "brand": "Textron",
+      "model": "Wildcat 4X / Wildcat X",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/textron-wildcat-4x-wildcat-x/",
+      "title": "Textron Wildcat 4X / Wildcat X 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "0823-496"
+    },
+    {
+      "category": "powersports",
+      "brand": "Textron",
+      "model": "Wildcat Sport / Wildcat Trail",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/textron-wildcat-sport-wildcat-trail/",
+      "title": "Textron Wildcat Sport / Wildcat Trail 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "CVT drive belt",
+      "source_domains": "gates.com",
+      "oem_numbers": "0823-497"
+    },
+    {
+      "category": "powersports",
+      "brand": "Yamaha",
+      "model": "G22-A G-Max",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/yamaha-g22-a-g-max/",
+      "title": "Yamaha G22-A G-Max 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "J55-G6241-00-00"
+    },
+    {
+      "category": "powersports",
+      "brand": "Yamaha",
+      "model": "G23-A U-Max Medium Duty I",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/yamaha-g23-a-u-max-medium-duty-i/",
+      "title": "Yamaha G23-A U-Max Medium Duty I 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "J55-G6241-00-00"
+    },
+    {
+      "category": "powersports",
+      "brand": "Yamaha",
+      "model": "YFM350 Bruin Auto 2x4",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/yamaha-yfm350-bruin-auto-2x4/",
+      "title": "Yamaha YFM350 Bruin Auto 2x4 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "5UH-17641-00-00"
+    },
+    {
+      "category": "powersports",
+      "brand": "Yamaha",
+      "model": "YFM400F Kodiak 4x4",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/yamaha-yfm400f-kodiak-4x4/",
+      "title": "Yamaha YFM400F Kodiak 4x4 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "5GH-17641-10-00"
+    },
+    {
+      "category": "powersports",
+      "brand": "Yamaha",
+      "model": "YFM450F Kodiak Auto 4x4",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/yamaha-yfm450f-kodiak-auto-4x4/",
+      "title": "Yamaha YFM450F Kodiak Auto 4x4 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "5GH-17641-10-00"
+    },
+    {
+      "category": "powersports",
+      "brand": "Yamaha",
+      "model": "YFM660F Grizzly 4x4",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/yamaha-yfm660f-grizzly-4x4/",
+      "title": "Yamaha YFM660F Grizzly 4x4 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "5KM-17641-00-00"
+    },
+    {
+      "category": "powersports",
+      "brand": "Yamaha",
+      "model": "YXR700F Rhino 700 FI",
+      "rows": 1,
+      "oe_count": 1,
+      "url": "/applications/machines/powersports/yamaha-yxr700f-rhino-700-fi/",
+      "title": "Yamaha YXR700F Rhino 700 FI 皮带应用与 OE 编号参考 | CAUMERT",
+      "drive_positions": "Drive Belt",
+      "source_domains": "dayco.com",
+      "oem_numbers": "5B4-17641-00-00"
+    }
+  ]
+}

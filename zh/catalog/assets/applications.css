@@ -1,0 +1,22 @@
+
+/* V16.1 equipment application SEO modules */
+.application-section{border-top:1px solid #d9ded8;padding-top:22px}
+.application-section h2{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.app-en-heading{font-size:11px;color:#7c8780;letter-spacing:.04em;font-weight:500}
+.application-specific{color:#5a655e;font-size:13px;max-width:920px}
+.application-tags{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}
+.app-tag{display:inline-flex;flex-direction:column;gap:1px;background:#f8f9f5;border:1px solid #d9ded8;color:#203d38;padding:8px 11px;font-size:12px}
+.app-tag small{font-size:10px;color:#7a857e}
+.app-related{margin-top:18px;font-size:12px;color:#52615a}
+.app-related>b{display:block;margin-bottom:8px;color:#243b35}
+.app-link-list{display:flex;gap:8px 16px;flex-wrap:wrap;margin:8px 0}
+.app-link{font-size:12px;color:#003b3f;border-bottom:1px solid #aebdb3;padding:4px 0}
+.app-table-wrap{overflow:auto;border:1px solid #d9ded8;background:#fafaf7}
+.app-table{width:100%;border-collapse:collapse;min-width:760px;font-size:12px}
+.app-table th,.app-table td{padding:10px 12px;border-bottom:1px solid #dfe4de;text-align:left;white-space:normal;vertical-align:top}
+.app-table th{background:#e8ece6;color:#28433e}
+.app-faq details{background:#f9faf6;border:1px solid #d9ded8;padding:12px 15px;margin:8px 0}
+.app-faq summary{cursor:pointer;color:#203c37;font-size:13px;font-weight:650}
+.app-faq p{margin:8px 0 0;color:#5e6a62;font-size:12px}
+.app-card{min-height:130px}
+@media(max-width:640px){.application-section h2{font-size:18px}.app-table{min-width:680px}.app-tag{flex:1 1 46%;min-width:0}}
