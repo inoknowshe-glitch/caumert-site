@@ -1,0 +1,34 @@
+CAUMERT V16.5 ENGINEERING DETAIL UPGRADE
+
+WHAT CHANGED
+- Preserved the original CAUMERT SVG wordmark asset unchanged.
+- Added reusable data-driven engineering detail module to all existing 29,659 individual size/detail pages.
+- Added black-rubber cross-section/tooth schematic with clear NTS (not-to-scale) note.
+- Added section reference fields, measurement datum explanation, standard cross-reference warning, material/construction fields, and direct related-size search / OE reference search / inquiry / TDS request links.
+- Added an anchor to the detail-page tab bar for the engineering section.
+- TDS is an application/request entry only where no approved downloadable TDS asset is present; no dummy PDF is generated.
+- Added technical library pages: /technical/standards/ and /technical/materials/.
+- Added links to the Technical Support menu and footer.
+- Responsive desktop/tablet/mobile layout, hover states, reduced-motion and print handling.
+
+IMPORTANT DATA POLICY
+- Source-listed data remains distinct from standard nominal dimensions and CAUMERT batch-verified values.
+- Missing dimensions, tolerances, materials, OE compatibility and inventory are not fabricated.
+- Similar profiles or country designations are not presented as automatic interchange.
+- Technical documents are not advertised as downloadable unless a reviewed file actually exists.
+
+STANDARDS NOTES USED IN THE UI
+- ISO 4184:2025 scope: classical sections Y/Z/A/B/C/D/E and narrow sections SPZ/SPA/SPB/SPC.
+- ISO 4183:2026 defines corresponding classical/narrow V-belt pulley groove dimensions.
+- ISO 3410:2026 covers agricultural variable-speed V-belts and matching pulley groove sections.
+- ISO 2790:2020 covers automotive V-belts and corresponding pulleys (confirmed current in 2025).
+- DIN 7753-1 is referenced by manufacturers for narrow V-belt dimensional systems.
+- 3V/5V/8V remain a distinct North American section family; no one-to-one SP-series equivalence is asserted.
+- ISO 13050:2022 covers curvilinear synchronous profile systems G/H/R/S.
+- ISO 5296:2012 (MXL/XXL/XL/L/H/XH/XXH) is marked withdrawn in the standards reference page, not described as current.
+
+FILES ADDED
+- assets/caumert-engineering-detail.js
+- assets/caumert-engineering-detail.css
+- technical/standards/index.html
+- technical/materials/index.html

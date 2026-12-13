@@ -1,0 +1,744 @@
+{
+  "classical": {
+    "label": "普通包布 V 带",
+    "en": "Classical Wrapped V-Belts",
+    "overview": "普通包布 V 带通常用于采用匹配 V 型槽轮的机械传动。典型设备包括工业风机、通风鼓风机、带传动空压机、水泵、车床、钻床及木工机械。具体设备是否使用某一截面和长度，必须根据原带标记、轮槽和长度基准确认。",
+    "machines": [
+      [
+        "工业风机 / 通风鼓风机",
+        "Industrial fans & blowers"
+      ],
+      [
+        "带传动空压机",
+        "Belt-driven air compressors"
+      ],
+      [
+        "水泵与工艺泵",
+        "Water & process pumps"
+      ],
+      [
+        "车床 / 钻床",
+        "Lathes & drilling machines"
+      ],
+      [
+        "木工机械",
+        "Woodworking machinery"
+      ]
+    ],
+    "keywords": "classical V belt for industrial fan, air compressor V belt, pump drive belt, lathe drive belt, woodworking machine V belt",
+    "links": [
+      "industrial-machinery",
+      "air-compressor-belts",
+      "industrial-fan-belts",
+      "industrial-pump-belts",
+      "machine-tool-drive-belts"
+    ]
+  },
+  "narrow": {
+    "label": "窄 V 带",
+    "en": "Narrow Wedge V-Belts",
+    "overview": "窄 V 带常用于紧凑型工业传动及较高功率密度的皮带传动系统。典型设备包括工业风机、空压机、泵、车床、钻床及部分道路施工和物料处理设备。SPZ/SPA/SPB/SPC 与 3V/5V/8V 属不同尺寸体系，选型时必须匹配对应轮槽和长度标记。",
+    "machines": [
+      [
+        "工业风机 / 离心风机",
+        "Industrial & centrifugal fans"
+      ],
+      [
+        "工业空压机",
+        "Industrial air compressors"
+      ],
+      [
+        "水泵 / 工艺泵",
+        "Water & process pumps"
+      ],
+      [
+        "车床 / 钻床",
+        "Lathes & drills"
+      ],
+      [
+        "道路施工设备传动",
+        "Road construction machinery drives"
+      ]
+    ],
+    "keywords": "narrow V belt for industrial fan, SPZ air compressor belt, SPA pump belt, SPB machine drive belt, 3V 5V 8V industrial drive",
+    "links": [
+      "industrial-machinery",
+      "air-compressor-belts",
+      "industrial-fan-belts",
+      "industrial-pump-belts",
+      "machine-tool-drive-belts"
+    ]
+  },
+  "rawedge": {
+    "label": "切边齿形 V 带",
+    "en": "Raw-Edge Cogged V-Belts",
+    "overview": "切边齿形 V 带具有齿形底面和切边结构，常用于需要较高柔性、较小带轮或较高转速的 V 带传动。典型应用设备包括风机、空压机、泵和机床。农业机械应使用对应农业专用结构或原厂指定型号，不能仅凭 AX/BX/XPZ 等相近标记推定适配。",
+    "machines": [
+      [
+        "工业风机 / 鼓风机",
+        "Industrial fans & blowers"
+      ],
+      [
+        "空压机",
+        "Air compressors"
+      ],
+      [
+        "水泵 / 工艺泵",
+        "Pumps"
+      ],
+      [
+        "车床 / 钻床",
+        "Lathes & drills"
+      ],
+      [
+        "指定结构的农业机械传动",
+        "Agricultural machinery with verified belt construction"
+      ]
+    ],
+    "keywords": "raw edge cogged V belt for fan, cogged V belt air compressor, AX BX belt pump drive, XPZ XPA industrial machinery belt",
+    "links": [
+      "industrial-machinery",
+      "air-compressor-belts",
+      "industrial-fan-belts",
+      "industrial-pump-belts",
+      "combine-harvester-belts"
+    ]
+  },
+  "banded": {
+    "label": "联组 V 带",
+    "en": "Banded V-Belts / Joined V-Belts",
+    "overview": "联组 V 带由多根 V 带通过联结层组合，适用于需要提升运行稳定性、抑制带体翻转或处理脉动载荷的多槽传动。典型设备包括大型风机、工业压缩机、破碎/筛分设备及重载机械。农业收割设备中的多带传动须按具体设备目录和驱动位置核对。",
+    "machines": [
+      [
+        "大型工业风机",
+        "Large industrial fans"
+      ],
+      [
+        "工业压缩机",
+        "Industrial compressors"
+      ],
+      [
+        "破碎机 / 筛分设备",
+        "Crushers & screening equipment"
+      ],
+      [
+        "道路施工机械",
+        "Road construction machinery"
+      ],
+      [
+        "重载多槽传动设备",
+        "Heavy-duty multi-groove drives"
+      ]
+    ],
+    "keywords": "banded V belt for industrial fan, joined V belts compressor, heavy duty banded belt crusher, multi belt drive machinery",
+    "links": [
+      "industrial-machinery",
+      "industrial-fan-belts",
+      "air-compressor-belts",
+      "combine-harvester-belts"
+    ]
+  },
+  "agri": {
+    "label": "农业机械传动带",
+    "en": "Agricultural Machinery Belts",
+    "overview": "农业机械传动带需要考虑冲击载荷、粉尘、泥沙、反向弯曲、较小带轮和长时间户外运行。公开应用资料明确覆盖联合收割机、拖拉机及乘坐式割草机。收割机上可能涉及割台、喂入、脱粒滚筒、清选风机、粮仓卸粮、切碎器等不同驱动位置，每个位置的皮带结构和长度都可能不同。",
+    "machines": [
+      [
+        "联合收割机",
+        "Combine harvesters"
+      ],
+      [
+        "拖拉机",
+        "Tractors"
+      ],
+      [
+        "乘坐式割草机 / 割草机刀盘",
+        "Ride-on lawn mowers & mower decks"
+      ],
+      [
+        "割台 / 切割器驱动",
+        "Header & cutterbar drives"
+      ],
+      [
+        "脱粒 / 清选 / 卸粮驱动",
+        "Threshing, cleaning & unloading drives"
+      ]
+    ],
+    "keywords": "combine harvester belt, tractor drive belt, lawn mower deck belt, agricultural V belt, harvester header belt, threshing drive belt",
+    "links": [
+      "agricultural-machinery",
+      "combine-harvester-belts",
+      "tractor-drive-belts",
+      "lawn-mower-belts"
+    ]
+  },
+  "conveyor": {
+    "label": "输送及特殊带",
+    "en": "Conveyor & Specialty Belts",
+    "overview": "输送带用于连续物料输送和单元搬运，典型场景包括仓储物流、包裹分拣、生产线输送、建筑材料及食品饮料加工。带体材料、覆盖层、接头、导条、挡板和食品接触等级需要按输送物、环境与设备结构选择；不同输送用途不能共用同一规格。",
+    "machines": [
+      [
+        "仓储物流输送线",
+        "Warehouse & intralogistics conveyors"
+      ],
+      [
+        "包裹分拣线",
+        "Parcel sorting systems"
+      ],
+      [
+        "食品 / 饮料输送线",
+        "Food & beverage conveyors"
+      ],
+      [
+        "包装生产线",
+        "Packaging production lines"
+      ],
+      [
+        "建筑材料 / 散料输送",
+        "Building materials & bulk handling"
+      ]
+    ],
+    "keywords": "conveyor belt for warehouse, parcel sorting conveyor belt, food processing conveyor belt, industrial material handling belt, logistics conveyor belt",
+    "links": [
+      "conveying-and-logistics",
+      "warehouse-conveyor-belts",
+      "food-processing-conveyor-belts",
+      "packaging-machine-belts"
+    ]
+  },
+  "curvilinear": {
+    "label": "曲线齿同步带",
+    "en": "Curvilinear Timing Belts",
+    "overview": "曲线齿同步带用于需要齿形啮合和同步传动的工业设备。典型应用包括纺织机械、机床、压缩机、印刷设备、木工机械和纸加工设备。GT、HTD、STD、RPP 等齿形的节距、齿形轮廓和带轮不可仅凭长度互换。",
+    "machines": [
+      [
+        "纺织机械",
+        "Textile machinery"
+      ],
+      [
+        "机床 / 数控设备",
+        "Machine tools & CNC equipment"
+      ],
+      [
+        "印刷设备",
+        "Printing machinery"
+      ],
+      [
+        "纸加工设备",
+        "Paper converting machinery"
+      ],
+      [
+        "木工机械",
+        "Woodworking machinery"
+      ]
+    ],
+    "keywords": "curvilinear timing belt textile machine, HTD timing belt printing machine, GT timing belt machine tool, synchronous belt woodworking machinery",
+    "links": [
+      "textile-printing-and-woodworking",
+      "textile-machine-belts",
+      "printing-paper-machine-belts",
+      "woodworking-machine-belts",
+      "machine-tool-drive-belts"
+    ]
+  },
+  "double-v": {
+    "label": "双面 V 带 / 六角带",
+    "en": "Double-V / Hexagonal Belts",
+    "overview": "双面 V 带或六角带可在带体两侧传递动力，主要用于带轮分布在不同平面、存在反向弯曲或蛇形路径的传动布局。设备选型必须确认带轮槽型、弯曲方向、中心距、带长及两面工作条件。",
+    "machines": [
+      [
+        "蛇形多轴传动设备",
+        "Serpentine multi-shaft drives"
+      ],
+      [
+        "反向弯曲传动装置",
+        "Reverse-bend belt drives"
+      ],
+      [
+        "多轴农业机械传动",
+        "Multi-shaft agricultural machinery drives"
+      ],
+      [
+        "工业设备的双面传动",
+        "Industrial double-sided drive systems"
+      ]
+    ],
+    "keywords": "double V belt machinery, hexagonal belt agricultural machinery, double sided V belt serpentine drive, AA BB CC hex belt",
+    "links": [
+      "industrial-machinery",
+      "agricultural-machinery",
+      "combine-harvester-belts"
+    ]
+  },
+  "elastic": {
+    "label": "弹性传动带",
+    "en": "Elastic / Stretch-Fit Belts",
+    "overview": "弹性传动带用于设计为免张紧或依靠预伸长安装的特定传动系统。常见设备范围可包括轻型输送、滚筒输送、包装和紧凑型装配设备，但必须确认该设备原设计使用弹性带，不能把弹性带与普通开口带或可调张紧 V 带互换。",
+    "machines": [
+      [
+        "轻型滚筒输送设备",
+        "Light-duty roller conveyors"
+      ],
+      [
+        "包装与分拣设备",
+        "Packaging & sorting equipment"
+      ],
+      [
+        "紧凑型装配设备",
+        "Compact assembly equipment"
+      ],
+      [
+        "专用弹性带传动机构",
+        "Purpose-designed stretch-belt drives"
+      ]
+    ],
+    "keywords": "elastic drive belt packaging machine, stretch fit belt conveyor, elastic belt roller conveyor, elastic transmission belt",
+    "links": [
+      "conveying-and-logistics",
+      "warehouse-conveyor-belts",
+      "packaging-machine-belts"
+    ]
+  },
+  "flat": {
+    "label": "平皮带",
+    "en": "Flat Transmission Belts",
+    "overview": "平皮带可用于传动、输送和提升场景。典型设备包括输送线、提升/升降装置、健身设备及小带轮传动机构。摩擦系数、背面材料、带体厚度、接头形式、导向方式和所输送物品会影响具体配置。",
+    "machines": [
+      [
+        "输送设备",
+        "Conveying equipment"
+      ],
+      [
+        "提升 / 升降设备",
+        "Lifting equipment"
+      ],
+      [
+        "健身器材",
+        "Exercise equipment"
+      ],
+      [
+        "轻型机械传动",
+        "Light-duty mechanical drives"
+      ],
+      [
+        "小直径带轮机构",
+        "Small-pulley drive systems"
+      ]
+    ],
+    "keywords": "flat belt for conveyor, flat transmission belt lifting equipment, exercise machine belt, flat belt industrial drive",
+    "links": [
+      "conveying-and-logistics",
+      "warehouse-conveyor-belts",
+      "food-processing-conveyor-belts"
+    ]
+  },
+  "imperial-timing": {
+    "label": "英制梯形齿同步带",
+    "en": "Imperial Trapezoidal Timing Belts",
+    "overview": "英制梯形齿同步带用于按英制节距和对应齿形带轮设计的同步传动。典型工业设备包括包装设备、纺织机械、印刷和纸加工设备、木工机械及机床。MXL、XL、L、H、XH、XXH 等齿形/节距体系必须与带轮准确匹配。",
+    "machines": [
+      [
+        "包装机械",
+        "Packaging machinery"
+      ],
+      [
+        "纺织机械",
+        "Textile machinery"
+      ],
+      [
+        "印刷 / 纸加工设备",
+        "Printing & paper machinery"
+      ],
+      [
+        "木工机械",
+        "Woodworking machinery"
+      ],
+      [
+        "机床",
+        "Machine tools"
+      ]
+    ],
+    "keywords": "imperial timing belt packaging machine, XL L H timing belt textile machine, trapezoidal timing belt printing machine",
+    "links": [
+      "packaging-and-automation",
+      "packaging-machine-belts",
+      "textile-machine-belts",
+      "printing-paper-machine-belts",
+      "woodworking-machine-belts"
+    ]
+  },
+  "link-v": {
+    "label": "联结式 V 带",
+    "en": "Link V-Belts",
+    "overview": "联结式 V 带由独立链节组合，适用于设备维修替换或安装空间受限、需要按长度组合的特定 V 带传动。常见查询场景包括风机、通风设备、空压机和泵类驱动；是否可替换原带需核对截面、带轮槽型、负载、速度及联结带制造商许可。",
+    "machines": [
+      [
+        "工业风机 / 通风设备",
+        "Industrial fans & ventilation"
+      ],
+      [
+        "带传动空压机",
+        "Belt-driven compressors"
+      ],
+      [
+        "泵类设备",
+        "Pump drives"
+      ],
+      [
+        "不便拆卸的设备传动",
+        "Drives with restricted installation access"
+      ]
+    ],
+    "keywords": "link V belt industrial fan, segmented V belt air compressor, link belt pump drive, adjustable length V belt",
+    "links": [
+      "industrial-machinery",
+      "industrial-fan-belts",
+      "air-compressor-belts",
+      "industrial-pump-belts"
+    ]
+  },
+  "metric-timing": {
+    "label": "公制梯形齿同步带",
+    "en": "Metric Trapezoidal Timing Belts",
+    "overview": "公制梯形齿同步带用于按 T 或 AT 等公制节距设计的同步驱动与定位设备。典型应用包括包装、纺织、印刷、木工、纸加工和自动化设备。节距、齿数、带宽、芯线结构及带轮齿形需要整体核对。",
+    "machines": [
+      [
+        "包装机械",
+        "Packaging machinery"
+      ],
+      [
+        "纺织机械",
+        "Textile machinery"
+      ],
+      [
+        "印刷 / 纸加工设备",
+        "Printing & paper machinery"
+      ],
+      [
+        "木工设备",
+        "Woodworking machinery"
+      ],
+      [
+        "自动化定位设备",
+        "Automation & positioning equipment"
+      ]
+    ],
+    "keywords": "T5 AT5 T10 AT10 timing belt packaging machine, metric timing belt textile machinery, metric synchronous belt printing machine",
+    "links": [
+      "packaging-and-automation",
+      "packaging-machine-belts",
+      "textile-machine-belts",
+      "printing-paper-machine-belts",
+      "woodworking-machine-belts"
+    ]
+  },
+  "motorcycle-drive": {
+    "label": "摩托车 / 踏板车传动带",
+    "en": "Motorcycle & Scooter Drive Belts",
+    "overview": "摩托车和踏板车传动带需要区分 CVT 变速箱驱动带与带传动最终传动系统。不同品牌、排量、年份、发动机配置和传动结构使用的带型、截面及长度可能完全不同，必须按原厂编号或车辆识别信息确认。",
+    "machines": [
+      [
+        "踏板车 CVT 传动",
+        "Scooter CVT transmissions"
+      ],
+      [
+        "采用皮带最终传动的摩托车",
+        "Belt-final-drive motorcycles"
+      ],
+      [
+        "摩托车专用传动系统",
+        "Motorcycle-specific belt drives"
+      ]
+    ],
+    "keywords": "scooter CVT belt, motorcycle drive belt, motorcycle final drive belt, scooter transmission belt replacement",
+    "links": [
+      "powersports-cvt",
+      "scooter-cvt-belts",
+      "powersports-hub"
+    ]
+  },
+  "open-timing": {
+    "label": "开口 / 定尺同步带",
+    "en": "Open-Ended / Cut-to-Length Timing Belts",
+    "overview": "开口同步带常用于直线运动、定位和输送系统，可与夹板、滑台或专用连接件组合。典型设备包括自动仓储输送与升降系统、自动门、线性执行器、装配设备及机床 X-Y 定位平台。安装结构、张紧和夹持方式必须与带体规格匹配。",
+    "machines": [
+      [
+        "自动仓储输送与升降系统",
+        "Automated warehouse conveyors & lifts"
+      ],
+      [
+        "线性执行器",
+        "Linear actuators"
+      ],
+      [
+        "自动门设备",
+        "Automated doors"
+      ],
+      [
+        "装配与定位设备",
+        "Assembly & positioning equipment"
+      ],
+      [
+        "机床 X-Y 运动平台",
+        "Machine-tool X-Y positioning systems"
+      ]
+    ],
+    "keywords": "open ended timing belt automated warehouse, linear actuator belt, cut to length timing belt, X Y positioning machine belt",
+    "links": [
+      "packaging-and-automation",
+      "linear-automation-timing-belts",
+      "warehouse-conveyor-belts"
+    ]
+  },
+  "powersports-cvt": {
+    "label": "Powersports CVT 变速传动带",
+    "en": "Powersports CVT Drive Belts",
+    "overview": "Powersports CVT 传动带服务于采用 CVT 结构的全地形车、UTV/Side-by-Side、雪地车及部分踏板车。公开品牌应用目录会按品牌、车型、年份、排量和原厂编号区分带型。不能仅凭长度或外观将不同车型的 CVT 带互换。",
+    "machines": [
+      [
+        "全地形车 ATV",
+        "All-terrain vehicles (ATVs)"
+      ],
+      [
+        "UTV / Side-by-Side",
+        "UTVs & side-by-sides"
+      ],
+      [
+        "雪地车",
+        "Snowmobiles"
+      ],
+      [
+        "踏板车",
+        "Scooters"
+      ],
+      [
+        "多用途越野车",
+        "Utility terrain vehicles"
+      ]
+    ],
+    "keywords": "ATV CVT belt, UTV drive belt, side by side belt, snowmobile drive belt, scooter CVT belt replacement",
+    "links": [
+      "powersports-hub",
+      "atv-utv-cvt-belts",
+      "snowmobile-drive-belts",
+      "scooter-cvt-belts"
+    ]
+  },
+  "pu-timing": {
+    "label": "聚氨酯同步带",
+    "en": "Polyurethane Timing Belts",
+    "overview": "聚氨酯同步带用于高精度同步传动、定位和输送系统。典型应用包括包装机械、自动化装配、物料搬运、物流输送、机器人及食品饮料设备。食品、医药或卫生级工况需要选择相应认证材料、背胶和加工方式，不能把普通 PU 带视为食品级。",
+    "machines": [
+      [
+        "包装机械",
+        "Packaging machinery"
+      ],
+      [
+        "自动化装配与机器人",
+        "Automated assembly & robotics"
+      ],
+      [
+        "物流物料搬运",
+        "Logistics & material handling"
+      ],
+      [
+        "食品 / 饮料加工设备",
+        "Food & beverage processing equipment"
+      ],
+      [
+        "垂直提升与定位设备",
+        "Vertical lifting & positioning equipment"
+      ]
+    ],
+    "keywords": "polyurethane timing belt packaging machine, PU conveyor belt logistics, PU synchronous belt automation, food grade PU belt",
+    "links": [
+      "packaging-and-automation",
+      "conveying-and-logistics",
+      "packaging-machine-belts",
+      "warehouse-conveyor-belts",
+      "food-processing-conveyor-belts"
+    ]
+  },
+  "ribbed": {
+    "label": "多楔带",
+    "en": "Ribbed / Poly-V Belts",
+    "overview": "多楔带用于多楔轮上的紧凑型传动系统。汽车应用可用于交流发电机、空调压缩机及部分车型的水泵等附件驱动；工业场景可见于风机、泵及空间紧凑的机械传动。PK/PJ/PL/PM 或 K/J/L/M 等楔型和楔数必须匹配。",
+    "machines": [
+      [
+        "乘用车 / 商用车附件驱动",
+        "Passenger & commercial vehicle accessory drives"
+      ],
+      [
+        "交流发电机驱动",
+        "Alternator drives"
+      ],
+      [
+        "空调压缩机驱动",
+        "A/C compressor drives"
+      ],
+      [
+        "工业风机 / 泵",
+        "Industrial fans & pumps"
+      ],
+      [
+        "紧凑型多楔传动设备",
+        "Compact multi-rib drives"
+      ]
+    ],
+    "keywords": "Poly V belt alternator, Micro V belt car AC compressor, PK belt industrial fan, ribbed belt pump drive",
+    "links": [
+      "automotive-belt-drives",
+      "automotive-serpentine-belts",
+      "industrial-machinery",
+      "industrial-fan-belts"
+    ]
+  },
+  "rope-drive": {
+    "label": "绳芯 / 圆绳传动带",
+    "en": "Rope Drive Belts",
+    "overview": "绳芯或圆绳传动用于配备相应绳槽轮的设备。典型应用需要先确认设备本身采用圆绳/绳槽传动结构，再按绳径、材料、接头方式、张力和轮槽尺寸选择。不能直接用圆带或 V 带尺寸代替绳芯驱动规格。",
+    "machines": [
+      [
+        "绳槽轮驱动设备",
+        "Rope-pulley drive equipment"
+      ],
+      [
+        "特定农业机械传动",
+        "Specified agricultural rope drives"
+      ],
+      [
+        "纺织 / 轻型工业机械",
+        "Textile & light industrial machinery"
+      ]
+    ],
+    "keywords": "rope drive belt agricultural machinery, round rope transmission, rope pulley belt textile machinery, industrial rope drive",
+    "links": [
+      "agricultural-machinery",
+      "industrial-machinery",
+      "textile-machine-belts"
+    ]
+  },
+  "round": {
+    "label": "圆带 / O 形带",
+    "en": "Round Belts / O-Ring Drive Belts",
+    "overview": "圆带和 O 形带常用于轻型输送、滚筒输送、包装和小型设备传动。圆带直径、材料硬度、接头形式、预紧量及带轮槽型对运行稳定性十分重要；聚氨酯、橡胶及弹性材料产品应按具体工况分别选择。",
+    "machines": [
+      [
+        "滚筒输送线",
+        "Roller conveyors"
+      ],
+      [
+        "包装与分拣设备",
+        "Packaging & sorting equipment"
+      ],
+      [
+        "轻型输送设备",
+        "Light-duty conveying equipment"
+      ],
+      [
+        "纺织物料输送",
+        "Textile material handling"
+      ],
+      [
+        "小型机械传动",
+        "Small machine drives"
+      ]
+    ],
+    "keywords": "round belt roller conveyor, O ring belt packaging machine, polyurethane round belt material handling, round drive belt textile",
+    "links": [
+      "conveying-and-logistics",
+      "warehouse-conveyor-belts",
+      "packaging-machine-belts"
+    ]
+  },
+  "variable-speed": {
+    "label": "变速 V 带",
+    "en": "Variable-Speed V-Belts",
+    "overview": "变速 V 带用于配备可变直径带轮或变速盘的机械驱动。典型设备包括联合收割机等农业机械、机床及工业可调速传动装置。带体宽度、角度、长度、工作位置和变速盘槽型必须匹配，不能以普通 V 带代替。",
+    "machines": [
+      [
+        "联合收割机变速驱动",
+        "Combine harvester variable-speed drives"
+      ],
+      [
+        "机床变速机构",
+        "Machine-tool variable-speed drives"
+      ],
+      [
+        "工业可调速传动设备",
+        "Industrial variable-speed pulley drives"
+      ],
+      [
+        "农业机械变速传动",
+        "Agricultural variable-speed transmissions"
+      ]
+    ],
+    "keywords": "variable speed belt combine harvester, variable speed V belt machine tool, agricultural variable speed drive belt",
+    "links": [
+      "agricultural-machinery",
+      "combine-harvester-belts",
+      "machine-tool-drive-belts",
+      "industrial-machinery"
+    ]
+  },
+  "accessory": {
+    "label": "汽车附件传动带",
+    "en": "Automotive Accessory Drive Belts",
+    "overview": "汽车附件传动带用于驱动发动机附件系统，常见部件包括交流发电机、空调压缩机以及部分发动机设计中的水泵或其他附件。具体带型可能是多楔带、V 带或专用结构，必须按照 VIN、发动机代码、附件布置和原厂编号确认。",
+    "machines": [
+      [
+        "乘用车发动机附件系统",
+        "Passenger-car accessory drives"
+      ],
+      [
+        "轻型商用车附件系统",
+        "Light commercial vehicle accessory drives"
+      ],
+      [
+        "交流发电机驱动",
+        "Alternator drives"
+      ],
+      [
+        "空调压缩机驱动",
+        "A/C compressor drives"
+      ],
+      [
+        "部分发动机的水泵驱动",
+        "Water-pump drives on selected engines"
+      ]
+    ],
+    "keywords": "automotive accessory belt, alternator belt, car AC compressor belt, engine accessory drive belt, serpentine belt replacement",
+    "links": [
+      "automotive-belt-drives",
+      "automotive-serpentine-belts"
+    ]
+  },
+  "auto-timing": {
+    "label": "汽车发动机正时带",
+    "en": "Automotive Engine Timing Belts",
+    "overview": "汽车正时带用于按照发动机设计同步曲轴和凸轮轴，部分发动机正时带系统还涉及平衡轴或水泵驱动。选型必须按 VIN、发动机代码、年款和 OE/套件编号确认，不能仅凭工业同步带的节距或长度相似就替换。",
+    "machines": [
+      [
+        "乘用车汽油发动机",
+        "Passenger-car gasoline engines"
+      ],
+      [
+        "轻型商用车发动机",
+        "Light commercial vehicle engines"
+      ],
+      [
+        "采用正时带结构的柴油发动机",
+        "Diesel engines using belt-driven timing systems"
+      ],
+      [
+        "正时带维修套件",
+        "Engine timing belt service kits"
+      ]
+    ],
+    "keywords": "engine timing belt, car timing belt kit, camshaft timing belt, automotive timing belt replacement, timing belt by engine code",
+    "links": [
+      "automotive-belt-drives",
+      "automotive-timing-belts"
+    ]
+  }
+}

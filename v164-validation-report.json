@@ -1,0 +1,153 @@
+{
+  "version": "V16.4",
+  "source_version": "V16.3",
+  "html_pages_total": 30877,
+  "pages_with_global_shell_and_ui_css": 30875,
+  "minimal_pages_excluded": [
+    "404.html",
+    "models/index.html (redirect alias)"
+  ],
+  "brand_logo": {
+    "source": "User-uploaded original CAUMERT SVG",
+    "output": "assets/caumert-logo-original.svg",
+    "sha256": "12c509daf386f64621b553fcfafd598624556aee37cc072afd663fc5895582ff",
+    "byte_identical_to_upload": true
+  },
+  "brand_ui": {
+    "logo_deep_teal": "#023A42",
+    "theme": "Warm gray / off-white / deep teal / restrained muted red accents / silver-gray logo detail",
+    "original_logo_recolored_or_redrawn": false
+  },
+  "model_catalog": {
+    "records": 29659,
+    "catalog_sku_pages": 2689,
+    "length_interval_reference_pages": 26970,
+    "all_model_index_destinations_exist": true,
+    "missing_model_destinations": 0,
+    "global_search": "Lazy-loaded global model search; exact, prefix, partial code, family, series and alias matching",
+    "catalog_filters": "Product family / record type / series, result scoring and popular series shortcuts"
+  },
+  "navigation": {
+    "family_groups": 23,
+    "series_links": 243,
+    "unique_navigation_destinations": 274,
+    "missing_navigation_destinations": 0,
+    "application_hubs": 8,
+    "global_footer_quick_links": 8
+  },
+  "references": {
+    "search_records": 774,
+    "oem_and_device_reference_records": 632,
+    "interchange_reference_records": 142,
+    "all_reference_destinations_exist": true,
+    "missing_reference_destinations": 0,
+    "new_hub": "/references/"
+  },
+  "seo_and_routes": {
+    "original_product_routes_preserved": true,
+    "canonical_and_noindex_policy_preserved": true,
+    "canonical_pages_count": 30876,
+    "noindex_pages_count": 27811,
+    "sitemap_url_count": 3063,
+    "new_sitemap_entry": "https://caumert.com/references/"
+  },
+  "browser_smoke_tests": [
+    {
+      "name": "home",
+      "title": "CAUMERT | 工业传动带产品与工程资料中心 V16.4",
+      "header": 1,
+      "logo_loaded": true,
+      "pathways": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "errors": [],
+      "discovery": 1,
+      "footer_links": 8,
+      "version_label": 1,
+      "menu_open_after_click": true,
+      "menu_has_family_links": 23,
+      "suggestions": 7
+    },
+    {
+      "name": "catalog",
+      "title": "CAUMERT 全部型号与尺寸独立页面搜索",
+      "header": 1,
+      "logo_loaded": true,
+      "pathways": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "errors": [],
+      "cards_for_SPZ-487": 1,
+      "counter": "匹配 1 条 · 当前显示 1 条",
+      "series_filter": 1
+    },
+    {
+      "name": "sku",
+      "title": "SPZ-487 SPZ 窄 V 带尺寸与机器应用 | CAUMERT",
+      "header": 1,
+      "logo_loaded": true,
+      "pathways": 1,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "errors": [],
+      "hero_columns": "646.062px 503.938px",
+      "kpis": 2,
+      "related_links": 6,
+      "footer_links": 8
+    },
+    {
+      "name": "series-mobile",
+      "title": "SPZ 包布窄 V 带 窄 V 带尺寸表与适用设备 | CAUMERT",
+      "header": 1,
+      "logo_loaded": true,
+      "pathways": 1,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "errors": [],
+      "mobile_menu_open": true,
+      "menu_nested_open": true,
+      "overflow": false
+    },
+    {
+      "name": "application-mobile",
+      "title": "按设备查找传动带 | 机器应用与皮带选型目录 | CAUMERT",
+      "header": 1,
+      "logo_loaded": true,
+      "pathways": 1,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "name": "references",
+      "title": "OE 编号与品牌替换件交叉参考库 | CAUMERT",
+      "header": 1,
+      "logo_loaded": true,
+      "pathways": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "errors": [],
+      "reference_results": 50,
+      "reference_count": "774 条参考记录"
+    },
+    {
+      "name": "oem-mobile",
+      "title": "Suzuki LT-A500 KingQuad AXi · OE 27601-11H00 | CAUMERT OE 参考",
+      "header": 1,
+      "logo_loaded": true,
+      "pathways": 1,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "errors": [],
+      "overflow": false
+    }
+  ],
+  "browser_test_method": "Chromium set_content smoke tests using site.css + v163-ui.css + v164-ui.css and JS with local JSON stubs, because local HTTP navigation is blocked in this execution environment. Not a live production server test.",
+  "known_limits": [
+    "Homepage and application scene photos remain external Pexels references inherited from V16.3; the sandbox browser could not fetch the CDN. For production, self-host images after confirming license and keep the source-credit register.",
+    "OE/interchange records reflect existing source catalog data and do not guarantee CAUMERT interchange, stock or machine fitment.",
+    "Detail-page drawings are source-based profile/length schematics, not certified production CAD or tolerance drawings.",
+    "Quotation list and local convenience functions remain browser-local; CRM, WhatsApp, email or inventory integrations require backend/API wiring."
+  ]
+}

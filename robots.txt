@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /references/
+Sitemap: https://caumert.com/sitemap.xml

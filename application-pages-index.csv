@@ -1,0 +1,174 @@
+﻿Page URL,Page Type,Title,Related Families,Indexable,Machine Records
+/applications/,application_index,按设备查找传动带,,True,
+/applications/agricultural-machinery/,application_hub,农业机械皮带应用,agri;classical;narrow;rawedge;banded;variable-speed;double-v,True,46
+/applications/powersports-cvt/,application_hub,ATV / UTV / 雪地车 / 踏板车皮带应用,powersports-cvt;motorcycle-drive,True,100
+/applications/industrial-machinery/,application_hub,工业机械传动带应用,classical;narrow;rawedge;banded;link-v;ribbed;metric-timing;imperial-timing;curvilinear,True,0
+/applications/automotive-belt-drives/,application_hub,汽车发动机附件带与正时带应用,accessory;ribbed;auto-timing,True,0
+/applications/packaging-and-automation/,application_hub,包装机械与自动化传动带应用,metric-timing;imperial-timing;curvilinear;pu-timing;open-timing;flat;round;conveyor,True,0
+/applications/conveying-and-logistics/,application_hub,输送与物流设备皮带应用,conveyor;pu-timing;flat;round;elastic;open-timing,True,0
+/applications/textile-printing-and-woodworking/,application_hub,纺织 / 印刷 / 木工机械皮带应用,metric-timing;imperial-timing;curvilinear;pu-timing;classical;narrow;flat,True,0
+/applications/equipment/combine-harvester-belts/,equipment_guide,联合收割机传动带,agri;classical;narrow;rawedge;banded;variable-speed;double-v,True,
+/applications/equipment/tractor-drive-belts/,equipment_guide,拖拉机传动带,agri;classical;narrow;rawedge;banded;variable-speed,True,
+/applications/equipment/lawn-mower-belts/,equipment_guide,割草机 / 乘坐式割草机传动带,agri;classical;narrow;rawedge;ribbed;motorcycle-drive,True,
+/applications/equipment/air-compressor-belts/,equipment_guide,空压机传动带,classical;narrow;rawedge;banded;link-v;ribbed,True,
+/applications/equipment/industrial-fan-belts/,equipment_guide,工业风机 / 鼓风机皮带,classical;narrow;rawedge;banded;link-v;ribbed,True,
+/applications/equipment/industrial-pump-belts/,equipment_guide,工业水泵 / 工艺泵传动带,classical;narrow;rawedge;link-v;ribbed,True,
+/applications/equipment/machine-tool-drive-belts/,equipment_guide,机床 / 车床 / 钻床传动带,classical;narrow;rawedge;metric-timing;imperial-timing;curvilinear;variable-speed,True,
+/applications/equipment/textile-machine-belts/,equipment_guide,纺织机械传动带,metric-timing;imperial-timing;curvilinear;pu-timing;round;classical;narrow,True,
+/applications/equipment/packaging-machine-belts/,equipment_guide,包装机械传动带,pu-timing;metric-timing;imperial-timing;curvilinear;open-timing;flat;round;conveyor;elastic,True,
+/applications/equipment/printing-paper-machine-belts/,equipment_guide,印刷 / 造纸设备传动带,metric-timing;imperial-timing;curvilinear;pu-timing;flat;round;classical;narrow,True,
+/applications/equipment/woodworking-machine-belts/,equipment_guide,木工机械传动带,classical;narrow;rawedge;metric-timing;imperial-timing;curvilinear;flat,True,
+/applications/equipment/warehouse-conveyor-belts/,equipment_guide,仓储物流 / 包裹分拣输送带,conveyor;pu-timing;flat;round;elastic;open-timing,True,
+/applications/equipment/food-processing-conveyor-belts/,equipment_guide,食品加工 / 食品包装输送带,conveyor;pu-timing;flat;round,True,
+/applications/equipment/atv-utv-cvt-belts/,equipment_guide,ATV / UTV / Side-by-Side CVT 变速带,powersports-cvt;motorcycle-drive,True,
+/applications/equipment/snowmobile-drive-belts/,equipment_guide,雪地车 CVT 传动带,powersports-cvt,True,
+/applications/equipment/scooter-cvt-belts/,equipment_guide,踏板车 / Scooter CVT 传动带,motorcycle-drive;powersports-cvt,True,
+/applications/equipment/automotive-serpentine-belts/,equipment_guide,汽车多楔带 / 蛇形附件带,accessory;ribbed,True,
+/applications/equipment/automotive-timing-belts/,equipment_guide,汽车发动机正时带,auto-timing,True,
+/applications/equipment/linear-automation-timing-belts/,equipment_guide,自动化 / 直线定位同步带,open-timing;pu-timing;metric-timing;imperial-timing;curvilinear,True,
+/applications/machines/agricultural/claas-consul/,machine_model_reference,CLAAS CONSUL 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,17
+/applications/machines/agricultural/claas-columbus/,machine_model_reference,CLAAS Columbus 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,19
+/applications/machines/agricultural/claas-dominator-80-85/,machine_model_reference,CLAAS Dominator 80–85 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,29
+/applications/machines/agricultural/claas-europa/,machine_model_reference,CLAAS Europa 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,6
+/applications/machines/agricultural/claas-jaguar-670/,machine_model_reference,CLAAS Jaguar 670 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,5
+/applications/machines/agricultural/claas-commandor-115-cs/,machine_model_reference,CLAAS COMMANDOR 115 CS 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,30
+/applications/machines/agricultural/case-ih-8-71-431/,machine_model_reference,Case IH 8-71-431 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,13
+/applications/machines/agricultural/case-ih-8-91-531/,machine_model_reference,Case IH 8-91-531 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,11
+/applications/machines/agricultural/case-ih-9230/,machine_model_reference,Case IH 9230 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,17
+/applications/machines/agricultural/case-ih-9240/,machine_model_reference,Case IH 9240 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,13
+/applications/machines/agricultural/columbia-products-132-360/,machine_model_reference,Columbia Products 132-360 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/columbia-products-132-390/,machine_model_reference,Columbia Products 132-390 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,2
+/applications/machines/agricultural/columbia-products-436-2/,machine_model_reference,Columbia Products 436-2 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,2
+/applications/machines/agricultural/cub-cadet-1002/,machine_model_reference,Cub Cadet 1002 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/cub-cadet-1440/,machine_model_reference,Cub Cadet 1440 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,3
+/applications/machines/agricultural/cub-cadet-1529/,machine_model_reference,Cub Cadet 1529 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/cub-cadet-1535-1541/,machine_model_reference,Cub Cadet 1535 / 1541 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,4
+/applications/machines/agricultural/cub-cadet-44-inch-deck/,machine_model_reference,Cub Cadet 44-inch deck 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,2
+/applications/machines/agricultural/cub-cadet-583/,machine_model_reference,Cub Cadet 583 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,3
+/applications/machines/agricultural/cub-cadet-830/,machine_model_reference,Cub Cadet 830 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/cub-cadet-m48-kws/,machine_model_reference,Cub Cadet M48-KWS 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,3
+/applications/machines/agricultural/cub-cadet-m50-khs/,machine_model_reference,Cub Cadet M50-KHS 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,3
+/applications/machines/agricultural/cub-cadet-sc-500-eq/,machine_model_reference,Cub Cadet SC 500 EQ 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/cub-cadet-sc-700-e-sc-700-h/,machine_model_reference,Cub Cadet SC 700 E / SC 700 H 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,2
+/applications/machines/agricultural/cub-cadet-sc300-hw/,machine_model_reference,Cub Cadet SC300 HW 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/john-deere-200-series-log-splitter/,machine_model_reference,John Deere 200 Series Log Splitter 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/john-deere-3-h-p-edger/,machine_model_reference,John Deere 3 H.P. Edger 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/john-deere-31s-sweeper/,machine_model_reference,John Deere 31S Sweeper 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/john-deere-3k-edger/,machine_model_reference,John Deere 3K Edger 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/john-deere-4-h-p-edger/,machine_model_reference,John Deere 4 H.P. Edger 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/john-deere-450c/,machine_model_reference,John Deere 450C 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,3
+/applications/machines/agricultural/john-deere-5-5a-5b-sprayer/,machine_model_reference,John Deere 5 / 5A / 5B Sprayer 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,2
+/applications/machines/agricultural/john-deere-500-industrial/,machine_model_reference,John Deere 500 Industrial 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/john-deere-5101e/,machine_model_reference,John Deere 5101E 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,2
+/applications/machines/agricultural/john-deere-6130d/,machine_model_reference,John Deere 6130D 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/john-deere-6220/,machine_model_reference,John Deere 6220 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,2
+/applications/machines/agricultural/john-deere-6230/,machine_model_reference,John Deere 6230 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,2
+/applications/machines/agricultural/john-deere-7-sprayer/,machine_model_reference,John Deere 7 Sprayer 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/john-deere-a25-pressure-washer/,machine_model_reference,John Deere A25 Pressure Washer 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/john-deere-a40-pressure-washer/,machine_model_reference,John Deere A40 Pressure Washer 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/kees-f-d-100528-power-rake-overseeder/,machine_model_reference,Kees F.D. 100528 Power Rake / Overseeder 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,2
+/applications/machines/agricultural/kees-f-d-fn-100/,machine_model_reference,Kees F.D. FN-100 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/kees-f-d-hm61-hm61b-moto-rake/,machine_model_reference,Kees F.D. HM61 / HM61B Moto-Rake 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/lambert-sg-5311wb-sweeper/,machine_model_reference,Lambert SG-5311WB Sweeper 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/lawn-boy-1010-1011-1012-1013-1014-edger/,machine_model_reference,Lawn-Boy 1010 / 1011 / 1012 / 1013 / 1014 Edger 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/agricultural/lawn-boy-1015-1016-edger/,machine_model_reference,Lawn-Boy 1015 / 1016 Edger 皮带应用与 OE 编号参考 | CAUMERT,agricultural,True,1
+/applications/machines/powersports/arctic-cat-ext-special/,machine_model_reference,Arctic Cat EXT Special 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-f1000-efi-sno-pro/,machine_model_reference,Arctic Cat F1000 EFI Sno Pro 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-f5-efi/,machine_model_reference,Arctic Cat F5 EFI 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-f6-efi/,machine_model_reference,Arctic Cat F6 EFI 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-f8-efi/,machine_model_reference,Arctic Cat F8 EFI 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-jag-340/,machine_model_reference,Arctic Cat Jag 340 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-jag-afs/,machine_model_reference,Arctic Cat Jag AFS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-jaguar-z1-1100-efi/,machine_model_reference,Arctic Cat Jaguar Z1 1100 EFI 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-lynx/,machine_model_reference,Arctic Cat Lynx 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-panther-660-touring/,machine_model_reference,Arctic Cat Panther 660 Touring 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-wildcat-1000-limited-wildcat-4-4x-eps-x-x-limited/,machine_model_reference,Arctic Cat Wildcat 1000 / Limited / Wildcat 4 / 4X / EPS / X / X Limited 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-wildcat-sport-wildcat-trail/,machine_model_reference,Arctic Cat Wildcat Sport / Wildcat Trail 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-z-370/,machine_model_reference,Arctic Cat Z 370 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/arctic-cat-z-570/,machine_model_reference,Arctic Cat Z 570 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/bombardier-backcountry-freeride-mx-z-renegade-summit-family-listed-variants/,machine_model_reference,Bombardier Backcountry / Freeride / MX Z / Renegade / Summit family (listed variants) 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/bombardier-expedition/,machine_model_reference,Bombardier Expedition 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,2
+/applications/machines/powersports/bombardier-expedition-xtreme-freeride-gsx-mx-z-renegade-summit-listed-variants/,machine_model_reference,Bombardier Expedition Xtreme / Freeride / GSX / MX Z / Renegade / Summit (listed variants) 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/bombardier-outlander-800-ho-efi-xt-outlander-max/,machine_model_reference,Bombardier Outlander 800 HO EFI / XT / Outlander MAX 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-defender-max-hd8-dps/,machine_model_reference,Can-Am Defender Max HD8 DPS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-defender-max-hd8-xt/,machine_model_reference,Can-Am Defender Max HD8 XT 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-defender-xt-cab-hd10/,machine_model_reference,Can-Am Defender XT Cab HD10 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-defender-xt-cab-hd8/,machine_model_reference,Can-Am Defender XT Cab HD8 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-defender-xt-hd10/,machine_model_reference,Can-Am Defender XT HD10 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-defender-xt-hd8/,machine_model_reference,Can-Am Defender XT HD8 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-maverick-1000r-dps/,machine_model_reference,Can-Am Maverick 1000R DPS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-maverick-1000r-x-mr/,machine_model_reference,Can-Am Maverick 1000R X MR 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-maverick-1000r-x-xc/,machine_model_reference,Can-Am Maverick 1000R X XC 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-maverick-1000r-xc/,machine_model_reference,Can-Am Maverick 1000R XC 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-maverick-1000r-xc-dps/,machine_model_reference,Can-Am Maverick 1000R XC DPS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-maverick-max-1000r-dps/,machine_model_reference,Can-Am Maverick Max 1000R DPS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-outlander-max-570-dps/,machine_model_reference,Can-Am Outlander Max 570 DPS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-outlander-max-570-xt/,machine_model_reference,Can-Am Outlander Max 570 XT 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-outlander-max-650-efi-xt/,machine_model_reference,Can-Am Outlander Max 650 EFI XT 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-outlander-max-800r-efi-dps/,machine_model_reference,Can-Am Outlander Max 800R EFI DPS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-outlander-max-800r-efi-xt/,machine_model_reference,Can-Am Outlander Max 800R EFI XT 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-outlander-max-800r-efi-xt-p/,machine_model_reference,Can-Am Outlander Max 800R EFI XT-P 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-renegade-1000/,machine_model_reference,Can-Am Renegade 1000 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-renegade-1000-x-xc/,machine_model_reference,Can-Am Renegade 1000 X XC 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-renegade-500/,machine_model_reference,Can-Am Renegade 500 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-renegade-800r/,machine_model_reference,Can-Am Renegade 800R 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-renegade-800r-x-xc/,machine_model_reference,Can-Am Renegade 800R X XC 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-commander/,machine_model_reference,Can-Am Commander 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-commander-commander-max-commander-xt/,machine_model_reference,Can-Am Commander / Commander MAX / Commander XT 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,2
+/applications/machines/powersports/can-am-commander-commander-max-commander-xt-maverick-maverick-max/,machine_model_reference,Can-Am Commander / Commander MAX / Commander XT / Maverick / Maverick MAX 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-maverick-sport-1000r-x-mr/,machine_model_reference,Can-Am Maverick Sport 1000R X MR 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-maverick-sport-1000r-x-rc/,machine_model_reference,Can-Am Maverick Sport 1000R X RC 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-maverick-sport-1000r-x-xc/,machine_model_reference,Can-Am Maverick Sport 1000R X XC 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-maverick-x3-turbo/,machine_model_reference,Can-Am Maverick X3 Turbo 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,2
+/applications/machines/powersports/can-am-outlander-outlander-max/,machine_model_reference,Can-Am Outlander / Outlander MAX 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-outlander-outlander-max-outlander-xt/,machine_model_reference,Can-Am Outlander / Outlander MAX / Outlander XT 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/can-am-outlander-outlander-max-outlander-xt-renegade/,machine_model_reference,Can-Am Outlander / Outlander MAX / Outlander XT / Renegade 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,5
+/applications/machines/powersports/can-am-ryker/,machine_model_reference,Can-Am Ryker 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,2
+/applications/machines/powersports/garelli-gfm-50-qt-2-r-tiesse-r-2t/,machine_model_reference,Garelli GFM 50 QT 2.R Tiesse R 2T 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/garelli-gfm-50-qt-3-tiesse-4t/,machine_model_reference,Garelli GFM 50 QT-3 Tiesse 4T 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/kawasaki-kfx700/,machine_model_reference,Kawasaki KFX700 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/kawasaki-krf750-teryx-4x4/,machine_model_reference,Kawasaki KRF750 Teryx 4x4 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/kawasaki-kvf360-prairie-2x4/,machine_model_reference,Kawasaki KVF360 Prairie 2x4 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/kawasaki-kvf650-brute-force-4x4/,machine_model_reference,Kawasaki KVF650 Brute Force 4x4 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/lynx-adventure-gt-1200-4-tec/,machine_model_reference,Lynx Adventure GT 1200 4-TEC 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/lynx-adventure-gt-1200-4-tec-ranger-1200-4-tec/,machine_model_reference,Lynx Adventure GT 1200 4-TEC / Ranger 1200 4-TEC 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/lynx-boondocker-rave-xtrim-yeti-800-e-tec-variants/,machine_model_reference,Lynx Boondocker / Rave / Xtrim / Yeti 800 E-TEC variants 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-ace-rzr-rzr-s/,machine_model_reference,Polaris ACE / RZR / RZR S 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-ace-570-sp/,machine_model_reference,Polaris ACE 570 SP 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-general-1000-eps/,machine_model_reference,Polaris General 1000 EPS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-mrzr-ranger-rzr-xp-rzr-rzr-xp/,machine_model_reference,Polaris MRZR / Ranger RZR XP / RZR / RZR XP 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-550-indy/,machine_model_reference,Polaris 550 Indy 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-550-indy-adventure-155/,machine_model_reference,Polaris 550 Indy Adventure 155 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-600-indy-adventure-137/,machine_model_reference,Polaris 600 Indy Adventure 137 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-600-indy-sp-129/,machine_model_reference,Polaris 600 Indy SP 129 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-600-pro-rmk-155/,machine_model_reference,Polaris 600 PRO-RMK 155 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-800-iq/,machine_model_reference,Polaris 800 IQ 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-800-rmk-144/,machine_model_reference,Polaris 800 RMK 144 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,2
+/applications/machines/powersports/polaris-800-rmk-155/,machine_model_reference,Polaris 800 RMK 155 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,2
+/applications/machines/powersports/polaris-800-switchback/,machine_model_reference,Polaris 800 Switchback 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-fst-iq-touring/,machine_model_reference,Polaris FST IQ Touring 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-iq-turbo-dragon/,machine_model_reference,Polaris IQ Turbo Dragon 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-trail-rmk/,machine_model_reference,Polaris Trail RMK 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-rzr-s-rzr-xp/,machine_model_reference,Polaris RZR S / RZR XP 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-rzr-xp/,machine_model_reference,Polaris RZR XP 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-rzr-xp-turbo/,machine_model_reference,Polaris RZR XP Turbo 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,2
+/applications/machines/powersports/polaris-ranger-570-eps/,machine_model_reference,Polaris Ranger 570 EPS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-ranger-crew-ranger-xp-rzr-rs1/,machine_model_reference,Polaris Ranger Crew / Ranger XP / RZR RS1 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-ranger-rzr-xp-900/,machine_model_reference,Polaris Ranger RZR XP 900 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-scrambler-500-4x4/,machine_model_reference,Polaris Scrambler 500 4x4 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-sportsman-500-ho/,machine_model_reference,Polaris Sportsman 500 HO 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-sportsman-550-eps/,machine_model_reference,Polaris Sportsman 550 EPS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-sportsman-570-eps/,machine_model_reference,Polaris Sportsman 570 EPS 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/polaris-sportsman-850/,machine_model_reference,Polaris Sportsman 850 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/suzuki-lt-a400f-kingquad-asi/,machine_model_reference,Suzuki LT-A400F KingQuad ASi 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/suzuki-lt-a500-kingquad-axi/,machine_model_reference,Suzuki LT-A500 KingQuad AXi 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/suzuki-lt-a750-kingquad-axi-power-steering/,machine_model_reference,Suzuki LT-A750 KingQuad AXi Power Steering 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/textron-wildcat-4x-wildcat-x/,machine_model_reference,Textron Wildcat 4X / Wildcat X 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/textron-wildcat-sport-wildcat-trail/,machine_model_reference,Textron Wildcat Sport / Wildcat Trail 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/yamaha-g22-a-g-max/,machine_model_reference,Yamaha G22-A G-Max 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/yamaha-g23-a-u-max-medium-duty-i/,machine_model_reference,Yamaha G23-A U-Max Medium Duty I 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/yamaha-yfm350-bruin-auto-2x4/,machine_model_reference,Yamaha YFM350 Bruin Auto 2x4 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/yamaha-yfm400f-kodiak-4x4/,machine_model_reference,Yamaha YFM400F Kodiak 4x4 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/yamaha-yfm450f-kodiak-auto-4x4/,machine_model_reference,Yamaha YFM450F Kodiak Auto 4x4 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/yamaha-yfm660f-grizzly-4x4/,machine_model_reference,Yamaha YFM660F Grizzly 4x4 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1
+/applications/machines/powersports/yamaha-yxr700f-rhino-700-fi/,machine_model_reference,Yamaha YXR700F Rhino 700 FI 皮带应用与 OE 编号参考 | CAUMERT,powersports,True,1

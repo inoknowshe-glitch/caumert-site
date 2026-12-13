@@ -1,0 +1,16 @@
+V16.4
+- Introduced original CAUMERT SVG wordmark without modifications.
+- Unified shared header, navigation and responsive multi-level mega menu.
+- Added global lazy-loaded model autocomplete across the full site.
+- Upgraded catalogue filters with product family, series, record type and ranked results.
+- Added contextual cross-navigation between product, series, size, application and OE reference pages.
+- Added searchable OE/interchange reference hub.
+- Added brand-led warm-gray/deep-teal/silver industrial UI theme.
+- Preserved pre-existing product URLs, canonical and noindex states.
+
+V16.5 Engineering detail upgrade
+- Added reusable engineering data module to all 29,659 individual size pages.
+- Added standards/datum and materials/construction technical library pages.
+- Added responsive engineering cards, schematic cross-sections, measurement notes, direct catalog and inquiry links.
+- Preserved original CAUMERT logo SVG and existing URLs.
+- Kept unverified dimensions, tolerances, materials and OE compatibility explicitly unconfirmed.

@@ -1,0 +1,193 @@
+{
+  "series_pages": 243,
+  "series_with_any_individual_records": 44,
+  "series_without_individual_size_records": 199,
+  "exact_catalog_model_size_pages": 2689,
+  "pix_standard_length_grid_reference_pages": 26970,
+  "series_by_family": {
+    "accessory": {
+      "family": "accessory",
+      "series": 10,
+      "with_records": 0,
+      "pending": 10,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "agri": {
+      "family": "agri",
+      "series": 9,
+      "with_records": 0,
+      "pending": 9,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "auto-timing": {
+      "family": "auto-timing",
+      "series": 8,
+      "with_records": 0,
+      "pending": 8,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "banded": {
+      "family": "联组 V 带",
+      "series": 31,
+      "with_records": 2,
+      "pending": 29,
+      "exact_pages": 158,
+      "grid_pages": 0
+    },
+    "classical": {
+      "family": "普通包布 V 带",
+      "series": 26,
+      "with_records": 21,
+      "pending": 5,
+      "exact_pages": 1067,
+      "grid_pages": 9513
+    },
+    "conveyor": {
+      "family": "conveyor",
+      "series": 11,
+      "with_records": 0,
+      "pending": 11,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "curvilinear": {
+      "family": "曲线齿同步带",
+      "series": 24,
+      "with_records": 1,
+      "pending": 23,
+      "exact_pages": 24,
+      "grid_pages": 0
+    },
+    "double-v": {
+      "family": "double-v",
+      "series": 6,
+      "with_records": 0,
+      "pending": 6,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "elastic": {
+      "family": "elastic",
+      "series": 4,
+      "with_records": 0,
+      "pending": 4,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "flat": {
+      "family": "flat",
+      "series": 5,
+      "with_records": 0,
+      "pending": 5,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "imperial-timing": {
+      "family": "imperial-timing",
+      "series": 12,
+      "with_records": 0,
+      "pending": 12,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "link-v": {
+      "family": "link-v",
+      "series": 3,
+      "with_records": 0,
+      "pending": 3,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "metric-timing": {
+      "family": "metric-timing",
+      "series": 16,
+      "with_records": 0,
+      "pending": 16,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "motorcycle-drive": {
+      "family": "motorcycle-drive",
+      "series": 4,
+      "with_records": 0,
+      "pending": 4,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "narrow": {
+      "family": "窄 V 带",
+      "series": 12,
+      "with_records": 9,
+      "pending": 3,
+      "exact_pages": 947,
+      "grid_pages": 11470
+    },
+    "open-timing": {
+      "family": "open-timing",
+      "series": 6,
+      "with_records": 0,
+      "pending": 6,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "powersports-cvt": {
+      "family": "powersports-cvt",
+      "series": 7,
+      "with_records": 0,
+      "pending": 7,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "pu-timing": {
+      "family": "pu-timing",
+      "series": 7,
+      "with_records": 0,
+      "pending": 7,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "rawedge": {
+      "family": "切边齿形 V 带",
+      "series": 12,
+      "with_records": 11,
+      "pending": 1,
+      "exact_pages": 493,
+      "grid_pages": 5987
+    },
+    "ribbed": {
+      "family": "ribbed",
+      "series": 18,
+      "with_records": 0,
+      "pending": 18,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "rope-drive": {
+      "family": "rope-drive",
+      "series": 3,
+      "with_records": 0,
+      "pending": 3,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "round": {
+      "family": "round",
+      "series": 4,
+      "with_records": 0,
+      "pending": 4,
+      "exact_pages": 0,
+      "grid_pages": 0
+    },
+    "variable-speed": {
+      "family": "variable-speed",
+      "series": 5,
+      "with_records": 0,
+      "pending": 5,
+      "exact_pages": 0,
+      "grid_pages": 0
+    }
+  }
+}

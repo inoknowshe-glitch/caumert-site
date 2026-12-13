@@ -1,0 +1,64 @@
+/* CAUMERT V16.3 — restrained German industrial UI system */
+:root{--v163-ink:#182d2d;--v163-teal:#003b3f;--v163-red:#a82020;--v163-paper:#f2f2ed;--v163-surface:#fbfbf8;--v163-line:#d6ddd6;--v163-muted:#68766f;--v163-shadow:0 12px 32px rgba(15,43,40,.07)}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+body{background:var(--v163-paper);color:var(--v163-ink);font-family:Inter,"Helvetica Neue",Arial,"Noto Sans SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--v163-teal);text-decoration:none}a:hover{color:var(--v163-red)}
+/* Shared header across the homepage, catalog, application and SKU pages */
+.site-head{background:rgba(0,59,63,.98)!important;color:#f7f8f5!important;border-bottom:1px solid rgba(255,255,255,.13)!important;box-shadow:0 5px 20px rgba(0,25,27,.13)!important;padding-top:10px!important;padding-bottom:10px!important}
+.site-head .brand,.site-head .head-links a{color:#f6f8f5!important}.site-head .brand small{color:#bdcbc4!important}.site-head .head-search{border-radius:2px!important;height:42px!important;border-color:#dce3dd!important}.site-head .head-search button{background:var(--v163-red)!important;border-radius:0!important}
+.site-header{background:rgba(0,59,63,.98)!important;border-bottom:1px solid rgba(255,255,255,.12)!important;box-shadow:0 5px 20px rgba(0,25,27,.13)!important}
+.site-head-inner{min-height:72px!important}.brand-word{color:#fff!important}.brand-divider{background:#718b83!important}.brand-caption{color:#c1cec7!important}.main-nav a{color:#f1f5f1!important}.main-nav .dropdown{background:#172d2c!important;border-color:#40534c!important}.main-nav .dropdown a{color:#f1f5f1!important}
+.container,.wrap{max-width:1380px!important}.container{padding-top:25px!important;padding-bottom:80px!important}.wrap{padding-left:clamp(18px,3vw,42px)!important;padding-right:clamp(18px,3vw,42px)!important}
+/* Product and series hero */
+.hero{border-radius:2px!important;box-shadow:var(--v163-shadow)!important;border:1px solid var(--v163-line)!important;background:linear-gradient(120deg,#e8ece6 0%,#f9faf7 76%)!important}
+.hero h1{color:#183735!important;font-weight:680!important;letter-spacing:-.035em!important}.hero p,.lead{color:#596861!important}
+.detail-drawing{margin:0;min-width:0;align-self:stretch;background:#fbfcf9;border:1px solid #cfd8d0;box-shadow:0 7px 22px rgba(19,47,43,.08);display:flex;flex-direction:column;overflow:hidden;border-radius:2px}
+.drawing-topline{display:flex;justify-content:space-between;gap:10px;padding:9px 13px;background:#e9eee8;border-bottom:1px solid #d5ddd5;color:#53645c;font-size:9px;letter-spacing:.12em;font-weight:700}
+.drawing-svg{display:grid;place-items:center;min-height:200px;padding:10px 12px;background:#fbfcf9}.drawing-svg svg{display:block;width:100%;height:auto;max-height:240px}
+.detail-drawing figcaption{display:flex;flex-direction:column;gap:3px;padding:9px 13px;border-top:1px solid #dfe5df;background:#f2f4ef;color:#68756e;font-size:10px;line-height:1.55}.detail-drawing figcaption b{font-size:12px;color:#183b38;letter-spacing:.02em}
+/* Technical data panels */
+.section h2,.related-sizes h2{color:#183b38!important;font-weight:700!important;letter-spacing:-.02em!important}.section .hint{color:#748078!important}.spec-card,.series-card,.product-card{border-radius:2px!important;box-shadow:0 2px 8px rgba(20,45,40,.025)!important}.spec-card{border-color:#d8dfd8!important;background:#fff!important}.spec-card span{color:#76827a!important}.spec-card b{color:#203b37!important}.source-card,.status,.data-trust{border-radius:2px!important}.status{background:#f7f8f4!important}.status.good{border-left-color:#486d5b!important}.status.pending{border-left-color:var(--v163-red)!important}
+.detail-tabs{border-radius:2px!important;top:72px!important}.detail-tabs a{border-radius:2px!important}.detail-tabs a:hover{background:#e7ece6!important;color:var(--v163-teal)!important}
+.related-sizes{border-radius:2px!important;background:#e9eee8!important}.related-size{border-radius:2px!important}.related-size.current{border-color:var(--v163-red)!important}
+.btn{border-radius:2px!important;background:var(--v163-teal)!important;border-color:var(--v163-teal)!important}.btn.secondary{background:transparent!important;color:var(--v163-teal)!important}.btn.muted{background:#f5f6f2!important;color:#45554e!important;border-color:#c9d2ca!important}
+/* Scene photos are intentionally confined to application/industry context. */
+.scene-reference{margin:18px 0 16px;background:#f7f8f4;border:1px solid #d8dfd8;max-width:100%;overflow:hidden}.scene-reference>a{display:block}.scene-reference img{display:block;width:100%;height:210px;object-fit:cover;filter:saturate(.76) contrast(1.02)}.scene-reference figcaption{display:flex;flex-direction:column;gap:4px;padding:9px 12px;color:#738078;font-size:9px;letter-spacing:.05em}.scene-reference figcaption a{font-size:10px;color:#52645b;text-decoration:underline;text-underline-offset:2px}.scene-reference-small{max-width:540px;margin:16px 0}.scene-reference-small img{height:150px}
+/* Homepage: maintain warm-gray base and use a sourced industrial scene, not AI product art. */
+body:has(.site-header) .hero#top{background-image:linear-gradient(90deg,rgba(242,243,237,.96) 0%,rgba(242,243,237,.89) 42%,rgba(242,243,237,.25) 100%),url("https://images.pexels.com/photos/36397988/pexels-photo-36397988.jpeg?auto=compress&cs=tinysrgb&w=1800")!important;background-position:center 48%!important;background-size:cover!important;min-height:420px!important}
+body:has(.site-header) .hero#top:after{background:linear-gradient(90deg,rgba(242,243,237,.1),transparent)!important}
+body:has(.site-header) .hero#top h1{max-width:760px!important;font-size:clamp(34px,4.6vw,58px)!important}
+body:has(.site-header) section{scroll-margin-top:100px}
+body:has(.site-header) .family,body:has(.site-header) .panel,body:has(.site-header) .diagram{border-radius:2px!important}
+body:has(.site-header) footer{background:#e7ece6!important}
+/* Application cards and machine references */
+.app-card,.series-card{border-radius:2px!important}.app-link{border-bottom-color:#aebdb3!important}.app-faq details{border-radius:2px!important}
+/* responsive */
+@media(max-width:1000px){.site-head{grid-template-columns:auto minmax(160px,1fr)!important}.site-head .head-links{grid-column:1/-1!important}.detail-drawing{min-height:0}.detail-tabs{top:104px!important}}
+@media(max-width:780px){.container{padding:16px 14px 58px!important}.hero{padding:20px 18px!important}.detail-drawing{max-width:none}.drawing-svg svg{max-height:210px}.scene-reference img{height:180px}.detail-tabs{top:108px!important}}
+@media(max-width:480px){.site-head{grid-template-columns:1fr!important}.site-head .head-links{grid-column:auto!important}.detail-tabs{top:142px!important}.drawing-topline{font-size:8px}.scene-reference-small{max-width:none}.scene-reference-small img{height:145px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{transition:none!important;animation:none!important}}
+@media print{.site-head,.site-header,.detail-tabs,.actions,.no-print{display:none!important}.detail-drawing{box-shadow:none;break-inside:avoid}.drawing-svg{background:#fff!important}}
+
+/* Homepage split engineering hero: copy on the left, real-world scenes on the right. */
+body:has(.site-header) .hero#top{display:grid!important;grid-template-columns:minmax(0,1.02fr) minmax(430px,.98fr)!important;align-items:center!important;gap:clamp(24px,4vw,58px)!important;padding:clamp(44px,6vw,76px) clamp(18px,3vw,42px)!important;background:linear-gradient(120deg,#e9ede7 0%,#f7f8f4 72%)!important;background-image:none!important;min-height:440px!important;overflow:hidden!important;border-bottom:1px solid #d7dfd8!important}
+body:has(.site-header) .hero#top>.wrap{max-width:760px!important;width:100%;margin:0!important;padding:0!important;position:relative;z-index:2}
+body:has(.site-header) .hero#top:after{display:none!important}
+.home-hero-media{position:relative;display:grid;grid-template-columns:1.25fr .75fr;grid-template-rows:minmax(150px,1fr) minmax(150px,1fr);gap:10px;margin:0;min-width:0;min-height:350px;padding:10px;background:#e2e8e1;border:1px solid #cbd6ce;box-shadow:0 14px 35px rgba(19,47,43,.09)}
+.home-hero-media>a{display:block;position:relative;min-width:0;min-height:0;overflow:hidden;background:linear-gradient(135deg,#dfe5df,#cbd5cd 55%,#e8ece6);background-image:repeating-linear-gradient(0deg,transparent 0 26px,rgba(0,59,63,.045) 27px 28px),repeating-linear-gradient(90deg,transparent 0 26px,rgba(0,59,63,.045) 27px 28px);border:1px solid rgba(0,59,63,.12)}
+.home-hero-media>a:after{position:absolute;z-index:3;left:12px;top:12px;padding:6px 8px;background:rgba(0,59,63,.88);color:#f4f6f2;font-size:8px;letter-spacing:.14em}
+.home-hero-main:after{content:"INDUSTRIAL FACILITY"}.home-hero-inset-top:after{content:"MACHINE TOOL"}.home-hero-inset-bottom:after{content:"AGRICULTURAL MACHINERY"}
+.home-hero-media img{display:block;width:100%;height:100%;min-height:0;object-fit:cover;filter:saturate(.72) contrast(1.03)}
+.home-hero-main{grid-row:1/3}.home-hero-inset-top{grid-column:2;grid-row:1}.home-hero-inset-bottom{grid-column:2;grid-row:2}
+.home-hero-media figcaption{position:absolute;left:20px;bottom:18px;background:rgba(0,59,63,.9);color:#f3f5f1;padding:7px 10px;font-size:8px;letter-spacing:.12em;z-index:4}
+body:has(.site-header) .hero#top h1{max-width:700px!important;font-size:clamp(34px,4vw,54px)!important}
+body:has(.site-header) .hero#top .stats{max-width:740px!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px!important;border-top:1px solid rgba(0,59,63,.18);padding-top:18px!important}
+body:has(.site-header) .hero#top .stats>div{min-width:0!important;margin:0!important;padding:0 10px 0 0!important;border-right:1px solid rgba(0,59,63,.12)!important}
+body:has(.site-header) .hero#top .stats>div:last-child{border:0!important}
+.scene-reference>a{position:relative;background:linear-gradient(135deg,#e2e8e1,#d0d9d1);min-height:120px}
+.scene-reference>a:after{content:"APPLICATION SCENE REFERENCE";position:absolute;z-index:3;left:10px;top:10px;background:rgba(0,59,63,.86);color:#f4f6f2;padding:5px 7px;font-size:8px;letter-spacing:.12em}
+@media(max-width:900px){body:has(.site-header) .hero#top{grid-template-columns:1fr!important;gap:26px!important}.home-hero-media{min-height:270px;max-height:340px}}
+@media(max-width:620px){body:has(.site-header) .hero#top{padding:42px 16px 28px!important}.home-hero-media{grid-template-rows:140px 110px;min-height:260px;gap:7px;padding:7px}.home-hero-media figcaption{left:12px;bottom:12px;font-size:7px}.home-hero-main{grid-row:1/3}.home-hero-inset-top,.home-hero-inset-bottom{grid-column:2}.home-hero-inset-top{grid-row:1}.home-hero-inset-bottom{grid-row:2}body:has(.site-header) .hero#top .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
+@media(max-width:1000px){.site-head{grid-template-columns:auto minmax(160px,1fr)!important}.site-head .head-links{grid-column:1/-1!important}.detail-drawing{min-height:0}.detail-tabs{top:104px!important}}
+@media(max-width:780px){.hero:has(> .detail-drawing){grid-template-columns:1fr!important}.container{padding:16px 14px 58px!important}.hero{padding:20px 18px!important}.detail-drawing{max-width:none}.drawing-svg svg{max-height:210px}.scene-reference img{height:180px}.detail-tabs{top:108px!important}}
+@media(max-width:480px){.site-head{grid-template-columns:1fr!important}.site-head .head-links{grid-column:auto!important}.detail-tabs{top:142px!important}.drawing-topline{font-size:8px}.scene-reference-small{max-width:none}.scene-reference-small img{height:145px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{transition:none!important;animation:none!important}}
