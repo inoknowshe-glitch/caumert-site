@@ -247,5 +247,6 @@
   "directory_model_rows": 405,
   "range_rows": 2,
   "series_with_empty_dimension_guidance": 10,
-  "series_with_row_dimensions": 233
+  "series_with_row_dimensions": 233,
+  "series_dimension_rows": 2215
 }
