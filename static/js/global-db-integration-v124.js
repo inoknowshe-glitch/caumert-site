@@ -72,9 +72,31 @@
     });
   }
 
+  function applyFamilyFromQuery() {
+    var fam = new URLSearchParams(location.search).get("family");
+    if (!fam) return;
+    var tries = 0;
+    function run() {
+      var store = window.CAUMERT_OE;
+      if (store && Array.isArray(store.records) && store.records.length) {
+        if (typeof store.openOeForFamily === "function") store.openOeForFamily(fam);
+        var familySelect = document.getElementById("oe-family");
+        if (familySelect) familySelect.setAttribute("data-deep-link", fam);
+        if (location.hash === "#oe-data") {
+          var anchor = document.getElementById("oe-data");
+          if (anchor) setTimeout(function () { anchor.scrollIntoView({ block: "start", behavior: "smooth" }); }, 120);
+        }
+      } else if (tries++ < 20) {
+        setTimeout(run, 160);
+      }
+    }
+    run();
+  }
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", renderFamilyMeta);
   } else {
     renderFamilyMeta();
   }
+  applyFamilyFromQuery();
 })();
