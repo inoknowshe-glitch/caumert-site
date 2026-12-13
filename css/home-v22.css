@@ -1269,3 +1269,78 @@ body.hv-lock { overflow: hidden; }
 
 .hv-footer::before { display: none; }
 
+/* footer social — stacked rail, one network per row */
+.hv-footer-brand .hv-social-inline {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  width: min(100%, 236px);
+  margin-top: 18px;
+  font-size: 12.5px;
+  line-height: 1;
+  border-top: 1px solid #D7D9D5;
+}
+.hv-footer-brand .hv-social-inline .hv-social-label {
+  display: block;
+  padding: 10px 0 8px;
+  color: #8B918D;
+  font-size: 9.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: .14em;
+  white-space: nowrap;
+}
+.hv-footer-brand .hv-social-inline a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 38px;
+  padding: 0 10px 0 0;
+  border-top: 1px solid #E3E4E0;
+  color: #2C302E;
+  font-size: 12.5px;
+  letter-spacing: .015em;
+  text-decoration: none;
+  transition: background-color .18s ease-out, color .18s ease-out, padding-left .18s ease-out;
+}
+.hv-footer-brand .hv-social-inline a:last-child { border-bottom: 1px solid #E3E4E0; }
+.hv-footer-brand .hv-social-inline a::after {
+  content: "\2197";
+  margin-left: auto;
+  color: #A8ADA9;
+  font-size: 10px;
+  line-height: 1;
+  transition: color .18s ease-out;
+}
+.hv-footer-brand .hv-social-inline a:hover,
+.hv-footer-brand .hv-social-inline a:focus-visible {
+  padding-left: 10px;
+  background: #003B3F;
+  color: #FFFFFF;
+  outline: none;
+}
+.hv-footer-brand .hv-social-inline a:hover::after,
+.hv-footer-brand .hv-social-inline a:focus-visible::after { color: rgba(255,255,255,.65); }
+.hv-footer-brand .hv-social-inline .hv-social-mark {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #C9CDC8;
+  border-radius: 2px;
+  background: #FFFFFF;
+  color: #003B3F;
+  font-size: 10.5px;
+  font-weight: 600;
+  transition: background-color .18s ease-out, border-color .18s ease-out, color .18s ease-out;
+}
+.hv-footer-brand .hv-social-inline a:hover .hv-social-mark,
+.hv-footer-brand .hv-social-inline a:focus-visible .hv-social-mark {
+  border-color: rgba(255,255,255,.42);
+  background: rgba(255,255,255,.06);
+  color: #FFFFFF;
+}
+@media (max-width: 767px) {
+  .hv-footer-brand .hv-social-inline { width: min(100%, 260px); margin-top: 16px; gap: 0; }
+  .hv-footer-brand .hv-social-inline a { min-height: 40px; }
+}
+
