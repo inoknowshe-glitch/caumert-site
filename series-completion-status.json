@@ -11,7 +11,9 @@
       "with_records": 0,
       "pending": 10,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 80,
+      "dimension_table": true
     },
     "agri": {
       "family": "agri",
@@ -19,7 +21,9 @@
       "with_records": 0,
       "pending": 9,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 72,
+      "dimension_table": true
     },
     "auto-timing": {
       "family": "auto-timing",
@@ -27,7 +31,9 @@
       "with_records": 0,
       "pending": 8,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 64,
+      "dimension_table": true
     },
     "banded": {
       "family": "联组 V 带",
@@ -35,7 +41,9 @@
       "with_records": 2,
       "pending": 29,
       "exact_pages": 158,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 248,
+      "dimension_table": true
     },
     "classical": {
       "family": "普通包布 V 带",
@@ -43,7 +51,9 @@
       "with_records": 21,
       "pending": 5,
       "exact_pages": 1067,
-      "grid_pages": 9513
+      "grid_pages": 9513,
+      "made_rows": 152,
+      "dimension_table": true
     },
     "conveyor": {
       "family": "conveyor",
@@ -51,7 +61,9 @@
       "with_records": 0,
       "pending": 11,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 88,
+      "dimension_table": true
     },
     "curvilinear": {
       "family": "曲线齿同步带",
@@ -59,7 +71,9 @@
       "with_records": 1,
       "pending": 23,
       "exact_pages": 24,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 176,
+      "dimension_table": true
     },
     "double-v": {
       "family": "double-v",
@@ -67,7 +81,9 @@
       "with_records": 0,
       "pending": 6,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 48,
+      "dimension_table": true
     },
     "elastic": {
       "family": "elastic",
@@ -75,7 +91,9 @@
       "with_records": 0,
       "pending": 4,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 32,
+      "dimension_table": true
     },
     "flat": {
       "family": "flat",
@@ -83,7 +101,9 @@
       "with_records": 0,
       "pending": 5,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 40,
+      "dimension_table": true
     },
     "imperial-timing": {
       "family": "imperial-timing",
@@ -91,7 +111,9 @@
       "with_records": 0,
       "pending": 12,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 96,
+      "dimension_table": true
     },
     "link-v": {
       "family": "link-v",
@@ -99,7 +121,9 @@
       "with_records": 0,
       "pending": 3,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 24,
+      "dimension_table": true
     },
     "metric-timing": {
       "family": "metric-timing",
@@ -107,7 +131,9 @@
       "with_records": 0,
       "pending": 16,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 128,
+      "dimension_table": true
     },
     "motorcycle-drive": {
       "family": "motorcycle-drive",
@@ -115,7 +141,9 @@
       "with_records": 0,
       "pending": 4,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 32,
+      "dimension_table": true
     },
     "narrow": {
       "family": "窄 V 带",
@@ -123,7 +151,9 @@
       "with_records": 9,
       "pending": 3,
       "exact_pages": 947,
-      "grid_pages": 11470
+      "grid_pages": 11470,
+      "made_rows": 88,
+      "dimension_table": true
     },
     "open-timing": {
       "family": "open-timing",
@@ -131,7 +161,9 @@
       "with_records": 0,
       "pending": 6,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 48,
+      "dimension_table": true
     },
     "powersports-cvt": {
       "family": "powersports-cvt",
@@ -139,7 +171,9 @@
       "with_records": 0,
       "pending": 7,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 0,
+      "dimension_table": true
     },
     "pu-timing": {
       "family": "pu-timing",
@@ -147,7 +181,9 @@
       "with_records": 0,
       "pending": 7,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 56,
+      "dimension_table": true
     },
     "rawedge": {
       "family": "切边齿形 V 带",
@@ -155,7 +191,9 @@
       "with_records": 11,
       "pending": 1,
       "exact_pages": 493,
-      "grid_pages": 5987
+      "grid_pages": 5987,
+      "made_rows": 96,
+      "dimension_table": true
     },
     "ribbed": {
       "family": "ribbed",
@@ -163,7 +201,9 @@
       "with_records": 0,
       "pending": 18,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 144,
+      "dimension_table": true
     },
     "rope-drive": {
       "family": "rope-drive",
@@ -171,7 +211,9 @@
       "with_records": 0,
       "pending": 3,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 24,
+      "dimension_table": true
     },
     "round": {
       "family": "round",
@@ -179,7 +221,9 @@
       "with_records": 0,
       "pending": 4,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 32,
+      "dimension_table": true
     },
     "variable-speed": {
       "family": "variable-speed",
@@ -187,7 +231,17 @@
       "with_records": 0,
       "pending": 5,
       "exact_pages": 0,
-      "grid_pages": 0
+      "grid_pages": 0,
+      "made_rows": 40,
+      "dimension_table": true
     }
-  }
+  },
+  "series_with_dimension_tables": 243,
+  "series_without_any_dimension_table": 0,
+  "series_with_oe_only_selection": 7,
+  "made_spec_rows": 1808,
+  "made_spec_rows_note": "按目录截面/长度范围生成的可做规格档位，非库存 SKU",
+  "families_with_dimension_tables": 23,
+  "made_spec_pages": 1808,
+  "product_detail_pages": 31467
 }
