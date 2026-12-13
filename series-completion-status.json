@@ -243,5 +243,9 @@
   "made_spec_rows_note": "按目录截面/长度范围生成的可做规格档位，非库存 SKU",
   "families_with_dimension_tables": 23,
   "made_spec_pages": 1808,
-  "product_detail_pages": 31467
+  "product_detail_pages": 31467,
+  "directory_model_rows": 405,
+  "range_rows": 2,
+  "series_with_empty_dimension_guidance": 10,
+  "series_with_row_dimensions": 233
 }

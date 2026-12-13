@@ -126,5 +126,7 @@
   "homepage_hero": "Two-column industrial hero with 3 Pexels scene references",
   "homepage_visual_reference_gallery": "3 Pexels photos with photographer credits; former supplier/marketplace images removed",
   "made_spec_pages": 1808,
-  "made_spec_rows": 1808
+  "made_spec_rows": 1808,
+  "directory_model_rows": 405,
+  "range_rows": 2
 }
