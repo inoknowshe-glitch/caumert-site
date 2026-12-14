@@ -33,3 +33,6 @@ body[data-v22-page="manufacturing"] h1{max-width:15em}
   body[data-v22-page="manufacturing"] .v22-manufacturing-hero h1,
   body[data-v22-page="manufacturing"] h1{font-size:30px!important;line-height:1.22!important;letter-spacing:-.02em}
 }
+
+/* 07 — 制造能力页桌面端标题：控制行宽，避免末行单字 */
+body[data-v22-page="manufacturing"] main h1{max-width:14em!important;font-size:clamp(30px,3.3vw,42px)!important;line-height:1.16!important}
