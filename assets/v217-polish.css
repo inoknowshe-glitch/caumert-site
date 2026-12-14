@@ -15,7 +15,8 @@
   .v164-contact-btn{font-size:12px;padding:0 10px;min-height:38px}
   .kpis,.v216-kpi-grid,.catalog-stats,.related-nav,.v164-pathways-links{grid-template-columns:repeat(auto-fit,minmax(0,1fr))!important}
   .kpi,.v164-pathways-links a,.v190-photo-card,.v214-model-gallery-main,.v214-gallery-side{min-width:0}
-  .kpi b,.kpi span,.v164-pathways-links a,.v190-photo-card b{overflow-wrap:anywhere;word-break:break-word}
+  .kpi b{font-size:clamp(15px,4.6vw,20px);line-height:1.25;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}
+  .kpi span,.v164-pathways-links a,.v190-photo-card b{overflow-wrap:anywhere;word-break:break-word}
   .v182-media-stack,.v203-product-photo-feature,.v214-model-gallery{grid-template-columns:1fr!important}
 }
 html,body{overflow-x:hidden}
