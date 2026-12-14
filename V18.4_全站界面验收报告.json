@@ -1,0 +1,37 @@
+{
+  "version": "V18.4",
+  "base": "V18.3 full website package",
+  "scope": "Whole-site secondary interfaces: homepage, product catalog, product family pages, series pages, machine application pages, OE/reference hub and detail pages, 404 page",
+  "html_pages_including_new_products_landing": 30878,
+  "page_groups": {
+    "404.html": 1,
+    "index.html": 1,
+    "models": 1,
+    "applications": 173,
+    "products": 29926,
+    "references": 775
+  },
+  "global_editorial_css_coverage": "All existing HTML pages except models redirect alias; products landing alias also includes global stylesheet",
+  "global_editorial_css_file": "assets/v183-global-editorial.css",
+  "product_detail_pages": 29659,
+  "product_detail_pages_with_v182_visual_css_js": 29659,
+  "original_logo_sha256": "12c509daf386f64621b553fcfafd598624556aee37cc072afd663fc5895582ff",
+  "original_logo_matches_v164_record": true,
+  "internal_static_link_audit": {
+    "broken_local_references": 0,
+    "note": "Dynamic template strings and remote URLs are excluded; link existence is checked against package files."
+  },
+  "page_groups_reviewed": {
+    "homepage": "Global editorial layer attached; existing V16.4 header/menu/home layout preserved.",
+    "product_catalog": "Global editorial layer attached; search/filter logic unchanged.",
+    "product_family_and_series": "Global editorial layer attached; existing technical profile SVG retained.",
+    "machine_applications": "Global editorial layer attached; existing machine/application content and navigation retained.",
+    "OE_reference_hub_and_records": "Global editorial layer attached; existing source/reference records retained.",
+    "404": "Global editorial layer attached.",
+    "products_root": "Previously missing /products/ local destination created as redirect/landing to /products/catalog.html."
+  },
+  "runtime_test": "Not run in a live browser for this V18.4 CSS/route patch. Previous V16.4 smoke tests are not a substitute for V18.4 regression.",
+  "external_media": "Existing Pexels image URLs remain external; their availability, licensing, and load performance require staging verification.",
+  "functional_backend": "Inquiry forms, document downloads, CRM and WhatsApp integrations require end-to-end backend verification.",
+  "deployment_status": "Ready for staging review only; do not replace production until browser and backend tests pass."
+}

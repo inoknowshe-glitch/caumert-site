@@ -1,0 +1,157 @@
+{
+  "version": "V21.6",
+  "html_pages": 32741,
+  "manifest_rows": 31386,
+  "manifest_unique_urls": 31386,
+  "duplicate_manifest_urls": 0,
+  "missing_manifest_pages": 0,
+  "page_type_counts": {
+    "size-page": 31354,
+    "profile-page": 32
+  },
+  "missing_global_css_pages": 0,
+  "missing_final_js_pages": 0,
+  "duplicate_logo_reference_pages": [],
+  "text_only_brand_anchor_pages": [],
+  "javascript_files_checked": 16,
+  "javascript_errors": [],
+  "php_files_checked": 1,
+  "php_lint": [
+    {
+      "file": "contact/send.php",
+      "ok": true,
+      "output": "No syntax errors detected in /mnt/data/caumert_v216_work/CAUMERT_V16.4_品牌主题与全站互联升级网站/contact/send.php"
+    }
+  ],
+  "canonical_h1_samples": [
+    {
+      "index": 0,
+      "designation": "Y6-Ld295",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/classical/y-6/y6-ld295/",
+      "canonical_matches": true
+    },
+    {
+      "index": 1,
+      "designation": "Y6-Ld315",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/classical/y-6/y6-ld315/",
+      "canonical_matches": true
+    },
+    {
+      "index": 31,
+      "designation": "Z41",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/classical/z/z41/",
+      "canonical_matches": true
+    },
+    {
+      "index": 500,
+      "designation": "C-79",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/classical/c/c-79/",
+      "canonical_matches": true
+    },
+    {
+      "index": 1000,
+      "designation": "SPA-807",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/narrow/spa/spa-807/",
+      "canonical_matches": true
+    },
+    {
+      "index": 5000,
+      "designation": "B-Li-639-5in",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/classical/b/b-li-639-5in/",
+      "canonical_matches": true
+    },
+    {
+      "index": 10000,
+      "designation": "25-Li-289-0in",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/classical/pix-special-section-grid/25-li-289-0in/",
+      "canonical_matches": true
+    },
+    {
+      "index": 15000,
+      "designation": "SPB-Lp-9215-0mm",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/narrow/spb/spb-lp-9215-0mm/",
+      "canonical_matches": true
+    },
+    {
+      "index": 20000,
+      "designation": "19-Lp-4661-0mm",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/classical/pix-special-section-grid/19-lp-4661-0mm/",
+      "canonical_matches": true
+    },
+    {
+      "index": 25000,
+      "designation": "CX-Li-149-5in",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/rawedge/cx/cx-li-149-5in/",
+      "canonical_matches": true
+    },
+    {
+      "index": 30000,
+      "designation": "XPZ787",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/narrow/gates-xpz/xpz787/",
+      "canonical_matches": true
+    },
+    {
+      "index": 31385,
+      "designation": "6860-14MGT4-SLAB",
+      "page_exists": true,
+      "h1": true,
+      "canonical": "https://caumert.com/products/synchronous/gates-14mgt4-slab/6860-14mgt4-slab/",
+      "canonical_matches": true
+    }
+  ],
+  "core_internal_links_checked": 204,
+  "core_broken_internal_links": [],
+  "logo_sha256": "12c509daf386f64621b553fcfafd598624556aee37cc072afd663fc5895582ff",
+  "logo_matches_user_upload": true,
+  "email_route_presence": {
+    "sales@caumert.com": {
+      "js": true,
+      "php": true
+    },
+    "info@caumert.com": {
+      "js": true,
+      "php": true
+    },
+    "stanley@caumert.com": {
+      "js": true,
+      "php": true
+    },
+    "support@caumert.com": {
+      "js": true,
+      "php": true
+    },
+    "export@caumert.com": {
+      "js": true,
+      "php": true
+    },
+    "quote@caumert.com": {
+      "js": true,
+      "php": true
+    }
+  },
+  "whatsapp_number_present": true,
+  "browser_e2e": "NOT_RUN: Chromium local navigation blocked by ERR_BLOCKED_BY_ADMINISTRATOR; production domain visual/touch tests remain required.",
+  "mail_delivery": "NOT_VERIFIED: PHP mail() live transport and inbox delivery require the production host; test API ran with mail disabled."
+}

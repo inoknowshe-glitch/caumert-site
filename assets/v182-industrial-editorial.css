@@ -1,0 +1,51 @@
+/* CAUMERT V18.2 — German industrial editorial system */
+:root{--cau-ink:#173633;--cau-teal:#003b3f;--cau-red:#a82020;--cau-paper:#f4f5f2;--cau-line:#d8ded9;--cau-muted:#65716c;--cau-shadow:0 16px 42px rgba(20,39,34,.075)}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{background:#f3f4f1;color:#182421;font-family:Inter,"Helvetica Neue",Arial,"Noto Sans SC",sans-serif;-webkit-font-smoothing:antialiased}
+.site-head{position:sticky;top:0;z-index:80;background:rgba(250,251,249,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(20,50,45,.12);box-shadow:0 4px 22px rgba(20,39,34,.035)}
+.site-head .brand{letter-spacing:-.045em;font-weight:800;color:var(--cau-teal)}
+.site-head nav a,.head-links a{transition:color .22s ease,opacity .22s ease}.site-head nav a:hover,.head-links a:hover{color:var(--cau-red)}
+.container{max-width:1380px}
+.crumb{font-size:12px;color:#738079;letter-spacing:.02em;padding:16px 0}.crumb a{transition:color .2s}.crumb a:hover{color:var(--cau-red)}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.06fr) minmax(360px,.94fr);gap:28px;align-items:stretch;padding:26px 0 30px;border-bottom:1px solid var(--cau-line)}
+.hero>div:first-child{padding:22px 0 18px}.hero .eyebrow{font-size:10px;letter-spacing:.2em;color:#75847d;text-transform:uppercase}.hero h1{font-size:clamp(34px,4vw,58px);letter-spacing:-.055em;line-height:1.02;color:#172b28;font-weight:680;margin:14px 0}.hero p{color:#586660;line-height:1.8}
+.detail-drawing{margin:0;overflow:hidden;border:1px solid #d5dcd6;background:#e7e9e5;box-shadow:var(--cau-shadow);min-height:300px;display:flex;flex-direction:column}.detail-drawing .drawing-topline{background:#e9ece8;color:#62716a;font-size:9px;letter-spacing:.15em;padding:10px 14px}.detail-drawing .drawing-svg{flex:1;min-height:240px}.detail-drawing figcaption{display:flex;justify-content:space-between;gap:14px;padding:12px 15px;background:#f8f9f6;color:#586660;font-size:11px}
+.v182-product-photo{position:relative;overflow:hidden;min-height:300px;background:#252c29;border:1px solid #d5dcd6;box-shadow:var(--cau-shadow)}.v182-product-photo img{width:100%;height:100%;min-height:300px;max-height:410px;display:block;object-fit:cover;filter:contrast(1.04) saturate(.78);transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .4s}.v182-product-photo:hover img{transform:scale(1.035);filter:contrast(1.08) saturate(.9)}.v182-photo-caption{position:absolute;left:0;right:0;bottom:0;padding:42px 18px 14px;color:#fff;background:linear-gradient(transparent,rgba(10,18,16,.78));font-size:10px;letter-spacing:.15em}.v182-photo-caption b{display:block;font-size:15px;letter-spacing:.02em;margin-top:4px;font-weight:600}
+.v182-scene-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0 34px}.v182-scene{min-height:112px;position:relative;overflow:hidden;background:linear-gradient(130deg,#26312e,#68716c);border:1px solid #d8ded9}.v182-scene:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,22,19,.72),rgba(8,22,19,.08)),radial-gradient(circle at 80% 30%,rgba(220,228,221,.2),transparent 40%)}.v182-scene span{position:absolute;left:16px;bottom:13px;color:#fff;font-size:10px;letter-spacing:.15em;text-transform:uppercase}.v182-scene b{display:block;font-size:15px;letter-spacing:0;margin-top:4px}
+.data-trust,.status,.source-card,.spec-card,.related-size{border-radius:2px}.data-trust{border-left:3px solid var(--cau-teal);background:#edf1ed;color:#53615b;padding:13px 16px;line-height:1.7}.status{background:#f3f0e9;border:1px solid #e2d9c7;color:#716044;padding:12px 15px}
+.detail-tabs{position:sticky;top:65px;z-index:40;display:flex;gap:0;overflow-x:auto;white-space:nowrap;background:rgba(248,249,246,.95);backdrop-filter:blur(12px);border-top:1px solid var(--cau-line);border-bottom:1px solid var(--cau-line)}.detail-tabs a{padding:15px 19px;color:#41514a;font-size:12px;border-bottom:2px solid transparent;transition:all .2s}.detail-tabs a:hover,.detail-tabs a:focus{color:var(--cau-teal);border-bottom-color:var(--cau-red);background:#eef2ee}
+.section{padding:30px 0;border-bottom:1px solid var(--cau-line)}.section h2,.related-sizes h2{font-size:21px;letter-spacing:-.025em;color:#1c302c;font-weight:650}.section h2:before,.related-sizes h2:before{content:"";display:inline-block;width:3px;height:18px;background:var(--cau-teal);margin-right:11px;vertical-align:-3px}.hint{color:#758079;font-size:12px;line-height:1.7}
+.spec-grid{gap:10px}.spec-card{background:#fbfcfa;border:1px solid #dce2dc;box-shadow:0 5px 16px rgba(22,43,35,.025);transition:transform .2s,box-shadow .2s}.spec-card:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(22,43,35,.07)}
+.source-card{background:#f7f8f5;border:1px solid #dce2dc;padding:16px;line-height:1.8}.btn,.actions .btn{border-radius:2px;transition:transform .2s,box-shadow .2s,background .2s}.btn:hover,.actions .btn:hover{transform:translateY(-2px);box-shadow:0 9px 22px rgba(0,59,63,.14)}
+.related-grid{gap:8px}.related-size{border:1px solid #d8dfd9;background:#fbfcfa;transition:all .2s}.related-size:hover{border-color:#6b8b80;transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,39,34,.06)}.related-size.current{background:#e9f0eb;border-color:var(--cau-teal);box-shadow:inset 3px 0 var(--cau-teal)}
+.application-section .scene-reference{border:1px solid #d9dfda;background:#eef1ed;box-shadow:var(--cau-shadow)}.application-section .scene-reference img{filter:saturate(.72) contrast(1.04)}
+.site-footer{background:#e9ece8;color:#65716c;border-top:1px solid #d8ded9}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:16px}.detail-drawing{min-height:260px}.v182-product-photo{min-height:240px}.v182-product-photo img{min-height:240px}.detail-tabs{top:58px}.v182-scene-strip{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.container{padding-left:16px;padding-right:16px}.hero{padding:12px 0 20px}.hero h1{font-size:34px}.v182-product-photo,.v182-product-photo img{min-height:210px}.detail-tabs a{padding:12px 13px;font-size:11px}.section{padding:22px 0}.v182-scene-strip{grid-template-columns:1fr}.v182-scene{min-height:88px}.detail-drawing figcaption{display:block}.detail-drawing figcaption span{display:block;margin-top:4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Preserve engineering drawing beside the photo: photography is never a substitute for a dimensioned profile. */
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.v182-media-stack{display:grid;grid-template-columns:1fr;gap:10px;min-width:0}
+.v182-media-stack .v182-product-photo{min-height:210px}
+.v182-media-stack .v182-product-photo img{min-height:210px;max-height:260px}
+.v182-media-stack .detail-drawing{min-height:220px}
+.v182-media-stack .detail-drawing .drawing-svg{min-height:180px}
+.v182-scene-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.03) saturate(.68);transition:transform .7s}
+.v182-scene-photo:hover img{transform:scale(1.04)}
+.v182-scene-photo:before{z-index:1}
+.v182-scene-photo span{z-index:2}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.v182-media-stack{grid-template-columns:1fr 1fr}.v182-media-stack .v182-product-photo,.v182-media-stack .detail-drawing{min-height:210px}.v182-media-stack .v182-product-photo img{min-height:210px}}
+@media(max-width:600px){.v182-media-stack{grid-template-columns:1fr}.v182-media-stack .v182-product-photo,.v182-media-stack .detail-drawing{min-height:190px}}
+
+/* V18.3 QA correction: photographic scenes are real image elements, not decorative gradient placeholders. */
+.v182-scene-strip{align-items:stretch}
+.v182-scene.v182-scene-photo{background:#252c29;min-height:154px}
+.v182-scene.v182-scene-photo img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.04) saturate(.72);transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.v182-scene.v182-scene-photo:hover img{transform:scale(1.035)}
+.v182-scene.v182-scene-photo:before{z-index:1;background:linear-gradient(90deg,rgba(7,20,17,.76),rgba(7,20,17,.12))}
+.v182-scene.v182-scene-photo span{z-index:2;left:16px;right:12px;bottom:12px}
+.v182-scene.v182-scene-photo small{display:block;margin-top:5px;font-size:9px;letter-spacing:.03em;opacity:.78;text-transform:none}
+.v182-product-photo img{object-position:center}
+.v182-media-stack .v182-product-photo{background:#252b28}
+@media(max-width:600px){.v182-scene.v182-scene-photo{min-height:132px}}

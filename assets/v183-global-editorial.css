@@ -1,0 +1,29 @@
+/* CAUMERT V18.3 global editorial layer — shared across homepage, catalog, family, series, applications and reference hub */
+:root{--cau-ink:#182724;--cau-deep:#003b3f;--cau-red:#a82020;--cau-paper:#f4f5f2;--cau-line:#d8ded9;--cau-muted:#65716c;--cau-shadow:0 14px 38px rgba(20,39,34,.065)}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:#f4f5f2;color:var(--cau-ink);-webkit-font-smoothing:antialiased}
+.site-head{background:rgba(250,251,249,.97);border-bottom:1px solid rgba(20,50,45,.12);box-shadow:0 4px 22px rgba(20,39,34,.035);backdrop-filter:blur(14px)}
+.site-head .brand{color:var(--cau-deep);letter-spacing:-.045em}
+.site-head nav a,.head-links a,.site-head .nav-link{transition:color .2s ease,background .2s ease}
+.site-head nav a:hover,.head-links a:hover,.site-head .nav-link:hover{color:var(--cau-red)}
+.container{max-width:1380px}
+.crumb{color:#758079;font-size:12px;letter-spacing:.02em}
+.crumb a{transition:color .2s}.crumb a:hover{color:var(--cau-red)}
+.hero{border-color:var(--cau-line)}
+.hero h1{color:#172b28;letter-spacing:-.045em}
+.hero p,.hint{color:#66736d;line-height:1.8}
+.detail-drawing,.hero-mark,.kpi,.spec-card,.source-card,.related-size,.application-card,.reference-card,.catalog-card,.family-card,.series-card{border-radius:2px}
+.detail-drawing{border-color:#d5dcd6;box-shadow:var(--cau-shadow);background:#e9ece8}
+.drawing-topline{letter-spacing:.14em}
+.kpi,.spec-card,.source-card,.related-size{border-color:#dce2dc;box-shadow:0 5px 16px rgba(22,43,35,.025)}
+.kpi b{color:var(--cau-deep)}
+.btn,button,.actions a{transition:transform .2s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease}
+.btn:hover,.actions a:hover{transform:translateY(-2px);box-shadow:0 9px 22px rgba(0,59,63,.13)}
+input,select,textarea{border-color:#cfd8d1}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(0,59,63,.2);outline-offset:1px;border-color:var(--cau-deep)}
+table{border-color:var(--cau-line)}
+thead th{background:#e9eeea;color:#334640}
+tbody tr:hover{background:#f0f4f0}
+.site-footer{background:#e9ece8;border-top:1px solid var(--cau-line);color:#65716c}
+img{max-width:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}

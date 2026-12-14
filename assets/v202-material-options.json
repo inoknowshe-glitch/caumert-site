@@ -1,0 +1,184 @@
+{
+  "rubber_compounds": [
+    {
+      "code": "CR",
+      "name": "氯丁橡胶",
+      "en": "Chloroprene Rubber",
+      "status": "需按订单确认"
+    },
+    {
+      "code": "NR",
+      "name": "天然橡胶",
+      "en": "Natural Rubber",
+      "status": "需按订单确认"
+    },
+    {
+      "code": "SBR",
+      "name": "丁苯橡胶",
+      "en": "Styrene-Butadiene Rubber",
+      "status": "需按订单确认"
+    },
+    {
+      "code": "NBR",
+      "name": "丁腈橡胶",
+      "en": "Nitrile Rubber",
+      "status": "需按订单确认"
+    },
+    {
+      "code": "HNBR",
+      "name": "氢化丁腈橡胶",
+      "en": "Hydrogenated Nitrile Rubber",
+      "status": "需按订单确认"
+    },
+    {
+      "code": "EPDM",
+      "name": "三元乙丙橡胶",
+      "en": "EPDM Rubber",
+      "status": "需按订单确认"
+    },
+    {
+      "code": "IIR",
+      "name": "丁基橡胶",
+      "en": "Butyl Rubber",
+      "status": "需按订单确认"
+    },
+    {
+      "code": "CSM",
+      "name": "氯磺化聚乙烯橡胶",
+      "en": "Chlorosulfonated Polyethylene",
+      "status": "需按订单确认"
+    },
+    {
+      "code": "PU/TPU",
+      "name": "聚氨酯/热塑性聚氨酯",
+      "en": "Polyurethane / TPU",
+      "status": "需按订单确认"
+    }
+  ],
+  "tension_members": [
+    {
+      "code": "PES",
+      "name": "聚酯线绳",
+      "en": "Polyester cord"
+    },
+    {
+      "code": "ARAMID",
+      "name": "芳纶线绳",
+      "en": "Aramid cord"
+    },
+    {
+      "code": "NYLON",
+      "name": "尼龙/聚酰胺线绳",
+      "en": "Nylon / Polyamide cord"
+    },
+    {
+      "code": "GLASS",
+      "name": "玻璃纤维线绳",
+      "en": "Fiberglass cord"
+    },
+    {
+      "code": "STEEL",
+      "name": "钢丝绳芯",
+      "en": "Steel cord"
+    },
+    {
+      "code": "CARBON",
+      "name": "碳纤维线绳",
+      "en": "Carbon fiber cord"
+    }
+  ],
+  "fabrics": [
+    {
+      "code": "PA",
+      "name": "聚酰胺/尼龙布",
+      "en": "Polyamide / Nylon fabric"
+    },
+    {
+      "code": "PA66",
+      "name": "PA66 齿面布",
+      "en": "PA66 tooth fabric"
+    },
+    {
+      "code": "PET",
+      "name": "聚酯布",
+      "en": "Polyester fabric"
+    },
+    {
+      "code": "COTTON",
+      "name": "棉布",
+      "en": "Cotton fabric"
+    },
+    {
+      "code": "BLEND",
+      "name": "混纺织物",
+      "en": "Blended fabric"
+    }
+  ],
+  "surface_options": [
+    {
+      "code": "BARE",
+      "name": "裸齿/无齿面布",
+      "en": "Bare tooth / no facing"
+    },
+    {
+      "code": "NT",
+      "name": "齿面尼龙布",
+      "en": "Nylon fabric on tooth side"
+    },
+    {
+      "code": "NB",
+      "name": "背面尼龙布",
+      "en": "Nylon fabric on back side"
+    },
+    {
+      "code": "NTB",
+      "name": "双面尼龙布",
+      "en": "Nylon fabric on both sides"
+    },
+    {
+      "code": "ROUGH_TOP",
+      "name": "粗糙顶面/高摩擦面",
+      "en": "Rough-top / high-friction surface"
+    },
+    {
+      "code": "RUBBER_COVER",
+      "name": "橡胶覆盖层",
+      "en": "Rubber cover"
+    },
+    {
+      "code": "PU_COVER",
+      "name": "PU 覆盖层",
+      "en": "PU cover"
+    },
+    {
+      "code": "SPONGE",
+      "name": "海绵层",
+      "en": "Sponge layer"
+    },
+    {
+      "code": "SPECIAL_COATING",
+      "name": "特殊功能涂层",
+      "en": "Special functional coating"
+    }
+  ],
+  "functional_options": [
+    "耐油",
+    "耐热",
+    "耐寒",
+    "耐磨",
+    "抗静电",
+    "低噪音",
+    "低伸长",
+    "高柔性",
+    "耐水解",
+    "食品接触要求（需法规核验）"
+  ],
+  "notice": "以上为行业常见材料与结构选项参考，不代表 CAUMERT 全部已量产或现货供应。当前实际可供材料、配方、结构及认证须按具体订单技术确认。",
+  "source_basis": [
+    "Gates timing belt catalog",
+    "Keiper timing belt catalog",
+    "Megadyne / Dunlop PU belt catalog",
+    "Passaic Rubber belting material guide",
+    "ISO 24035 agricultural V-belt profiles"
+  ]
+}

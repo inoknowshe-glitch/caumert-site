@@ -1,0 +1,28 @@
+{
+  "version": "V18.2",
+  "base_package": "V16.4 complete website package",
+  "manifest_records": 29659,
+  "individual_pages_updated": 29659,
+  "missing_manifest_routes": 0,
+  "missing_route_examples": [],
+  "family_page_counts": {
+    "classical": 10580,
+    "narrow": 12417,
+    "rawedge": 6480,
+    "banded": 158,
+    "curvilinear": 24
+  },
+  "visual_assets": {
+    "v182-classical-macro.webp": 54238,
+    "v182-narrow-macro.webp": 42354,
+    "v182-rawedge-macro.webp": 37272,
+    "v182-banded-macro.webp": 53214,
+    "v182-timing-macro.webp": 32742,
+    "v182-ribbed-macro.webp": 33142
+  },
+  "original_logo_sha256": "12c509daf386f64621b553fcfafd598624556aee37cc072afd663fc5895582ff",
+  "responsive_system": "desktop / tablet / mobile CSS breakpoints; reduced-motion support",
+  "data_integrity": "Existing source-backed content preserved; no new dimensions, tolerances, OE matches or materials invented. User-provided 6-panel image cropped into family visual assets; these are visual references, not certified engineering drawings or verified SKU photos.",
+  "production_scene_strip": "visual editorial placeholders only; replace with confirmed CAUMERT factory photography before asserting factory provenance",
+  "deployment_status": "Build package generated; requires staging QA, image 200 checks, navigation/form checks before production"
+}

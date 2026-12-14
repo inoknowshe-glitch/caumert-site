@@ -34,14 +34,14 @@ const loadJson=(url)=>fetch(url,{credentials:'same-origin'}).then(r=>{if(!r.ok)t
 function familyLink(f){return `<a class="v164-family-title" href="${esc(f.url)}"><span>${esc(f.name)}</span><small>${esc(navConfig.english?.[f.id]||'PRODUCT FAMILY')}</small></a>`}
 function familyBlock(f){const series=(f.series||[]).filter(x=>x.url);return `<details class="v164-mega-family"><summary>${familyLink(f)}<span class="v164-expand-mark">+</span></summary><div class="v164-mega-series">${series.length?series.map(s=>`<a href="${esc(s.url)}">${esc(s.name)}</a>`).join(''):`<a href="${esc(f.url)}">浏览该产品系列</a>`}</div></details>`}
 function menuMarkup(){
- const sp=navConfig.special||[];const cols=[['核心工业传动带',navConfig.primary],['专用与行业传动带',sp.slice(0,8)],['更多行业专用带',sp.slice(8)]];
+ const cols=[['核心工业传动带',navConfig.primary],['专用与行业传动带',navConfig.special]];
  const p=cols.map(([heading,arr])=>`<section class="v164-menu-column"><div class="v164-menu-heading">${heading}<small>PRODUCT FAMILIES</small></div>${arr.map(familyBlock).join('')}</section>`).join('');
  const apps=navConfig.apps||[];
  return `<header class="v164-header"><div class="v164-header-inner"><div class="v164-brand-area"><a class="v164-brand" href="/index.html" aria-label="CAUMERT 首页"><img src="/assets/caumert-logo-original.svg" alt="CAUMERT" width="236" height="42"><span>INDUSTRIAL TRANSMISSION SOLUTIONS</span></a><button class="v164-mobile-toggle" type="button" aria-label="打开导航" aria-expanded="false"><i></i><i></i><i></i></button></div><nav class="v164-nav" aria-label="主导航">
  <div class="v164-nav-group" data-menu="products"><button class="v164-nav-trigger" aria-expanded="false">产品中心 <span>⌄</span></button><div class="v164-menu-panel v164-products-panel"><div class="v164-menu-columns">${p}<section class="v164-menu-column v164-menu-tools"><div class="v164-menu-heading">快速入口<small>DIRECT ACCESS</small></div><a class="v164-tool-link" href="/products/catalog.html"><b>全部型号检索</b><small>型号 / 长度 / 系列 / 尺寸档位</small></a><a class="v164-tool-link" href="/applications/index.html"><b>按设备查找传动带</b><small>机器品牌 / 设备型号 / 应用场景</small></a><a class="v164-tool-link" href="/references/"><b>OE 与品牌交叉编号</b><small>设备原配号 / 目录替换号</small></a><div class="v164-featured-series"><span>常用系列</span><a href="/products/narrow/spz/index.html">SPZ</a><a href="/products/narrow/spa/index.html">SPA</a><a href="/products/narrow/spb/index.html">SPB</a><a href="/products/narrow/spc/index.html">SPC</a><a href="/products/curvilinear/htd-5m/index.html">HTD 5M</a></div></section></div></div></div>
  <div class="v164-nav-group" data-menu="applications"><button class="v164-nav-trigger" aria-expanded="false">行业应用 <span>⌄</span></button><div class="v164-menu-panel v164-app-panel"><div class="v164-menu-heading">按设备与行业查找<small>APPLICATIONS</small></div><div class="v164-app-grid">${apps.map(a=>`<a href="${esc(a.url)}"><span>${esc(a.name)}</span><small>设备条件 / 驱动位置 / 原厂编号</small></a>`).join('')}</div></div></div>
  <a class="v164-nav-link" href="/products/catalog.html">型号检索</a><a class="v164-nav-link" href="/references/">OE 交叉库</a>
- <div class="v164-nav-group" data-menu="support"><button class="v164-nav-trigger" aria-expanded="false">技术支持 <span>⌄</span></button><div class="v164-menu-panel v164-support-panel"><a href="/technical/standards/index.html"><b>标准与尺寸测量</b><small>截面定义 / 长度基准 / 国家标准对照</small></a><a href="/technical/materials/index.html"><b>材料与产品构造</b><small>橡胶基材 / 线绳 / 包布 / 齿面结构</small></a><a href="/index.html#measurement"><b>长度测量与标识</b><small>Li / Ld / La / Lp / Lw 的识别</small></a><a href="/index.html#vectors"><b>截面与齿形参考</b><small>V 带截面 / 同步带节距与齿形</small></a><a href="/index.html#selection"><b>产品选型指南</b><small>带轮槽型 / 长度基准 / 设备条件</small></a><a href="/index.html#customization"><b>OEM / 定制生产</b><small>样品 / 图纸 / 贴牌支持</small></a></div></div>
+ <div class="v164-nav-group" data-menu="support"><button class="v164-nav-trigger" aria-expanded="false">技术支持 <span>⌄</span></button><div class="v164-menu-panel v164-support-panel"><a href="/index.html#measurement"><b>长度测量与标识</b><small>Li / Ld / La / Lp / Lw 的识别</small></a><a href="/index.html#vectors"><b>截面与齿形参考</b><small>V 带截面 / 同步带节距与齿形</small></a><a href="/index.html#selection"><b>产品选型指南</b><small>带轮槽型 / 长度基准 / 设备条件</small></a><a href="/index.html#customization"><b>OEM / 定制生产</b><small>样品 / 图纸 / 贴牌支持</small></a></div></div>
  <a class="v164-nav-link" href="/index.html#about">关于 CAUMERT</a>
  </nav><div class="v164-header-actions"><form class="v164-search" role="search" data-v164-global-search><label class="v164-sr-only" for="v164-global-q">搜索产品型号、尺寸、系列或 OE 编号</label><span class="v164-search-icon">⌕</span><input id="v164-global-q" name="q" type="search" autocomplete="off" placeholder="型号 / 尺寸 / OE 编号" aria-label="搜索型号、尺寸或 OE 编号"><button type="submit">检索</button><div class="v164-suggestions" hidden></div></form><a class="v164-contact-btn" href="/index.html#contact">询价联系 <span>↗</span></a></div></div></header>`;
 }
@@ -107,10 +107,27 @@ function addFooterNetwork(){
  if($('.v164-footer-network'))return;
  let footer=$('body > footer, footer.site-footer');
  if(!footer){footer=document.createElement('footer');footer.className='site-footer';document.body.appendChild(footer);}
- const links=[['产品中心','/products/catalog.html'],['普通 V 带 / A、B、C','/products/classical/index.html'],['窄 V 带 / SPZ、SPA、SPB','/products/narrow/index.html'],['同步带系列','/products/curvilinear/index.html'],['设备应用','/applications/index.html'],['OE / 替换编号库','/references/'],['标准与尺寸测量','/technical/standards/index.html'],['材料与产品构造','/technical/materials/index.html'],['OEM 定制与服务','/index.html#customization'],['联系 CAUMERT','/index.html#contact']];
+ const links=[['产品中心','/products/catalog.html'],['普通 V 带 / A、B、C','/products/classical/index.html'],['窄 V 带 / SPZ、SPA、SPB','/products/narrow/index.html'],['同步带系列','/products/curvilinear/index.html'],['设备应用','/applications/index.html'],['OE / 替换编号库','/references/'],['OEM 定制与服务','/index.html#customization'],['联系 CAUMERT','/index.html#contact']];
  footer.insertAdjacentHTML('afterbegin',`<div class="v164-footer-network"><div><span>CAUMERT · EXPLORE</span><b>从产品、型号到设备应用，快速进入相关资料。</b></div><nav>${links.map(x=>`<a href="${x[1]}">${x[0]} ↗</a>`).join('')}</nav></div>`);
 }
+
+function ensurePhotoRefinementAssets(){
+ if(window.__caumertPhotoAssetsStarted)return;
+ window.__caumertPhotoAssetsStarted=true;
+ const addCss=(name,marker)=>{if(!document.querySelector(`link[${marker}]`)){const l=document.createElement('link');l.rel='stylesheet';l.href='/assets/'+name;l.setAttribute(marker,'1');document.head.appendChild(l);}};
+ addCss('v203-photo-refinement.css','data-v203-photo-refinement');
+ addCss('v214-photo-led.css','data-v214-photo-led');
+ const loadV214=()=>{
+  if(document.querySelector('script[data-v214-photo-led]'))return;
+  const v=document.createElement('script');v.src='/assets/v214-photo-led.js';v.async=false;v.setAttribute('data-v214-photo-led','1');document.head.appendChild(v);
+ };
+ const v203=document.createElement('script');v203.src='/assets/v203-photo-refinement.js';v203.async=false;v203.setAttribute('data-v203-photo-refinement','1');
+ v203.addEventListener('load',loadV214,{once:true});v203.addEventListener('error',loadV214,{once:true});
+ document.head.appendChild(v203);
+}
+
 function init(){
+ ensurePhotoRefinementAssets();
  const oldHeader=$('body > header, body > .site-header');
  if(!document.querySelector('.v164-header')){const html=menuMarkup();if(oldHeader)oldHeader.outerHTML=html;else document.body.insertAdjacentHTML('afterbegin',html);}
  wireGlobalSearch();wireMenus();addHomeDiscovery();addPathways();addFooterNetwork();

@@ -1,0 +1,642 @@
+[
+  {
+    "code": "PH",
+    "title": "PH 多楔带截面规格参考",
+    "family": "多楔带",
+    "series": "PH",
+    "url": "/products/ribbed/ph/",
+    "search": "PH PH 多楔带截面规格参考 多楔带 PH rib_pitch 1.60 mm thickness 2.90 mm min_pulley_diameter 13 mm rib_count_range 2–280 length_range 280–5100 mm length_basis Le",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "PH",
+    "source_ref": "ISO 9982:2021; PIX-X'ceed / public catalogue; turn832843search1; turn832843search54",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "rib_pitch": "1.60 mm",
+      "thickness": "2.90 mm",
+      "min_pulley_diameter": "13 mm",
+      "rib_count_range": "2–280",
+      "length_range": "280–5100 mm",
+      "length_basis": "Le"
+    }
+  },
+  {
+    "code": "PJ",
+    "title": "PJ 多楔带截面规格参考",
+    "family": "多楔带",
+    "series": "PJ",
+    "url": "/products/ribbed/pj/",
+    "search": "PJ PJ 多楔带截面规格参考 多楔带 PJ rib_pitch 2.34 mm thickness 3.80 mm min_pulley_diameter 20 mm rib_count_range 2–235 length_range 280–5100 mm length_basis Le",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "PJ",
+    "source_ref": "ISO 9982:2021; PIX-X'ceed / public catalogue; turn832843search1; turn832843search54",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "rib_pitch": "2.34 mm",
+      "thickness": "3.80 mm",
+      "min_pulley_diameter": "20 mm",
+      "rib_count_range": "2–235",
+      "length_range": "280–5100 mm",
+      "length_basis": "Le"
+    }
+  },
+  {
+    "code": "PK",
+    "title": "PK 多楔带截面规格参考",
+    "family": "多楔带",
+    "series": "PK",
+    "url": "/products/ribbed/pk/",
+    "search": "PK PK 多楔带截面规格参考 多楔带 PK rib_pitch 3.56 mm thickness 4.50 mm min_pulley_diameter 45 mm rib_count_range 2–150 length_range 280–5100 mm length_basis Le",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "PK",
+    "source_ref": "ISO 9982:2021; PIX-X'ceed / public catalogue; turn832843search1; turn832843search54",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "rib_pitch": "3.56 mm",
+      "thickness": "4.50 mm",
+      "min_pulley_diameter": "45 mm",
+      "rib_count_range": "2–150",
+      "length_range": "280–5100 mm",
+      "length_basis": "Le"
+    }
+  },
+  {
+    "code": "PL",
+    "title": "PL 多楔带截面规格参考",
+    "family": "多楔带",
+    "series": "PL",
+    "url": "/products/ribbed/pl/",
+    "search": "PL PL 多楔带截面规格参考 多楔带 PL rib_pitch 4.70 mm thickness 7.60 mm min_pulley_diameter 75 mm rib_count_range 2–110 length_range 500–5100 mm; extended lengths to 10000 mm in cited catalogue length_basis Le",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "PL",
+    "source_ref": "ISO 9982:2021; PIX-X'ceed / public catalogue; turn832843search1; turn832843search54",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "rib_pitch": "4.70 mm",
+      "thickness": "7.60 mm",
+      "min_pulley_diameter": "75 mm",
+      "rib_count_range": "2–110",
+      "length_range": "500–5100 mm; extended lengths to 10000 mm in cited catalogue",
+      "length_basis": "Le"
+    }
+  },
+  {
+    "code": "PM",
+    "title": "PM 多楔带截面规格参考",
+    "family": "多楔带",
+    "series": "PM",
+    "url": "/products/ribbed/pm/",
+    "search": "PM PM 多楔带截面规格参考 多楔带 PM rib_pitch 9.40 mm thickness 13.30 mm min_pulley_diameter 180 mm rib_count_range 2–52 length_range 950–5100 mm; extended lengths to 10000 mm in cited catalogue length_basis Le",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "PM",
+    "source_ref": "ISO 9982:2021; PIX-X'ceed / public catalogue; turn832843search1; turn832843search54",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "rib_pitch": "9.40 mm",
+      "thickness": "13.30 mm",
+      "min_pulley_diameter": "180 mm",
+      "rib_count_range": "2–52",
+      "length_range": "950–5100 mm; extended lengths to 10000 mm in cited catalogue",
+      "length_basis": "Le"
+    }
+  },
+  {
+    "code": "T2.5",
+    "title": "T2.5 同步带节距与齿形规格参考",
+    "family": "公制梯形齿同步带",
+    "series": "T2.5",
+    "url": "/products/timing/t2-5/",
+    "search": "T2.5 T2.5 同步带节距与齿形规格参考 公制梯形齿同步带 T2.5 pitch 2.5 mm tooth_profile 梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "T2.5",
+    "source_ref": "Gates Mectrol T pitch family; turn832843search56",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "2.5 mm",
+      "tooth_profile": "梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "T5",
+    "title": "T5 同步带节距与齿形规格参考",
+    "family": "公制梯形齿同步带",
+    "series": "T5",
+    "url": "/products/timing/t5/",
+    "search": "T5 T5 同步带节距与齿形规格参考 公制梯形齿同步带 T5 pitch 5 mm tooth_profile 梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "T5",
+    "source_ref": "Gates Mectrol T pitch family; turn832843search56",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "5 mm",
+      "tooth_profile": "梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "T10",
+    "title": "T10 同步带节距与齿形规格参考",
+    "family": "公制梯形齿同步带",
+    "series": "T10",
+    "url": "/products/timing/t10/",
+    "search": "T10 T10 同步带节距与齿形规格参考 公制梯形齿同步带 T10 pitch 10 mm tooth_profile 梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "T10",
+    "source_ref": "Gates Mectrol T pitch family; turn832843search56",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "10 mm",
+      "tooth_profile": "梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "T20",
+    "title": "T20 同步带节距与齿形规格参考",
+    "family": "公制梯形齿同步带",
+    "series": "T20",
+    "url": "/products/timing/t20/",
+    "search": "T20 T20 同步带节距与齿形规格参考 公制梯形齿同步带 T20 pitch 20 mm tooth_profile 梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "T20",
+    "source_ref": "Gates Mectrol T pitch family; turn832843search56",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "20 mm",
+      "tooth_profile": "梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "AT5",
+    "title": "AT5 同步带节距与齿形规格参考",
+    "family": "公制梯形齿同步带",
+    "series": "AT5",
+    "url": "/products/timing/at5/",
+    "search": "AT5 AT5 同步带节距与齿形规格参考 公制梯形齿同步带 AT5 pitch 5 mm tooth_profile 加强型梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "AT5",
+    "source_ref": "Gates Mectrol AT pitch family; turn832843search56",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "5 mm",
+      "tooth_profile": "加强型梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "AT10",
+    "title": "AT10 同步带节距与齿形规格参考",
+    "family": "公制梯形齿同步带",
+    "series": "AT10",
+    "url": "/products/timing/at10/",
+    "search": "AT10 AT10 同步带节距与齿形规格参考 公制梯形齿同步带 AT10 pitch 10 mm tooth_profile 加强型梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "AT10",
+    "source_ref": "Gates Mectrol AT pitch family; turn832843search56",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "10 mm",
+      "tooth_profile": "加强型梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "AT20",
+    "title": "AT20 同步带节距与齿形规格参考",
+    "family": "公制梯形齿同步带",
+    "series": "AT20",
+    "url": "/products/timing/at20/",
+    "search": "AT20 AT20 同步带节距与齿形规格参考 公制梯形齿同步带 AT20 pitch 20 mm tooth_profile 加强型梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "AT20",
+    "source_ref": "Gates Mectrol AT pitch family; turn832843search56",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "20 mm",
+      "tooth_profile": "加强型梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "XL",
+    "title": "XL 同步带节距与齿形规格参考",
+    "family": "英制梯形齿同步带",
+    "series": "XL",
+    "url": "/products/timing/xl/",
+    "search": "XL XL 同步带节距与齿形规格参考 英制梯形齿同步带 XL pitch 5.08 mm / 0.200 in tooth_profile 英制梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认 reference_dimensions Gates published web gauge/tooth height are source-specific; do not use as universal cross-brand dimensions",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "XL",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search52; turn832843search53",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "5.08 mm / 0.200 in",
+      "tooth_profile": "英制梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认",
+      "reference_dimensions": "Gates published web gauge/tooth height are source-specific; do not use as universal cross-brand dimensions"
+    }
+  },
+  {
+    "code": "L",
+    "title": "L 同步带节距与齿形规格参考",
+    "family": "英制梯形齿同步带",
+    "series": "L",
+    "url": "/products/timing/l/",
+    "search": "L L 同步带节距与齿形规格参考 英制梯形齿同步带 L pitch 9.525 mm / 0.375 in tooth_profile 英制梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认 reference_dimensions Gates published web gauge/tooth height are source-specific; do not use as universal cross-brand dimensions",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "L",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search52; turn832843search53",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "9.525 mm / 0.375 in",
+      "tooth_profile": "英制梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认",
+      "reference_dimensions": "Gates published web gauge/tooth height are source-specific; do not use as universal cross-brand dimensions"
+    }
+  },
+  {
+    "code": "H",
+    "title": "H 同步带节距与齿形规格参考",
+    "family": "英制梯形齿同步带",
+    "series": "H",
+    "url": "/products/timing/h/",
+    "search": "H H 同步带节距与齿形规格参考 英制梯形齿同步带 H pitch 12.70 mm / 0.500 in tooth_profile 英制梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认 reference_dimensions Gates published web gauge/tooth height are source-specific; do not use as universal cross-brand dimensions",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "H",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search52; turn832843search53",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "12.70 mm / 0.500 in",
+      "tooth_profile": "英制梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认",
+      "reference_dimensions": "Gates published web gauge/tooth height are source-specific; do not use as universal cross-brand dimensions"
+    }
+  },
+  {
+    "code": "XH",
+    "title": "XH 同步带节距与齿形规格参考",
+    "family": "英制梯形齿同步带",
+    "series": "XH",
+    "url": "/products/timing/xh/",
+    "search": "XH XH 同步带节距与齿形规格参考 英制梯形齿同步带 XH pitch 22.225 mm / 0.875 in tooth_profile 英制梯形齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "XH",
+    "source_ref": "Gates Mectrol; turn832843search56",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "22.225 mm / 0.875 in",
+      "tooth_profile": "英制梯形齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "3M",
+    "title": "3M 同步带节距与齿形规格参考",
+    "family": "曲线齿同步带",
+    "series": "3M",
+    "url": "/products/timing/3m/",
+    "search": "3M 3M 同步带节距与齿形规格参考 曲线齿同步带 3M pitch 3 mm tooth_profile HTD 圆弧齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "3M",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search51",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "3 mm",
+      "tooth_profile": "HTD 圆弧齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "5M",
+    "title": "5M 同步带节距与齿形规格参考",
+    "family": "曲线齿同步带",
+    "series": "5M",
+    "url": "/products/timing/5m/",
+    "search": "5M 5M 同步带节距与齿形规格参考 曲线齿同步带 5M pitch 5 mm tooth_profile HTD 圆弧齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "5M",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search51",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "5 mm",
+      "tooth_profile": "HTD 圆弧齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "8M",
+    "title": "8M 同步带节距与齿形规格参考",
+    "family": "曲线齿同步带",
+    "series": "8M",
+    "url": "/products/timing/8m/",
+    "search": "8M 8M 同步带节距与齿形规格参考 曲线齿同步带 8M pitch 8 mm tooth_profile HTD 圆弧齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "8M",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search51",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "8 mm",
+      "tooth_profile": "HTD 圆弧齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "14M",
+    "title": "14M 同步带节距与齿形规格参考",
+    "family": "曲线齿同步带",
+    "series": "14M",
+    "url": "/products/timing/14m/",
+    "search": "14M 14M 同步带节距与齿形规格参考 曲线齿同步带 14M pitch 14 mm tooth_profile HTD 圆弧齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "14M",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search51",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "14 mm",
+      "tooth_profile": "HTD 圆弧齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "2MR",
+    "title": "2MR 同步带节距与齿形规格参考",
+    "family": "曲线齿同步带",
+    "series": "2MR",
+    "url": "/products/timing/2mr/",
+    "search": "2MR 2MR 同步带节距与齿形规格参考 曲线齿同步带 2MR pitch 2 mm tooth_profile GT/微型圆弧齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "2MR",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search51",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "2 mm",
+      "tooth_profile": "GT/微型圆弧齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "3MR",
+    "title": "3MR 同步带节距与齿形规格参考",
+    "family": "曲线齿同步带",
+    "series": "3MR",
+    "url": "/products/timing/3mr/",
+    "search": "3MR 3MR 同步带节距与齿形规格参考 曲线齿同步带 3MR pitch 3 mm tooth_profile GT/微型圆弧齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "3MR",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search51",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "3 mm",
+      "tooth_profile": "GT/微型圆弧齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "5MR",
+    "title": "5MR 同步带节距与齿形规格参考",
+    "family": "曲线齿同步带",
+    "series": "5MR",
+    "url": "/products/timing/5mr/",
+    "search": "5MR 5MR 同步带节距与齿形规格参考 曲线齿同步带 5MR pitch 5 mm tooth_profile GT/微型圆弧齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "5MR",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search51",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "5 mm",
+      "tooth_profile": "GT/微型圆弧齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "8MR",
+    "title": "8MR 同步带节距与齿形规格参考",
+    "family": "曲线齿同步带",
+    "series": "8MR",
+    "url": "/products/timing/8mr/",
+    "search": "8MR 8MR 同步带节距与齿形规格参考 曲线齿同步带 8MR pitch 8 mm tooth_profile GT/微型圆弧齿 tooth_count 按实际带长与节距确认；不可由系列名推断 pitch_length 齿数 × 节距；需按具体型号确认 belt_width 按具体型号/制造商目录确认",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "8MR",
+    "source_ref": "Gates Industrial Power Transmission; turn832843search51",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "pitch": "8 mm",
+      "tooth_profile": "GT/微型圆弧齿",
+      "tooth_count": "按实际带长与节距确认；不可由系列名推断",
+      "pitch_length": "齿数 × 节距；需按具体型号确认",
+      "belt_width": "按具体型号/制造商目录确认"
+    }
+  },
+  {
+    "code": "HTD",
+    "title": "HTD 汽车正时带齿形/系列入口",
+    "family": "汽车正时带",
+    "series": "HTD",
+    "url": "/products/auto-timing/htd/",
+    "search": "HTD HTD 汽车正时带齿形/系列入口 汽车正时带 HTD tooth_profile 圆弧齿 pitch 按 3M/5M/8M/14M 等具体节距区分 tooth_count 必须按具体 OE/型号记录 engine_fitment 按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "HTD",
+    "source_ref": "Gates Mectrol timing profile comparison; turn832843search56; vehicle fitment must be OE-catalog verified",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "tooth_profile": "圆弧齿",
+      "pitch": "按 3M/5M/8M/14M 等具体节距区分",
+      "tooth_count": "必须按具体 OE/型号记录",
+      "engine_fitment": "按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断"
+    }
+  },
+  {
+    "code": "GT",
+    "title": "GT 汽车正时带齿形/系列入口",
+    "family": "汽车正时带",
+    "series": "GT",
+    "url": "/products/auto-timing/gt/",
+    "search": "GT GT 汽车正时带齿形/系列入口 汽车正时带 GT tooth_profile 优化曲线齿 pitch 按 GT/GT2/GT3 版本和具体节距区分 tooth_count 必须按具体 OE/型号记录 engine_fitment 按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "GT",
+    "source_ref": "Gates Mectrol timing profile comparison; turn832843search56; vehicle fitment must be OE-catalog verified",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "tooth_profile": "优化曲线齿",
+      "pitch": "按 GT/GT2/GT3 版本和具体节距区分",
+      "tooth_count": "必须按具体 OE/型号记录",
+      "engine_fitment": "按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断"
+    }
+  },
+  {
+    "code": "AT",
+    "title": "AT 汽车正时带齿形/系列入口",
+    "family": "汽车正时带",
+    "series": "AT",
+    "url": "/products/auto-timing/at/",
+    "search": "AT AT 汽车正时带齿形/系列入口 汽车正时带 AT tooth_profile 加强型梯形齿 pitch 常见 AT5/AT10/AT20 tooth_count 必须按具体 OE/型号记录 engine_fitment 按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "AT",
+    "source_ref": "Gates Mectrol timing profile comparison; turn832843search56; vehicle fitment must be OE-catalog verified",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "tooth_profile": "加强型梯形齿",
+      "pitch": "常见 AT5/AT10/AT20",
+      "tooth_count": "必须按具体 OE/型号记录",
+      "engine_fitment": "按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断"
+    }
+  },
+  {
+    "code": "T",
+    "title": "T 汽车正时带齿形/系列入口",
+    "family": "汽车正时带",
+    "series": "T",
+    "url": "/products/auto-timing/t/",
+    "search": "T T 汽车正时带齿形/系列入口 汽车正时带 T tooth_profile 公制梯形齿 pitch 常见 T2.5/T5/T10/T20 tooth_count 必须按具体 OE/型号记录 engine_fitment 按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "T",
+    "source_ref": "Gates Mectrol timing profile comparison; turn832843search56; vehicle fitment must be OE-catalog verified",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "tooth_profile": "公制梯形齿",
+      "pitch": "常见 T2.5/T5/T10/T20",
+      "tooth_count": "必须按具体 OE/型号记录",
+      "engine_fitment": "按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断"
+    }
+  },
+  {
+    "code": "STD",
+    "title": "STD 汽车正时带齿形/系列入口",
+    "family": "汽车正时带",
+    "series": "STD",
+    "url": "/products/auto-timing/std/",
+    "search": "STD STD 汽车正时带齿形/系列入口 汽车正时带 STD tooth_profile 圆弧齿 pitch 按 STD5/STD8 等具体节距区分 tooth_count 必须按具体 OE/型号记录 engine_fitment 按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "STD",
+    "source_ref": "Gates Mectrol timing profile comparison; turn832843search56; vehicle fitment must be OE-catalog verified",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "tooth_profile": "圆弧齿",
+      "pitch": "按 STD5/STD8 等具体节距区分",
+      "tooth_count": "必须按具体 OE/型号记录",
+      "engine_fitment": "按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断"
+    }
+  },
+  {
+    "code": "RPP",
+    "title": "RPP 汽车正时带齿形/系列入口",
+    "family": "汽车正时带",
+    "series": "RPP",
+    "url": "/products/auto-timing/rpp/",
+    "search": "RPP RPP 汽车正时带齿形/系列入口 汽车正时带 RPP tooth_profile 曲线齿 pitch 按具体 RPP 节距与齿形版本区分 tooth_count 必须按具体 OE/型号记录 engine_fitment 按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "RPP",
+    "source_ref": "Gates Mectrol timing profile comparison; turn832843search56; vehicle fitment must be OE-catalog verified",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "tooth_profile": "曲线齿",
+      "pitch": "按具体 RPP 节距与齿形版本区分",
+      "tooth_count": "必须按具体 OE/型号记录",
+      "engine_fitment": "按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断"
+    }
+  },
+  {
+    "code": "CTD",
+    "title": "CTD 汽车正时带齿形/系列入口",
+    "family": "汽车正时带",
+    "series": "CTD",
+    "url": "/products/auto-timing/ctd/",
+    "search": "CTD CTD 汽车正时带齿形/系列入口 汽车正时带 CTD tooth_profile 曲线齿 pitch 按具体系列节距与版本区分 tooth_count 必须按具体 OE/型号记录 engine_fitment 按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "CTD",
+    "source_ref": "Gates Mectrol timing profile comparison; turn832843search56; vehicle fitment must be OE-catalog verified",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "tooth_profile": "曲线齿",
+      "pitch": "按具体系列节距与版本区分",
+      "tooth_count": "必须按具体 OE/型号记录",
+      "engine_fitment": "按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断"
+    }
+  },
+  {
+    "code": "OEM",
+    "title": "OEM 汽车正时带齿形/系列入口",
+    "family": "汽车正时带",
+    "series": "OEM",
+    "url": "/products/auto-timing/oem/",
+    "search": "OEM OEM 汽车正时带齿形/系列入口 汽车正时带 OEM tooth_profile 车型专用齿形/结构 pitch 按 VIN、发动机代码、OE 号核验 tooth_count 必须按具体 OE/型号记录 engine_fitment 按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断",
+    "indexable": false,
+    "page_type": "profile-reference",
+    "display_series": "OEM",
+    "source_ref": "Gates Mectrol timing profile comparison; turn832843search56; vehicle fitment must be OE-catalog verified",
+    "data_status": "第三方标准/目录参考；非 CAUMERT 供货确认",
+    "fields": {
+      "tooth_profile": "车型专用齿形/结构",
+      "pitch": "按 VIN、发动机代码、OE 号核验",
+      "tooth_count": "必须按具体 OE/型号记录",
+      "engine_fitment": "按 VIN + 发动机代码 + 年款 + OE 号核验，不由工业节距推断"
+    }
+  }
+]

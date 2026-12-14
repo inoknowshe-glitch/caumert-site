@@ -1,0 +1,15 @@
+﻿检查项目,状态,说明
+Manifest URL uniqueness,PASS,31386 unique out of 31386
+Manifest pages exist,PASS,0 missing
+Global CSS on every HTML,PASS,0 pages missing
+Final launch JS on every HTML,PASS,0 missing references
+Logo file hash,PASS,12c509daf386f64621b553fcfafd598624556aee37cc072afd663fc5895582ff
+Duplicate logo references,PASS,[]
+JavaScript syntax,PASS,16 files checked; 0 errors
+PHP syntax,PASS,"[{'file': 'contact/send.php', 'ok': True, 'output': 'No syntax errors detected in /mnt/data/caumert_v216_work/CAUMERT_V16.4_品牌主题与全站互联升级网站/contact/send.php'}]"
+Core internal links,PASS,204 checked; 0 broken
+Canonical/H1 sample,PASS,12 representative pages
+Six email routes,PASS,"{'sales@caumert.com': {'js': True, 'php': True}, 'info@caumert.com': {'js': True, 'php': True}, 'stanley@caumert.com': {'js': True, 'php': True}, 'support@caumert.com': {'js': True, 'php': True}, 'export@caumert.com': {'js': True, 'php': True}, 'quote@caumert.com': {'js': True, 'php': True}}"
+WhatsApp target,PASS,+86 151 3893 1880
+Browser visual/touch E2E,NOT RUN,Local Chromium navigation blocked; verify on production domain before public promotion
+Real mail delivery,NOT RUN,Requires production PHP mail transport and inbox test

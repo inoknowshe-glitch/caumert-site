@@ -1,0 +1,41 @@
+{
+  "version": "V18.3",
+  "base_package": "CAUMERT V18.2 full package (extracted and patched in place)",
+  "base_archive_bytes": 189922258,
+  "product_manifest_records": 29659,
+  "product_detail_pages_with_v182_css": 29659,
+  "product_detail_pages_with_v182_js": 29659,
+  "product_detail_pages_missing_v182_assets": 0,
+  "node_syntax_check": {
+    "status": "passed",
+    "stderr": ""
+  },
+  "series_image_mapping": {
+    "classical": "A/B/C/D/E and classical wrapped profiles",
+    "narrow": "SPZ/SPA/SPB/SPC and 3V/5V/8V (US wedge family shown as visual reference; not dimension drawing)",
+    "rawedge": "XPA/XPB/XPC/XPZ and cogged raw-edge families",
+    "banded": "banded V-belts",
+    "timing": "synchronous belts",
+    "ribbed": "PK/PJ/PL/PM multi-rib belts"
+  },
+  "image_scene_assets": {
+    "v183-manufacturing-scene.webp": {
+      "source": "AI-generated visual reference, converted from generated 1672x941 PNG",
+      "bytes": 215774,
+      "not_factory_evidence": true
+    },
+    "v183-quality-inspection.webp": {
+      "source": "AI-generated visual reference, converted from generated 1672x941 PNG",
+      "bytes": 170700,
+      "not_factory_evidence": true
+    },
+    "application_scene": {
+      "source": "Existing Pexels URL inherited from V16.4 application scene reference",
+      "requires_live_load_check": true
+    }
+  },
+  "logo_sha256": "12c509daf386f64621b553fcfafd598624556aee37cc072afd663fc5895582ff",
+  "logo_unchanged_from_V16_4": true,
+  "browser_runtime_test": "Not run in live Chromium for V18.3 patch; V16.4 prior smoke tests are inherited but do not validate new V18.3 dynamic injection or remote image loading.",
+  "production_status": "Do not deploy until staging browser checks, remote image loading, links, forms, and real CAUMERT photo provenance are confirmed."
+}

@@ -1,0 +1,631 @@
+{
+  "title": "CAUMERT belt technical profile reference database",
+  "version": "V20.2",
+  "notice": "标准截面/齿形参数为行业参考值；制造商公差、长度体系及具体产品结构可能不同。选型需核对带轮、长度基准、设备工况和订单技术要求。",
+  "profiles": [
+    {
+      "category": "农业 V 带",
+      "series": "HA",
+      "profile": "农业经典截面",
+      "top_width_mm": 12,
+      "datum_width_mm": 11,
+      "height_mm": 9.9,
+      "groove_pitch_mm": 15.88,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业 V 带",
+      "series": "HB",
+      "profile": "农业经典截面",
+      "top_width_mm": 17,
+      "datum_width_mm": 14,
+      "height_mm": 13.0,
+      "groove_pitch_mm": 19.05,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业 V 带",
+      "series": "HC",
+      "profile": "农业经典截面",
+      "top_width_mm": 22,
+      "datum_width_mm": 19,
+      "height_mm": 16.2,
+      "groove_pitch_mm": 24.4,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业 V 带",
+      "series": "HD",
+      "profile": "农业经典截面",
+      "top_width_mm": 32,
+      "datum_width_mm": 27,
+      "height_mm": 22.4,
+      "groove_pitch_mm": 36.53,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业窄 V 带",
+      "series": "SPZ",
+      "profile": "窄楔截面",
+      "top_width_mm": 10,
+      "datum_width_mm": 8.5,
+      "height_mm": 10.5,
+      "groove_pitch_mm": 12.0,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业窄 V 带",
+      "series": "SPA",
+      "profile": "窄楔截面",
+      "top_width_mm": 13,
+      "datum_width_mm": 11,
+      "height_mm": 12.5,
+      "groove_pitch_mm": 15.0,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业窄 V 带",
+      "series": "SPB",
+      "profile": "窄楔截面",
+      "top_width_mm": 17,
+      "datum_width_mm": 14,
+      "height_mm": 15.6,
+      "groove_pitch_mm": 19.0,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业窄 V 带",
+      "series": "SPC",
+      "profile": "窄楔截面",
+      "top_width_mm": 22,
+      "datum_width_mm": 19,
+      "height_mm": 22.6,
+      "groove_pitch_mm": 25.5,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业窄 V 带",
+      "series": "3V/9N",
+      "profile": "英制窄 V 截面",
+      "top_width_mm": 9,
+      "height_mm": 10.0,
+      "groove_pitch_mm": 10.3,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业窄 V 带",
+      "series": "5V/15N",
+      "profile": "英制窄 V 截面",
+      "top_width_mm": 15,
+      "height_mm": 16.0,
+      "groove_pitch_mm": 17.5,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业窄 V 带",
+      "series": "8V/25N",
+      "profile": "英制窄 V 截面",
+      "top_width_mm": 25,
+      "height_mm": 25.5,
+      "groove_pitch_mm": 28.6,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业六角带",
+      "series": "HAA",
+      "profile": "六角/双面 V 截面",
+      "top_width_mm": 13,
+      "datum_width_mm": 11,
+      "height_mm": 10,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业六角带",
+      "series": "HBB",
+      "profile": "六角/双面 V 截面",
+      "top_width_mm": 17,
+      "datum_width_mm": 14,
+      "height_mm": 13,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业六角带",
+      "series": "HCC",
+      "profile": "六角/双面 V 截面",
+      "top_width_mm": 22,
+      "datum_width_mm": 19,
+      "height_mm": 17,
+      "source": "ISO 24035:2014",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业变速 V 带",
+      "series": "HI",
+      "profile": "变速带截面",
+      "top_width_mm": 25.4,
+      "height_mm": 12.7,
+      "source": "ISO 24035:2014",
+      "note": "角度及结构依具体应用核验",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业变速 V 带",
+      "series": "HJ",
+      "profile": "变速带截面",
+      "top_width_mm": 31.8,
+      "height_mm": 15.1,
+      "source": "ISO 24035:2014",
+      "note": "角度及结构依具体应用核验",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业变速 V 带",
+      "series": "HK",
+      "profile": "变速带截面",
+      "top_width_mm": 38.1,
+      "height_mm": 17.5,
+      "source": "ISO 24035:2014",
+      "note": "角度及结构依具体应用核验",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业变速 V 带",
+      "series": "HL",
+      "profile": "变速带截面",
+      "top_width_mm": 44.5,
+      "height_mm": 19.8,
+      "source": "ISO 24035:2014",
+      "note": "角度及结构依具体应用核验",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业变速 V 带",
+      "series": "HM",
+      "profile": "变速带截面",
+      "top_width_mm": 50.8,
+      "height_mm": 22.2,
+      "source": "ISO 24035:2014",
+      "note": "角度及结构依具体应用核验",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业变速 V 带",
+      "series": "HN",
+      "profile": "变速带截面",
+      "top_width_mm": 57.2,
+      "height_mm": 23.9,
+      "source": "ISO 24035:2014",
+      "note": "角度及结构依具体应用核验",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业变速 V 带",
+      "series": "HO",
+      "profile": "变速带截面",
+      "top_width_mm": 63.5,
+      "height_mm": 25.4,
+      "source": "ISO 24035:2014",
+      "note": "角度及结构依具体应用核验",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "农业变速 V 带",
+      "series": "HQ",
+      "profile": "变速带截面",
+      "top_width_mm": 76.0,
+      "height_mm": null,
+      "source": "ISO 24035:2014",
+      "note": "按设备槽型和具体版本核对；HQ 截面高度未在所引用表格片段中给出",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "T2.5",
+      "pitch_mm": 2.5,
+      "tooth_height_mm": 0.7,
+      "belt_height_mm": 1.3,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "T5",
+      "pitch_mm": 5,
+      "tooth_height_mm": 1.2,
+      "belt_height_mm": 2.2,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "T10",
+      "pitch_mm": 10,
+      "tooth_height_mm": 2.5,
+      "belt_height_mm": 4.5,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "T20",
+      "pitch_mm": 20,
+      "tooth_height_mm": 5.0,
+      "belt_height_mm": 8.0,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "AT5",
+      "pitch_mm": 5,
+      "tooth_height_mm": 1.2,
+      "belt_height_mm": 2.7,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "AT10",
+      "pitch_mm": 10,
+      "tooth_height_mm": 2.5,
+      "belt_height_mm": 4.5,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "AT20",
+      "pitch_mm": 20,
+      "tooth_height_mm": 5.0,
+      "belt_height_mm": 8.0,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "XL",
+      "pitch_mm": 5.08,
+      "tooth_height_mm": 1.27,
+      "belt_height_mm": 2.3,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "L",
+      "pitch_mm": 9.525,
+      "tooth_height_mm": 1.91,
+      "belt_height_mm": 3.6,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "H",
+      "pitch_mm": 12.7,
+      "tooth_height_mm": 2.29,
+      "belt_height_mm": 4.3,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "XH",
+      "pitch_mm": 22.23,
+      "tooth_height_mm": 6.35,
+      "belt_height_mm": 12.0,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "HTD 5M",
+      "pitch_mm": 5,
+      "tooth_height_mm": 2.07,
+      "belt_height_mm": 3.6,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "HTD 8M",
+      "pitch_mm": 8,
+      "tooth_height_mm": 3.38,
+      "belt_height_mm": 5.6,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "HTD 14M",
+      "pitch_mm": 14,
+      "tooth_height_mm": 6.0,
+      "belt_height_mm": 10.0,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "RPP 8M",
+      "pitch_mm": 8,
+      "tooth_height_mm": 3.4,
+      "belt_height_mm": 5.6,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "STD S5M",
+      "pitch_mm": 5,
+      "tooth_height_mm": 1.91,
+      "belt_height_mm": 3.4,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "STD S8M",
+      "pitch_mm": 8,
+      "tooth_height_mm": 3.05,
+      "belt_height_mm": 5.1,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "STD S14M",
+      "pitch_mm": 14,
+      "tooth_height_mm": 5.3,
+      "belt_height_mm": 10.0,
+      "source": "PI BELT technical schedule / APT / KEIPER public catalog",
+      "note": "不同制造商及齿形版本的尺寸可能存在差异，设计选型须匹配带轮齿形",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "MXL",
+      "profile_type": "英制梯形齿",
+      "pitch_mm": 2.032,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "XXH",
+      "profile_type": "英制梯形齿",
+      "pitch_mm": 31.75,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "AT3",
+      "profile_type": "公制改良梯形齿",
+      "pitch_mm": 3.0,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "HTD 3M",
+      "profile_type": "圆弧齿",
+      "pitch_mm": 3.0,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "STD 5M",
+      "profile_type": "圆弧齿",
+      "pitch_mm": 5.0,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "STD 8M",
+      "profile_type": "圆弧齿",
+      "pitch_mm": 8.0,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "RPP 5M",
+      "profile_type": "圆弧齿",
+      "pitch_mm": 5.0,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "RPP 14M",
+      "profile_type": "圆弧齿",
+      "pitch_mm": 14.0,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "S5M",
+      "profile_type": "STS 圆弧齿",
+      "pitch_mm": 5.0,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "S8M",
+      "profile_type": "STS 圆弧齿",
+      "pitch_mm": 8.0,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "同步带",
+      "series": "S14M",
+      "profile_type": "STS 圆弧齿",
+      "pitch_mm": 14.0,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "多楔带",
+      "series": "PH",
+      "profile_type": "多楔截面",
+      "pitch_mm": 1.6,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "多楔带",
+      "series": "PJ",
+      "profile_type": "多楔截面",
+      "pitch_mm": 2.34,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "多楔带",
+      "series": "PK",
+      "profile_type": "多楔截面",
+      "pitch_mm": 3.56,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "多楔带",
+      "series": "PL",
+      "profile_type": "多楔截面",
+      "pitch_mm": 4.7,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "多楔带",
+      "series": "PM",
+      "profile_type": "多楔截面",
+      "pitch_mm": 9.4,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "输送带",
+      "series": "PVC",
+      "profile_type": "PVC 输送带",
+      "pitch_mm": null,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "输送带",
+      "series": "PU",
+      "profile_type": "PU 输送带",
+      "pitch_mm": null,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "输送带",
+      "series": "橡胶织物芯",
+      "profile_type": "橡胶输送带",
+      "pitch_mm": null,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "摩托车/踏板车",
+      "series": "CVT",
+      "profile_type": "连续变速传动带",
+      "pitch_mm": null,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "Powersports",
+      "series": "ATV/UTV",
+      "profile_type": "CVT 传动带",
+      "pitch_mm": null,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "Powersports",
+      "series": "Snowmobile",
+      "profile_type": "雪地车 CVT 带",
+      "pitch_mm": null,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "联组 V 带",
+      "series": "3/SPB",
+      "profile_type": "多根联组结构",
+      "pitch_mm": null,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    },
+    {
+      "category": "双面 V 带",
+      "series": "AA/BB/CC",
+      "profile_type": "双面 V / 六角结构",
+      "pitch_mm": null,
+      "source": "Public manufacturer catalogs / ISO profile families",
+      "note": "系列入口已补；具体宽度、长度、齿数/芯线、层数和结构按制造商目录及设备规格逐项匹配，不推算虚构 SKU",
+      "data_status": "行业标准/第三方品牌目录参考；非 CAUMERT 供货确认"
+    }
+  ]
+}

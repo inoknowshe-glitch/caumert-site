@@ -3,7 +3,7 @@
   "output": "/mnt/data/CAUMERT_V16.1_设备应用SEO内容扩展网站",
   "families": 23,
   "series_pages": 243,
-  "product_detail_pages": 31467,
+  "product_detail_pages": 29659,
   "exact_catalog_pages": 2689,
   "grid_reference_pages": 26970,
   "oem_reference_pages": 632,
@@ -124,12 +124,5 @@
   "all_product_detail_pages_have_drawing": 29659,
   "all_product_detail_pages_have_scene_reference": 29659,
   "homepage_hero": "Two-column industrial hero with 3 Pexels scene references",
-  "homepage_visual_reference_gallery": "3 Pexels photos with photographer credits; former supplier/marketplace images removed",
-  "made_spec_pages": 1808,
-  "made_spec_rows": 1808,
-  "directory_model_rows": 405,
-  "range_rows": 2,
-  "series_dimension_rows": 2215,
-  "series_with_row_dimensions": 233,
-  "series_with_empty_dimension_guidance": 10
+  "homepage_visual_reference_gallery": "3 Pexels photos with photographer credits; former supplier/marketplace images removed"
 }

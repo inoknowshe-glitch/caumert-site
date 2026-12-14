@@ -8,9 +8,14 @@ V16.4
 - Added brand-led warm-gray/deep-teal/silver industrial UI theme.
 - Preserved pre-existing product URLs, canonical and noindex states.
 
-V16.5 Engineering detail upgrade
-- Added reusable engineering data module to all 29,659 individual size pages.
-- Added standards/datum and materials/construction technical library pages.
-- Added responsive engineering cards, schematic cross-sections, measurement notes, direct catalog and inquiry links.
-- Preserved original CAUMERT logo SVG and existing URLs.
-- Kept unverified dimensions, tolerances, materials and OE compatibility explicitly unconfirmed.
+V21.6: User-supplied original CAUMERT SVG enforced across all HTML client pages; interaction polish layer; unified inquiry routing for quote/sales/support/export/management/general; PHP mail endpoint with WhatsApp and mailto fallback.
+
+V21.6: User-supplied original CAUMERT SVG enforced across all HTML client pages; interaction polish layer; unified inquiry routing for quote/sales/support/export/management/general; PHP mail endpoint with WhatsApp and mailto fallback.
+
+V21.6: User-supplied original CAUMERT SVG enforced across all HTML client pages; interaction polish layer; unified inquiry routing for quote/sales/support/export/management/general; PHP mail endpoint with WhatsApp and mailto fallback.
+
+V21.6: User-supplied original CAUMERT SVG enforced across all HTML client pages; interaction polish layer; unified inquiry routing for quote/sales/support/export/management/general; PHP mail endpoint with WhatsApp and mailto fallback.
+
+V21.6: User-supplied original CAUMERT SVG enforced across all HTML client pages; interaction polish layer; unified inquiry routing for quote/sales/support/export/management/general; PHP mail endpoint with WhatsApp and mailto fallback.
+
+V21.6: User-supplied original CAUMERT SVG enforced across all HTML client pages; interaction polish layer; unified inquiry routing for quote/sales/support/export/management/general; PHP mail endpoint with WhatsApp and mailto fallback.

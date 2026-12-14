@@ -1,0 +1,31 @@
+
+/* CAUMERT V18.6 - restrained German industrial technical editorial layer */
+:root{--v186-ink:#172b2a;--v186-teal:#003b3f;--v186-red:#a82020;--v186-paper:#f3f3ef;--v186-line:#d9dfd9}
+html{scroll-behavior:smooth}
+body{color:var(--v186-ink)}
+a,button,input,select,textarea{transition:color .16s ease,border-color .16s ease,background-color .16s ease,box-shadow .16s ease}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--v186-red);outline-offset:3px}
+img{max-width:100%}
+.v186-tech-panel{margin:26px 0;padding:22px 24px;background:#fbfcf9;border:1px solid var(--v186-line);border-radius:8px;box-shadow:0 8px 24px rgba(20,42,38,.045)}
+.v186-tech-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;border-bottom:1px solid var(--v186-line);padding-bottom:12px;margin-bottom:16px}
+.v186-tech-kicker{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#77827b;font-weight:700}
+.v186-tech-title{margin:3px 0 0;font-size:20px;line-height:1.25;color:#1d3835;font-weight:720}
+.v186-tech-note{font-size:11px;color:#7a857e}
+.v186-tech-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.v186-tech-item{min-width:0;padding:11px 12px;background:#fff;border:1px solid #e0e5df;border-radius:5px}
+.v186-tech-item span{display:block;font-size:10px;color:#7c8780;margin-bottom:3px}
+.v186-tech-item b{display:block;font-size:13px;color:#263b36;overflow-wrap:anywhere;font-weight:680}
+.v186-tech-subhead{margin:19px 0 9px;font-size:13px;color:#29443e;font-weight:750}
+.v186-material-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.v186-material{padding:10px 12px;background:#f0f3ef;border-left:2px solid #aebbb1;font-size:11px;color:#56645c}
+.v186-material b{display:block;color:#263c36;font-size:11px;margin-bottom:3px}
+.v186-crossref{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 16px;margin-top:16px;background:#eef2ed;border:1px solid #dce3dc;border-radius:6px}
+.v186-crossref p{margin:0;font-size:12px;color:#59665f}
+.v186-crossref strong{display:block;color:#263d37;margin-bottom:3px}
+.v186-crossref a{white-space:nowrap;font-size:11px;font-weight:700;color:var(--v186-teal);border-bottom:1px solid #9aada2}
+.v186-source{margin-top:12px;font-size:10px;color:#77827b}
+.v186-badge{display:inline-block;padding:3px 7px;border:1px solid #d8dfd8;border-radius:3px;font-size:9px;color:#627067;letter-spacing:.04em}
+@media(max-width:760px){.v186-tech-panel{padding:16px 14px}.v186-tech-grid,.v186-material-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v186-tech-head{display:block}.v186-tech-note{display:block;margin-top:6px}.v186-crossref{display:block}.v186-crossref a{display:inline-block;margin-top:10px}}
+@media(max-width:420px){.v186-tech-grid,.v186-material-grid{grid-template-columns:1fr}.v186-tech-title{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+@media print{.v186-tech-panel{break-inside:avoid;box-shadow:none}.v186-crossref a{display:none}}

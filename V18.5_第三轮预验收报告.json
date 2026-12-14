@@ -1,0 +1,27 @@
+{
+  "version": "V18.5",
+  "base": "V18.4 full-site package",
+  "round": "Third-round pre-browser QA and accessibility cleanup",
+  "browser_test": {
+    "attempted": true,
+    "status": "blocked_by_runtime_policy",
+    "error": "Chromium navigation to local HTTP server returned net::ERR_BLOCKED_BY_ADMINISTRATOR; no claim of successful browser rendering."
+  },
+  "static_tests": {
+    "all_html_pages": 30878,
+    "product_detail_pages": 29659,
+    "detail_pages_with_V18.2_assets": 29659,
+    "all_local_static_html_href_src_targets_resolved": true,
+    "javascript_files_checked": 6,
+    "javascript_syntax_failures": 0
+  },
+  "accessibility_cleanup": {
+    "homepage_unlabelled_selects_fixed": 24,
+    "catalog_unlabelled_selects_fixed": 2,
+    "reference_hub_unlabelled_selects_fixed": 1,
+    "checkboxes_wrapped_in_labels": "confirmed on homepage sample",
+    "image_alt": "sampled pages had no img missing alt"
+  },
+  "logo_sha256": "12c509daf386f64621b553fcfafd598624556aee37cc072afd663fc5895582ff",
+  "production_status": "not approved; real browser, responsive, external media, forms and downloads remain to be tested in staging."
+}

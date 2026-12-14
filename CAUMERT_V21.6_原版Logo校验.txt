@@ -1,0 +1,4 @@
+用户上传 SVG: CAUMERT_parallelogram_white_margin(1).svg
+网站资产: assets/caumert-logo-original.svg
+SHA-256: 12c509daf386f64621b553fcfafd598624556aee37cc072afd663fc5895582ff
+状态: MATCH (文件字节一致)

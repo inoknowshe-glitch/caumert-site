@@ -1,0 +1,17 @@
+{
+  "version": "V21.6",
+  "html_pages": 32741,
+  "manifest_rows": 31386,
+  "unique_manifest_urls": 31386,
+  "missing_manifest_pages": 0,
+  "duplicate_manifest_urls": 0,
+  "text_only_brand_headers_remaining": 0,
+  "html_pages_with_v216_js": 32741,
+  "html_pages_with_v216_css": 32741,
+  "original_logo_sha256": "12c509daf386f64621b553fcfafd598624556aee37cc072afd663fc5895582ff",
+  "brand_mark_occurrences": 32680,
+  "javascript_files_syntax_checked": 16,
+  "php_syntax": "passed",
+  "manifest_urls_missing": [],
+  "duplicate_urls_sample": []
+}

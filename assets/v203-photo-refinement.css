@@ -1,0 +1,81 @@
+/* CAUMERT V21.3 — photoreal industrial refinement layer. Existing information architecture is retained. */
+:root{
+ --v203-ink:#1d2927;--v203-deep:#003b3f;--v203-paper:#f2f1ed;--v203-white:#fafaf8;
+ --v203-muted:#69736f;--v203-line:#d9ded9;--v203-red:#a82020;
+ --v203-shadow:0 12px 32px rgba(18,35,32,.085);
+}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+/* Keep the exact uploaded logo file; only tune its display box, never crop or recolor it. */
+.v164-brand img{width:min(236px,100%)!important;height:auto!important;object-fit:contain!important;object-position:left center!important}
+.v164-brand{gap:1px!important}
+.v164-brand span{letter-spacing:.16em!important;font-size:7.5px!important;color:#687a74!important}
+.v164-header{background:rgba(249,249,246,.97)!important;backdrop-filter:blur(14px);box-shadow:0 4px 18px rgba(20,37,34,.045)!important}
+/* Homepage hero: real product close-up as the visual anchor; existing content and inset scenes remain. */
+.home-hero-media{background:#dfe3dd!important;border:1px solid #cbd3cc!important;box-shadow:0 14px 38px rgba(18,38,34,.10)!important;padding:8px!important;gap:8px!important;min-height:390px!important}
+.home-hero-media>a{border:1px solid rgba(20,36,32,.16)!important;background:#252a27!important}
+.home-hero-media .home-hero-main img{filter:contrast(1.06) saturate(.88)!important;object-position:center 57%!important}
+.home-hero-media .home-hero-inset-top img,.home-hero-media .home-hero-inset-bottom img{filter:saturate(.82) contrast(1.04)!important}
+.home-hero-media .home-hero-main:after{content:"BELT TEXTURE & PROFILE DETAIL"!important}
+.home-hero-media .home-hero-inset-top:after{content:"INDUSTRIAL ENVIRONMENT"!important}
+.home-hero-media .home-hero-inset-bottom:after{content:"APPLICATION SCENE"!important}
+.home-hero-media figcaption{background:rgba(14,32,29,.88)!important;letter-spacing:.10em!important}
+/* Product family cards retain their current order, categories and controls. Only the visual panel changes. */
+.family{overflow:hidden;background:#fbfbf8!important;border-color:#d8ded8!important;box-shadow:0 4px 16px rgba(24,40,36,.035)!important;transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease!important}
+.family:hover{transform:translateY(-2px)!important;border-color:#aabbb1!important;box-shadow:0 12px 28px rgba(23,43,37,.09)!important}
+.family-section-visual.v203-photo-visual{height:164px!important;margin:12px 0 15px!important;border:1px solid #d5dbd5!important;border-radius:3px!important;background:#e5e7e2!important;position:relative;overflow:hidden!important;display:block!important}
+.family-section-visual.v203-photo-visual img{width:100%!important;height:100%!important;max-width:none!important;display:block!important;object-fit:cover!important;filter:contrast(1.04) saturate(.82)!important;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .3s ease!important}
+.family:hover .family-section-visual.v203-photo-visual img{transform:scale(1.035);filter:contrast(1.06) saturate(.93)!important}
+.family-section-visual.v203-photo-visual:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(180deg,transparent,rgba(13,25,23,.26));pointer-events:none}
+/* Category image navigation on the existing model catalog, inserted below its existing hero. */
+.v203-catalog-photo-nav{margin:0 0 24px;padding:18px 0 22px;border-bottom:1px solid var(--v203-line)}
+.v203-catalog-photo-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 0 14px}
+.v203-catalog-photo-head span{display:block;color:#7b8881;font-size:9px;font-weight:800;letter-spacing:.18em}
+.v203-catalog-photo-head h2{margin:5px 0 0;color:#213b36;font-size:22px;line-height:1.2}
+.v203-catalog-photo-head p{margin:0;color:#77817b;font-size:11px;max-width:460px;text-align:right}
+.v203-catalog-photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.v203-catalog-photo-card{display:block;min-width:0;background:#fff;border:1px solid #dce1dc;color:inherit;text-decoration:none;overflow:hidden;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.v203-catalog-photo-card:hover{transform:translateY(-2px);border-color:#a9bbb0;box-shadow:var(--v203-shadow)}
+.v203-catalog-photo-card img{display:block;width:100%;height:142px;object-fit:cover;filter:contrast(1.04) saturate(.84);transition:transform .55s ease}
+.v203-catalog-photo-card:hover img{transform:scale(1.035)}
+.v203-catalog-photo-card div{padding:10px 12px 11px}
+.v203-catalog-photo-card b{display:block;color:#203d37;font-size:13px;line-height:1.35}
+.v203-catalog-photo-card small{display:block;color:#77817b;font-size:10px;margin-top:4px}
+.v203-catalog-photo-card em{display:block;color:#003b3f;font-style:normal;font-size:10px;font-weight:750;margin-top:8px}
+/* Product family / model pages: photo support sits beside the existing technical content, never replaces it. */
+.v203-product-photo-feature{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,.8fr);gap:16px;margin:20px 0 28px;padding:0;background:transparent;border:0;align-items:stretch}
+.v203-product-photo-main{position:relative;min-height:230px;overflow:hidden;background:#232a27;border:1px solid #d4dbd5}
+.v203-product-photo-main img{display:block;width:100%;height:100%;min-height:230px;object-fit:cover;filter:contrast(1.05) saturate(.84)}
+.v203-product-photo-aside{display:grid;grid-template-rows:1fr auto;gap:10px;min-width:0}
+.v203-product-photo-small{display:block;width:100%;height:145px;object-fit:cover;border:1px solid #d8dfd9;background:#e8eae5;filter:contrast(1.04) saturate(.82)}
+.v203-product-photo-copy{padding:13px 15px;background:#eef0eb;border-left:2px solid #003b3f}
+.v203-product-photo-copy span{display:block;color:#7b8981;font-size:8px;font-weight:800;letter-spacing:.16em}
+.v203-product-photo-copy h2{margin:5px 0 6px;color:#203c36;font-size:17px;line-height:1.25}
+.v203-product-photo-copy p{margin:0;color:#67746e;font-size:11px;line-height:1.7}
+.v203-photo-note{margin-top:8px;color:#849088;font-size:9px;line-height:1.55}
+/* Stronger photographic treatment for existing application / manufacturing photo blocks. */
+.v190-photo-card,.photo-card,.scene-reference{overflow:hidden}
+.v190-photo-card img,.photo-card img,.scene-reference img{filter:contrast(1.04) saturate(.78)!important;transition:transform .55s ease,filter .35s ease!important}
+.v190-photo-card:hover img,.photo-card:hover img,.scene-reference:hover img{transform:scale(1.025);filter:contrast(1.06) saturate(.9)!important}
+/* Keep technical drawings and data tables clear, restrained and readable. */
+.detail-drawing,.tablewrap,.redge-model-box,.spec-card{box-shadow:0 5px 18px rgba(22,39,35,.035)!important;border-color:#d9dfd9!important}
+.tablewrap table th,.redge-table th{background:#e9ede8!important;color:#27463e!important}
+/* Remove excessive card animation for users who prefer reduced motion. */
+@media(max-width:1050px){.v203-catalog-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.v203-product-photo-feature{grid-template-columns:1fr 260px}}
+@media(max-width:760px){.home-hero-media{min-height:280px!important;grid-template-columns:1.2fr .8fr!important;grid-template-rows:minmax(110px,1fr) minmax(110px,1fr)!important}.family-section-visual.v203-photo-visual{height:148px!important}.v203-catalog-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.v203-catalog-photo-card img{height:122px}.v203-product-photo-feature{grid-template-columns:1fr;gap:9px}.v203-product-photo-main,.v203-product-photo-main img{min-height:200px}.v203-product-photo-aside{grid-template-columns:1fr 1fr;grid-template-rows:auto}.v203-product-photo-small{height:132px}.v203-catalog-photo-head{display:block}.v203-catalog-photo-head p{text-align:left;margin-top:5px}}
+@media(max-width:430px){.home-hero-media{grid-template-columns:1fr 1fr!important;grid-template-rows:185px 105px!important;min-height:310px!important}.home-hero-main{grid-column:1/-1!important;grid-row:1!important}.home-hero-inset-top{grid-column:1!important;grid-row:2!important}.home-hero-inset-bottom{grid-column:2!important;grid-row:2!important}.home-hero-media figcaption{left:10px!important;right:10px!important;bottom:10px!important;font-size:7px!important}.family-section-visual.v203-photo-visual{height:132px!important}.v203-catalog-photo-head h2{font-size:19px}.v203-catalog-photo-card img{height:104px}.v203-product-photo-aside{grid-template-columns:1fr 1fr}.v203-product-photo-small{height:110px}}
+@media(prefers-reduced-motion:reduce){.family,.v203-catalog-photo-card,.v203-catalog-photo-card img,.v203-product-photo-main img{transition:none!important;animation:none!important}}
+
+
+/* Catalog landing hero: product photography becomes the background while existing search data stays intact. */
+.hero:has(>.hero-mark){background:linear-gradient(90deg,rgba(12,27,25,.90) 0%,rgba(12,27,25,.74) 52%,rgba(12,27,25,.22) 100%),url('/assets/v203-belt-workbench-hero.webp') center 54%/cover no-repeat!important;border-color:#263a35!important;color:#f5f4ef!important;}
+.hero:has(>.hero-mark)>div{position:relative;z-index:1}
+.hero:has(>.hero-mark) h1{color:#faf9f5!important}
+.hero:has(>.hero-mark) p{color:rgba(248,247,240,.78)!important}
+.hero:has(>.hero-mark) .eyebrow{color:#cad5ce!important}
+.hero:has(>.hero-mark) .kpi{background:rgba(255,255,255,.10)!important;border-color:rgba(255,255,255,.22)!important;color:#f7f5ee!important}
+.hero:has(>.hero-mark) .kpi b{color:#fff!important}
+.hero:has(>.hero-mark) .kpi span{color:rgba(248,247,240,.78)!important}
+.hero:has(>.hero-mark)>.hero-mark{position:relative;z-index:1;background:rgba(0,59,63,.34)!important;border-color:rgba(255,255,255,.25)!important;color:#f6f5ef!important;text-shadow:0 2px 20px rgba(0,0,0,.3)}
+
+.brand-lockup-original{display:block;width:min(220px,48vw);height:auto;object-fit:contain;object-position:left center}
