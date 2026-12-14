@@ -1,0 +1,35 @@
+/* V22 integration fixes (CAUMERT) — loaded after v22-visual-system.css */
+
+/* 01 — 产品中心 Hero：V22 浅色底 + 旧模板白字 → 改深墨字，保证对比度 */
+body[data-v22-page="catalog"] .hero h1{color:#12211F!important;text-shadow:none!important}
+body[data-v22-page="catalog"] .hero p,
+body[data-v22-page="catalog"] .hero .lead{color:#5C6A64!important}
+body[data-v22-page="catalog"] .hero .eyebrow{color:#8A948D!important}
+body[data-v22-page="catalog"] .hero .hero-mark{color:rgba(0,59,63,.10)!important}
+
+/* 02 — 首页四联图：英文场景标题不再被截断 */
+.v22-scene-caption{max-width:calc(100% - 32px)!important;text-align:left}
+.v22-scene-caption small{display:block;font-size:8.5px!important;line-height:1.5;letter-spacing:.14em;color:#BFC8C2}
+.v22-scene-caption b{display:block;font-size:clamp(12px,1vw,15px)!important;line-height:1.35!important;letter-spacing:-.01em;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;word-break:break-word}
+
+/* 03 — 制造能力页：主标题控制行宽，避免单字换行 */
+body[data-v22-page="manufacturing"] .v22-manufacturing-hero h1,
+body[data-v22-page="manufacturing"] .v22-mfg-hero h1,
+body[data-v22-page="manufacturing"] h1{max-width:15em}
+
+/* 04 — 移动端：四联图文字缩小 */
+@media (max-width:760px){
+  .v22-scene-caption b{font-size:13px!important}
+  .v22-scene-caption small{font-size:8px!important}
+}
+
+/* 05 — 首页 Hero 细节：顶部标签行收进容器，底部滚动提示去掉，避免压住场景标题 */
+.v22-hero-meta{right:24px!important;left:auto!important;gap:14px!important;font-size:8px!important;letter-spacing:.12em!important;white-space:nowrap}
+.v22-hero-scroll{display:none!important}
+.v22-scene-caption{bottom:24px!important}
+
+/* 06 — 制造能力页移动端标题 */
+@media (max-width:760px){
+  body[data-v22-page="manufacturing"] .v22-manufacturing-hero h1,
+  body[data-v22-page="manufacturing"] h1{font-size:30px!important;line-height:1.22!important;letter-spacing:-.02em}
+}

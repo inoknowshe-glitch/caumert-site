@@ -1,0 +1,49 @@
+{
+  "generated_scene_assets": [
+    {
+      "file": "assets/v22/01-wrapped-v-belt.webp",
+      "description": "Wrapped V-belt surface macro, AI-generated visual reference",
+      "use": "Homepage hero / SPA family visual; not a dimensional cross-section"
+    },
+    {
+      "file": "assets/v22/02-raw-edge-cogged.webp",
+      "description": "Raw-edge/cogged V-belt surface macro, AI-generated visual reference",
+      "use": "Homepage hero / raw-edge series visual; not an engineering drawing"
+    },
+    {
+      "file": "assets/v22/03-synchronous-tooth.webp",
+      "description": "Synchronous belt tooth-side macro, AI-generated visual reference",
+      "use": "Homepage hero / timing belt surface; not a tooth profile drawing"
+    },
+    {
+      "file": "assets/v22/04-calendering-rollers.webp",
+      "description": "Rubber calender roller scene, AI-generated visual reference",
+      "use": "Homepage hero / manufacturing capability visual; not a CAUMERT factory photo"
+    },
+    {
+      "file": "assets/v22/spa-v-belt-macro.webp",
+      "description": "Industrial belt and workbench visual, AI-generated visual reference",
+      "use": "SPA model photo area; not a confirmed SPA-1000 product photo"
+    },
+    {
+      "file": "assets/v22/manufacturing-workbench-visual-reference.webp",
+      "description": "Rubber belts and industrial workbench visual, AI-generated visual reference",
+      "use": "Manufacturing/process and inspection editorial visual"
+    },
+    {
+      "file": "assets/v22/ribbed-belt-surface.webp",
+      "description": "Multi-rib belt curved surface crop derived from the previous user-provided belt photo collage",
+      "use": "Ribbed and specialty belt card; surface reference only, not a cross-section drawing"
+    }
+  ],
+  "original_logo_sha256": "12c509daf386f64621b553fcfafd598624556aee37cc072afd663fc5895582ff",
+  "note": "The generated visuals are placeholders for editorial composition. Replace with CAUMERT-owned photography before using them as evidence of actual factory conditions or a specific product-size geometry.",
+  "external_application_photo_urls": [
+    "https://images.pexels.com/photos/27037548/pexels-photo-27037548.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "https://images.pexels.com/photos/36397988/pexels-photo-36397988.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "https://images.pexels.com/photos/8985860/pexels-photo-8985860.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/5953729/pexels-photo-5953729.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "https://images.pexels.com/photos/36327497/pexels-photo-36327497.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/28929510/pexels-photo-28929510.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  ]
+}
